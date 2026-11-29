@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 5989,
+        "line_type": "Globle",
+        "title": "国际服大决战 Myouki Kurokage (Urban) #2",
+        "image": "https://static.kivo.wiki/images/timeline/pP6kxkZfEuvtkkyklFpyr6a1psoicN9T.jpg",
+        "body_summary": "[Grand Assault Preview] The Grand Assault - Myouki Kurokage (Urban Warfare) will start on 9/8 (Tue)!",
+        "type": "BigRaid",
+        "url": "x.com/EN_BlueArchive/status/2095044053843022071",
+        "start_time": 1788836400,
+        "end_time": 1789415999
+      },
+      {
+        "id": 5995,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「Sensei! Welcome to the festival! It's a bit embarrassing, but... I hope you like it.」#2 &「Welcome to Hyakkiyako!」",
+        "image": "https://static.kivo.wiki/images/timeline/CKr6ckPuyoutSMtMjGccmCcXWhM0rFBL.jpg",
+        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 9/8 (Tue)! 💌Pick-Up St",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2095772600563798245",
+        "start_time": 1788832800,
+        "end_time": 1789437599
+      },
       {
         "id": 5992,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/RgFSfmhay",
         "start_time": 1788577200,
         "end_time": 1788577200
-      },
-      {
-        "id": 5962,
-        "line_type": "JP",
-        "title": "任务Hard2倍#57",
-        "image": "https://static.kivo.wiki/images/timeline/0qhFymdL0XmxnnpjV8cisnaqZUXY6t7p.jpg",
-        "body_summary": "【キャンペーン予告】 2026年9月6日(日) 4:00より、「任務(Hard)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年9月6日(日) 4:00 ～ 202",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/2095784347743965225",
-        "start_time": 1788465600,
-        "end_time": 1788897599
-      },
-      {
-        "id": 5973,
-        "line_type": "CN",
-        "title": "炸服 #23（【0068 来自歌剧的爱】活动无法正常进入）",
-        "image": "https://static.kivo.wiki/images/timeline/XJxKQfrr335Yc4ZHMUwu1kPQfiBngcdq.gif",
-        "body_summary": "“欢迎连接【什亭之箱】，老师。” 我们收到部分老师发来的反馈：当前复刻活动“0068 来自歌剧的爱”存在无法正常进入的问题。 收到问题后我们已紧急展开相关问题的核实与修复工作，对于本次异常问题给老师带",
-        "type": "Maintenance",
-        "url": "weibo.com/6011443154/RgogXjaQv",
-        "start_time": 1788415860,
-        "end_time": 1788415860
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836187,
+  "time": 1795915168,
   "version": "v1.0.0-beta.43"
 }

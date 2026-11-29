@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 6266,
+        "line_type": "JP",
+        "title": "例行维护#154",
+        "image": "https://static.kivo.wiki/images/timeline/DtFE4gykz4nXjrGp14gvCfFb4sSb8u9Q.png",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 2026年11月11日(水) 11:00 〜 17:00前後 ▼詳細 h",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2120033866606125169",
+        "start_time": 1794366000,
+        "end_time": 1794387600
+      },
+      {
+        "id": 6178,
+        "line_type": "JP",
+        "title": "联合火力演习#56",
+        "image": "https://static.kivo.wiki/images/timeline/trmguuzmPK97jt2CYmXQMnUiU4JKngmv.jpg",
+        "body_summary": "【新情報⑫】 11月11日(水)メンテナンス後より、合同火力演習「防御演習」が開催されます！ 地形：屋内戦 防御タイプ：軽装備 ▼開催期間 2026年11月11日(水) メンテナンス後 ~ 11月18",
+        "type": "MiniBattle",
+        "url": "x.com/Blue_ArchiveJP/status/2114321858174816437",
+        "start_time": 1794366000,
+        "end_time": 1794945599
+      },
       {
         "id": 6177,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2120090336957530376?a=jx0yiTcqy7bcw3MukBQ&s=19",
         "start_time": 1794311128,
         "end_time": 1794311128
-      },
-      {
-        "id": 6242,
-        "line_type": "Globle",
-        "title": "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」事前登录奖励",
-        "image": "https://static.kivo.wiki/images/timeline/MOshwbDmqqA2j5i2U7DKHisblrOlFqcS.jpg",
-        "body_summary": "Sensei, please see below for details regarding the 5-Year Anniversary Pre-Registration Event Gift! L",
-        "type": "Other",
-        "url": "x.com/EN_BlueArchive/status/2120086563300266378/photo/1?s=19",
-        "start_time": 1794310358,
-        "end_time": 1794310358
-      },
-      {
-        "id": 6241,
-        "line_type": "Globle",
-        "title": "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」",
-        "image": "https://static.kivo.wiki/images/timeline/wh1M1VfnXQrWcKN4w4GC4AN2rl6BkTru.jpg",
-        "body_summary": "[Event Update Notice] 'Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!' Event Story h",
-        "type": "Event",
-        "url": "x.com/EN_BlueArchive/status/2120082116822409291/photo/1?a=06txgKXmHxO89toFQUU&s=19",
-        "start_time": 1794310103,
-        "end_time": 1795519703
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836158,
+  "time": 1795915143,
   "version": "v1.0.0-beta.43"
 }

@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 2600,
+        "line_type": "JP",
+        "title": "例行维护95",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 今回のメンテナンスでは、開発エンジンのバージョンアップデートに伴い、約4.3GBのデータダウンロードが必要となりますので、ご協力の",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/1792798205715046581",
+        "start_time": 1716346800,
+        "end_time": 1716375600
+      },
+      {
+        "id": 5096,
+        "line_type": "JP",
+        "title": "指名手配2倍#37",
+        "image": "https://static.kivo.wiki/images/timeline/ajXZMcO0DXFYn3mg8NfeUy7cO8vJE0Ko.png",
+        "body_summary": "【キャンペーン予告】 5月22日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます！ 🔷開催期間 5月22日(水)4:00 ～ 5月29日(水)3:59 ぜひご活",
+        "type": "Double",
+        "url": "x.com/i/status/1792390302894006306",
+        "start_time": 1716321600,
+        "end_time": 1716926399
+      },
       {
         "id": 2616,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1791725408813289983",
         "start_time": 1716231627,
         "end_time": 1716836427
-      },
-      {
-        "id": 2598,
-        "line_type": "JP",
-        "title": "炸服37（提前结束）",
-        "image": "",
-        "body_summary": "【緊急メンテナンスのお知らせ】 先ほどサーバーとの接続が不安定な事象が確認されました。 原因の特定をすべく、只今より緊急メンテナンスを実施いたします。 緊急メンテナンスの終了時刻は5月21日(火)00",
-        "type": "Maintenance",
-        "url": "x.com/Blue_ArchiveJP/status/1792519950101582159",
-        "start_time": 1716208620,
-        "end_time": 1716210480
-      },
-      {
-        "id": 2613,
-        "line_type": "CN",
-        "title": "例行维护 #18",
-        "image": "https://static.kivo.wiki/images/timeline/u3zFimLjmB5n4heGrTejV74in6jmzuj2.gif",
-        "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 05月20日 14:00 开始进行维护更新，预计持续3小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 本次更新",
-        "type": "Maintenance",
-        "url": "weibo.com/ttarticle/p/show?id=2309405035502448541945",
-        "start_time": 1716184843,
-        "end_time": 1716184843
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836570,
+  "time": 1795915517,
   "version": "v1.0.0-beta.43"
 }

@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 3318,
+        "line_type": "Globle",
+        "title": "国际服例行维护 #73",
+        "image": "",
+        "body_summary": "[11/19 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 11/19 (Tue). 🗓️Main",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/1857347828546228531",
+        "start_time": 1731981600,
+        "end_time": 1731999600
+      },
+      {
+        "id": 3319,
+        "line_type": "Globle",
+        "title": "国际服指名手配2倍 #32",
+        "image": "https://static.kivo.wiki/images/timeline/mhBEOkXCoD2AmEWfMLMyJfDjnA1Fmh0V.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 11/18 (Mon), Bounty rewards will be doubled! Don't miss out ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/1857679998917714339",
+        "start_time": 1731956400,
+        "end_time": 1732561200
+      },
       {
         "id": 3320,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "www.youtube.com/watch?v=73jiLjjR0r8",
         "start_time": 1731553200,
         "end_time": 1731553200
-      },
-      {
-        "id": 3387,
-        "line_type": "CN",
-        "title": "任务（普通难度）3倍 #9",
-        "image": "https://static.kivo.wiki/images/timeline/CP4PFSAzmQ2moY7Z77UIaNWMFgT4SDew.jpg",
-        "body_summary": "【任务（普通难度）】道具掉落量3倍活动即将开启！请老师不要错过哦！ 以下是阿洛娜为老师整理的活动开启日程表，老师可根据日程表进行工作安排！ 【任务（普通难度）】道具掉落量3倍 ■ 活动时间 11月14",
-        "type": "Double",
-        "url": "weibo.com/6011443154/OFTkuAX0k",
-        "start_time": 1731528000,
-        "end_time": 1731873600
-      },
-      {
-        "id": 3276,
-        "line_type": "JP",
-        "title": "限定卡池「海統べる寄り添いの月光」&「夏乱す容赦なき太陽」复刻、卡池「吹き抜ける風の在り処」复刻",
-        "image": "https://static.kivo.wiki/images/timeline/QNvs3qjipGnRlUKXy45KZxloEBqnXWhQ.jpg",
-        "body_summary": "【ピックアップ募集・予告】 まもなく、期間限定復刻ピックアップ募集「海統べる寄り添いの月光」&「夏乱す容赦なき太陽」、復刻ピックアップ募集「吹き抜ける風の在り処」を開催します！ 詳細については、下記U",
-        "type": "Gacha",
-        "url": "x.com/Blue_ArchiveJP/status/1856200323637096866",
-        "start_time": 1731466800,
-        "end_time": 1732071599
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836486,
+  "time": 1795915439,
   "version": "v1.0.0-beta.43"
 }

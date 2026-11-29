@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 4726,
+        "line_type": "Globle",
+        "title": "国际服网页活动「Hyakkaryouran Summer Rush！」",
+        "image": "https://static.kivo.wiki/images/timeline/aN8f0cXd6CNKb5FjMQ6FPC5OZLYLB3HL.jpg",
+        "body_summary": "Hyakkaryouran Summer Rush Mini Game is open now! ⛱️ Enjoy playing with the Hyakkaryouran students an",
+        "type": "WebEvent",
+        "url": "x.com/EN_BlueArchive/status/1990693545888657654?s=19",
+        "start_time": 1763442000,
+        "end_time": 1764644399
+      },
+      {
+        "id": 4696,
+        "line_type": "Globle",
+        "title": "国际服卡池「Making my flashy summer debut!」",
+        "image": "https://static.kivo.wiki/images/timeline/QzT0eqmRuJ6pHltZTgKj1fL9UOkPkToG.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 11/18 (Tue)! 💌Pick-Up Student:",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/1989230568869900572",
+        "start_time": 1763442000,
+        "end_time": 1764640799
+      },
       {
         "id": 4695,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/i/status/1990254005868749150",
         "start_time": 1763342149,
         "end_time": 1763342149
-      },
-      {
-        "id": 4703,
-        "line_type": "JP",
-        "title": "活动「冬空の文芸復興～健全なる文化の交流について～」",
-        "image": "https://static.kivo.wiki/images/timeline/oSjbEi8FZxiMm8XBLaLcEb3Y49vg2rNT.jpg",
-        "body_summary": "【新イベント予告】 先生！出版部のお二人が、レッドウィンターの生徒さんは懐事情がキビシく、本が売れないとのことで新規開拓で自治区外へ向かうみたいです！ 向かう先は……トリニティ？？？ 新イベント「冬空",
-        "type": "Event",
-        "url": "x.com/Blue_ArchiveJP/status/1989241979881103742",
-        "start_time": 1763308287,
-        "end_time": 1763308287
-      },
-      {
-        "id": 4701,
-        "line_type": "JP",
-        "title": "任务Hard2倍#49",
-        "image": "https://static.kivo.wiki/images/timeline/pWJh5diO4sZRRCNv9EJai9LW2mUHjubM.jpg",
-        "body_summary": "【キャンペーン予告】 11月16日(日)4:00より、「任務(Hard)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 🔷開催期間 11月16日(日)4:00 ～ 11月19日(水)3:",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/1988879626408718494",
-        "start_time": 1763276712,
-        "end_time": 1763535912
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836326,
+  "time": 1795915287,
   "version": "v1.0.0-beta.43"
 }

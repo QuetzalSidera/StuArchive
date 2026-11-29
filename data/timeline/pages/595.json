@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 166,
+        "line_type": "JP",
+        "title": "回忆大厅追加语音：泉奈、绿、桃",
+        "image": "",
+        "body_summary": "【メモリアルロビー】 今回のアップデートでは、イズナさん、ミドリさん、そしてモモイさんのメモリアルロビーにトークモーションが追加されます！ 3人の生徒さんが、以前よりますます表情豊かになりますので、ぜ",
+        "type": "ContentImprovements",
+        "url": "twitter.com/Blue_ArchiveJP/status/1430817003690893314",
+        "start_time": 1629979200,
+        "end_time": 1629979200
+      },
+      {
+        "id": 165,
+        "line_type": "JP",
+        "title": "卡池「やがて未来に変わる庇護」",
+        "image": "https://static.kivo.wiki/images/timeline/HP1TsDUSdiSzKPAU2CDSPx754qaXQ1OR.jpg",
+        "body_summary": "【ピックアップ募集・予告】 期間限定のピックアップ募集「やがて未来に変わる庇護」がまもなく開催されます！ 🔷開催期間 2021年8月26日(木) メンテナンス後 ~ 2021年9月9日(木)メンテナン",
+        "type": "Gacha",
+        "url": "twitter.com/Blue_ArchiveJP/status/1430443590409363459",
+        "start_time": 1629979200,
+        "end_time": 1631160000
+      },
       {
         "id": 162,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "",
         "start_time": 1629698784,
         "end_time": 1630389984
-      },
-      {
-        "id": 994,
-        "line_type": "JP",
-        "title": "首次推出并非单纯服装更替，而是年龄改变的换装角色",
-        "image": "https://static.kivo.wiki/images/timeline/t3F1O3ckjhi9FpNn1CYrc9SYnun8n1mc.png",
-        "body_summary": "并且非常直球地写出了“（幼女）”二字 【生徒紹介】 サヤさんの薬を飲んだことで、幼い頃の身体に戻ってしまったシュンさんです！ 身体だけではなく、どうやら幼い身体に引っ張られるように精神も見た目相応とな",
-        "type": "Other",
-        "url": "twitter.com/Blue_ArchiveJP/status/1429639910651142154",
-        "start_time": 1629696878,
-        "end_time": 1629696878
-      },
-      {
-        "id": 161,
-        "line_type": "JP",
-        "title": "任务Hard3倍#1",
-        "image": "https://static.kivo.wiki/images/timeline/tMdfZmaolERYqQlmkf57E2YXFqsU1dOi.jpg",
-        "body_summary": "【キャンペーン予告】 「任務(Hard)」のドロップ量が3倍になるキャンペーンがまもなく開催されます！ 🔷開催期間 8月23日(月)04:00～8月26日(木)03:59 ハーフアニバーサリー記念の最",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1428628925962350594",
-        "start_time": 1629662400,
-        "end_time": 1629921599
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836851,
+  "time": 1795915778,
   "version": "v1.0.0-beta.43"
 }

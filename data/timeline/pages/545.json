@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 399,
+        "line_type": "JP",
+        "title": "屋外戦・ケセド4",
+        "image": "https://static.kivo.wiki/images/timeline/H77LBCSATPf9k4CkLOJCRJEFiG7XVsQN.jpg",
+        "body_summary": "【総力戦・予告】 7月27日(水)11:00より、総力戦「屋外戦・ケセド」が開幕します！ 順位に応じて獲得できる「ケセド(屋外戦)のトロフィー」は「テイラーメイド」のみで製造、獲得可能な「トロフィース",
+        "type": "Raid",
+        "url": "twitter.com/Blue_ArchiveJP/status/1551492535356633088",
+        "start_time": 1658890800,
+        "end_time": 1659470399
+      },
+      {
+        "id": 400,
+        "line_type": "JP",
+        "title": "特别依赖3倍 #4",
+        "image": "https://static.kivo.wiki/images/timeline/zy1VIH6ilZza9BSHc6DjQKfgIfNB0we4.jpg",
+        "body_summary": "【キャンペーン予告】 「特別依頼」でのドロップ量が3倍になるキャンペーンがまもなく開催されます！ 🔹開催期間 7月27日(水)4:00～8月3日(水)3:59 1.5 Anniversaryを記念した",
+        "type": "Double",
+        "url": "twitter.com/Blue_ArchiveJP/status/1551764324611686400",
+        "start_time": 1658865600,
+        "end_time": 1659470399
+      },
       {
         "id": 1144,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/i/status/1551401885823025152",
         "start_time": 1658718000,
         "end_time": 1659495599
-      },
-      {
-        "id": 398,
-        "line_type": "JP",
-        "title": "免费10连活动1",
-        "image": "https://static.kivo.wiki/images/timeline/HkXCtYSFXXMq41UizWRGSHTsh0Ny4QTZ.jpg",
-        "body_summary": "【無料10回募集キャンペーン】 先生！「1.5 Anniversary」を記念した1日1回無料で10回募集が行えるキャンペーンが本日11:00よりスタートしました！ 最大で100回の生徒さんの募集を行",
-        "type": "Event",
-        "url": "twitter.com/Blue_ArchiveJP/status/1551401885823025152",
-        "start_time": 1658718000,
-        "end_time": 1659495599
-      },
-      {
-        "id": 396,
-        "line_type": "JP",
-        "title": "限定卡池「色に出でにけりわが夏は」&「ものや詠もうと心問ふまで」",
-        "image": "https://static.kivo.wiki/images/timeline/EQKXbr9dKLl8v1CvRrkcyVTgrYCeyh8p.jpg",
-        "body_summary": "【ピックアップ募集・予告】 期間限定ピックアップ募集「色に出でにけりわが夏は」&「ものや詠もうと心問ふまで」がまもなく開催です！ 今回ピックアップ対象の生徒さんは募集期間終了後、常設に追加されません。",
-        "type": "Gacha",
-        "url": "twitter.com/Blue_ArchiveJP/status/1551039586234953728",
-        "start_time": 1658718000,
-        "end_time": 1659495599
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836792,
+  "time": 1795915722,
   "version": "v1.0.0-beta.43"
 }

@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 4340,
+        "line_type": "JP",
+        "title": "卡池「司令室より監視員、スライダーに急行を」&「監視員、了解。ドーナッツアイス食べたらね」复刻",
+        "image": "https://static.kivo.wiki/images/timeline/y5FWuo0u46MT2twj7GwEwEB8U78IqHoy.png",
+        "body_summary": "ピックアップ募集紹介：★3「カンナ(水着)」、★3「フブキ(水着)」 2025-8-5(火) いつも「ブルーアーカイブ」をご利用いただき、誠にありがとうございます。 2025年8月6日(水) メンテナ",
+        "type": "Gacha",
+        "url": "bluearchive.jp/news/newsJump/575",
+        "start_time": 1754461941,
+        "end_time": 1755066741
+      },
+      {
+        "id": 4314,
+        "line_type": "Globle",
+        "title": "国际服制约解除决战：霍克玛 #3",
+        "image": "https://static.kivo.wiki/images/timeline/5arWdXvujbIbCzf8VVbCLiVKdaEb5goi.jpg",
+        "body_summary": "[Final Restriction Release Preview] Final Restriction Release - Chokmah (Defense Type: Special Armor",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/1950843883577061785",
+        "start_time": 1754445600,
+        "end_time": 1756173599
+      },
       {
         "id": 5008,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1951160974138024005",
         "start_time": 1754359200,
         "end_time": 1755568799
-      },
-      {
-        "id": 4312,
-        "line_type": "Globle",
-        "title": "国际服总力战 Myouki Kurokage (Urban) #2",
-        "image": "https://static.kivo.wiki/images/timeline/NU8clfT4KHS5PpYN189dQ76JPmFqEC6C.jpg",
-        "body_summary": "[Total Assault Preview] The Total Assault - Kurokage (Urban Warfare) will start on 8/5 (Tue)! ➡️Offi",
-        "type": "Raid",
-        "url": "x.com/EN_BlueArchive/status/1950451294872715291",
-        "start_time": 1754359200,
-        "end_time": 1754963999
-      },
-      {
-        "id": 4321,
-        "line_type": "Globle",
-        "title": "国际服课程表2倍 #31",
-        "image": "https://static.kivo.wiki/images/timeline/y5CyfbGajU8RQVc4O0QhUVzRm8tkgY5C.jpg",
-        "body_summary": "[Double Drop Campaign Preview] Starting 8/4 (Mon), Lesson reward will be doubled! Don't miss out on ",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/1951540972434681876",
-        "start_time": 1754334000,
-        "end_time": 1754938799
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836368,
+  "time": 1795915327,
   "version": "v1.0.0-beta.43"
 }

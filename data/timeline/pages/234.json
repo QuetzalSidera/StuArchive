@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 3835,
+        "line_type": "CN",
+        "title": "限时复刻招募【守护，终将化作未来】",
+        "image": "https://static.kivo.wiki/images/timeline/M9OYC6rpbITtDgQclQRKiqjwhnhUHY0S.png",
+        "body_summary": "欢迎连接【什亭之箱】，老师。” 限时复刻招募【守护，终将化作未来】即将开启！在本次招募中，3★成员“瞬（小）”和2★成员“桐乃”招募概率得到提升！ ■ 招募时间 04月10日 14:00 ~ 04月1",
+        "type": "Gacha",
+        "url": "bluearchive-cn.com/news/1372",
+        "start_time": 1744264800,
+        "end_time": 1744696799
+      },
+      {
+        "id": 3834,
+        "line_type": "CN",
+        "title": "限时复刻招募【稚心难捺，梅花盛开！】",
+        "image": "https://static.kivo.wiki/images/timeline/zexfb3kMnWxdT6yj2s6d0DgwctNcztlU.png",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 限时复刻招募【稚心难捺，梅花盛开！】即将开启！在本次招募中，成员“心奈（3★）”招募概率得到提升！ ■ 招募时间 04月10日 14:00 ~ 04月15日 13:5",
+        "type": "Gacha",
+        "url": "bluearchive-cn.com/news/1371",
+        "start_time": 1744264800,
+        "end_time": 1744696799
+      },
       {
         "id": 3833,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1909471345827889517",
         "start_time": 1744189200,
         "end_time": 1744772399
-      },
-      {
-        "id": 3847,
-        "line_type": "JP",
-        "title": "例行维护 #117",
-        "image": "",
-        "body_summary": "【定期メンテナンス】 まもなく定期メンテナンスの開始時刻です！ 先生、ご協力のほどお願いいたします！ ▼実施日時 4/9(水) 11:00 〜 17:00前後 ▼詳細 https://bluearch",
-        "type": "Maintenance",
-        "url": "x.com/Blue_ArchiveJP/status/1909780857596096919",
-        "start_time": 1744167600,
-        "end_time": 1744189200
-      },
-      {
-        "id": 3846,
-        "line_type": "JP",
-        "title": "任务Hard2倍#43 & 学院交流会2倍#32",
-        "image": "https://static.kivo.wiki/images/timeline/AtWX4a4TIFgbjGedJXbacqMgPo3uQ8aJ.jpg",
-        "body_summary": "【キャンペーン予告】 4月9日(水)4:00より、「任務(Hard)」及び「学園交流会」の報酬ドロップ量が2倍になるキャンペーンが開催されます！ 🔷開催期間 4月9日(水)4:00 ～ 4月16日(水",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/1909081858463485962",
-        "start_time": 1744142400,
-        "end_time": 1744747199
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836425,
+  "time": 1795915384,
   "version": "v1.0.0-beta.43"
 }

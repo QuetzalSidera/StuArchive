@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 3079,
+        "line_type": "CN",
+        "title": "官方频道社区活动奖励【圣堂的圣夜祝福 ~救护骑士团的礼物~】",
+        "image": "https://static.kivo.wiki/images/timeline/INQGpcMpSfxjOR0GAc14lII17f6mZODt.jpg",
+        "body_summary": "老师，《蔚蓝档案》官方频道【圣堂的圣夜祝福 ~救护骑士团的礼物~】社区活动条件已达成，感谢各位老师的支持~现在登录游戏前往邮箱即可领取活动奖励哦~ ■ 活动奖励 礼物（健身圈）×1 礼物（果冻抱枕）×",
+        "type": "WebEvent",
+        "url": "weibo.com/6011443154/OwF0GCkKi",
+        "start_time": 1726135200,
+        "end_time": 1726135200
+      },
+      {
+        "id": 3071,
+        "line_type": "CN",
+        "title": "总力战 佩洛洛斯拉 • 室内战 3",
+        "image": "https://static.kivo.wiki/images/timeline/iwJvhWxi5XUKnAVg6JnJvcsgXRKBQIdp.jpg",
+        "body_summary": "在D.U.的附近海域发现了来历不明的巨大怪兽。 这只怪兽的外形看起来很像很久以前沉入海底的桃桃朋友玩偶。 虽然不知道为什么会发生这种事，但无论如何，必须阻止这只巨大怪兽的进击！ ■ 活动时间 • 赛季",
+        "type": "Raid",
+        "url": "weibo.com/6011443154/Ow0ydlLiR",
+        "start_time": 1726120840,
+        "end_time": 1726689600
+      },
       {
         "id": 3081,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1832252954293751878",
         "start_time": 1726023600,
         "end_time": 1726603199
-      },
-      {
-        "id": 3084,
-        "line_type": "JP",
-        "title": "任务Hard2倍#37 & 学院交流会2倍#26",
-        "image": "https://static.kivo.wiki/images/timeline/TknCQ2pceyaAS3ZcVUBPumv9nTKlotJb.jpg",
-        "body_summary": "【キャンペーン予告】 9月11日(水)4:00より、「任務(Hard)」及び「学園交流会」の報酬ドロップ量が2倍になるキャンペーンが開催されます！ 🔷開催期間 9月11日(水)4:00 ～9月18日(",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/1833340200912884068",
-        "start_time": 1725998400,
-        "end_time": 1726603199
-      },
-      {
-        "id": 3075,
-        "line_type": "CN",
-        "title": "2024教师节礼物",
-        "image": "https://static.kivo.wiki/images/timeline/V5H1dj59BTsLSA85nw27TTOtOW4l7xxV.jpg",
-        "body_summary": "“老师，早上好。 老师一直都在为歌赫娜操心，就连我的生活琐事也不例外…… 所以我想在今天这个特殊的日子里，向老师表达感激之情。 这是我为老师写的贺卡……请一定要等我离开后再打开……” ■ 节日祝福邮件",
-        "type": "Other",
-        "url": "weibo.com/6011443154/OwjpdeQ4T",
-        "start_time": 1725937200,
-        "end_time": 1725937200
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836516,
+  "time": 1795915469,
   "version": "v1.0.0-beta.43"
 }

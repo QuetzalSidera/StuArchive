@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 453,
+        "line_type": "JP",
+        "title": "违规账号封禁14",
+        "image": "https://static.kivo.wiki/images/timeline/CM1uElDBk0Bv7C5vh1iXU1C1QFM0f5h5.jpg",
+        "body_summary": "【不正行為に関するお知らせ】 『ブルーアーカイブ』ではユーザの皆様が快適にゲームをお楽しみいただけるよう、利用規約への違反行為に対しまして、アカウント永久停止対応を実施しております。 詳細は画像をご確",
+        "type": "Other",
+        "url": "twitter.com/Blue_ArchiveJP/status/1575077990597206016",
+        "start_time": 1664366400,
+        "end_time": 1664366400
+      },
+      {
+        "id": 455,
+        "line_type": "JP",
+        "title": "队伍编成预设机能追加",
+        "image": "https://static.kivo.wiki/images/timeline/kA18JJkHVLj0JA3qCn61vMO33GZGcqh4.jpg",
+        "body_summary": "【編成プリセット機能】 今回のメンテナンスにて、新たに「編成プリセット機能」が追加されました！ お好みの部隊編成を登録しておくと「総力戦」や「合同火力演習」などの際に、素早く切り替えることが可能です！",
+        "type": "ContentImprovements",
+        "url": "twitter.com/Blue_ArchiveJP/status/1575410240514031616",
+        "start_time": 1664362800,
+        "end_time": 1664362800
+      },
       {
         "id": 452,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1574640028478631936",
         "start_time": 1664334000,
         "end_time": 1664362800
-      },
-      {
-        "id": 438,
-        "line_type": "JP",
-        "title": "指名手配2倍#20",
-        "image": "https://static.kivo.wiki/images/timeline/8xStPq6jPG35kACf5xfwexXrcQZRs3hN.jpg",
-        "body_summary": "【キャンペーン予告】 9月28日(水)4:00より、「指名手配」でのドロップ量が2倍になるキャンペーンが開催されます！ 「戦術教育BD」や「オーパーツ」など、生徒さんの育成に必要なアイテムを集めるチャ",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1572782833114185730",
-        "start_time": 1664308800,
-        "end_time": 1664913599
-      },
-      {
-        "id": 1194,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「If I come across anything unseemly, I'll get rid of every bit of it!」& 「Shall we go on an adventure in search of the ultimate flavor?」",
-        "image": "https://static.kivo.wiki/images/timeline/sHebO7zJB9aTaWRIDrB62mCHWbQKPagG.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] Rerun Pick Up Recruitments will begin on 9/27 (Tue)! Target Pick Up St",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1573598116439240705",
-        "start_time": 1664247033,
-        "end_time": 1664851833
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836781,
+  "time": 1795915711,
   "version": "v1.0.0-beta.43"
 }

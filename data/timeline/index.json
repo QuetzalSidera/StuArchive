@@ -7,12 +7,12 @@
     "api_path": "/timeline/",
     "upstream_url": "https://api.kivo.wiki/api/v1/timeline/"
   },
-  "generated_at": "2026-11-28T01:06:47Z",
+  "generated_at": "2026-11-28T23:22:52Z",
   "list_key": "timeline",
   "id_key": "id",
   "max_page": 614,
   "synced_pages": 614,
-  "total_items": 6133,
+  "total_items": 6135,
   "details_synced": 0,
   "details_enabled": false,
   "items": [
@@ -147,6 +147,17 @@
       "url": "bluearchive-cn.com/news/2012",
       "start_time": 1795698756,
       "end_time": 1795698756
+    },
+    {
+      "id": 6305,
+      "line_type": "CN",
+      "title": "例行维护 #70",
+      "image": "https://static.kivo.wiki/images/timeline/w0nF9UiChTOvg1x3phQFHjeqcLNJe67p.jpg",
+      "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月26日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
+      "type": "Maintenance",
+      "url": "bluearchive-cn.com/news/2026",
+      "start_time": 1795695517,
+      "end_time": 1795695517
     },
     {
       "id": 6286,
@@ -479,6 +490,17 @@
       "end_time": 1795522091
     },
     {
+      "id": 6304,
+      "line_type": "CN",
+      "title": "组合月卡内容焕新",
+      "image": "https://static.kivo.wiki/images/timeline/F5Ulllcd30ncpWAod6VR7yie6EdKBhVK.jpg",
+      "body_summary": "“欢迎连接【什亭之箱】，老师。” 2026年12月17日 维护结束后组合月卡称号将进行更新，购买后将可获得全新主题称号！ ■ 本期主题称号上架时间 2026年12月17日维护结束后起 获取截止时间请关",
+      "type": "ContentImprovements",
+      "url": "weibo.com/6011443154/Rt1seCeHB",
+      "start_time": 1794917025,
+      "end_time": 1794917025
+    },
+    {
       "id": 6246,
       "line_type": "Globle",
       "title": "国际服总力战 Hieronymus (Urban) #7",
@@ -602,7 +624,7 @@
     {
       "id": 6263,
       "line_type": "CN",
-      "title": "《蔚蓝档案》11月12日维护更新说明",
+      "title": "例行维护 #69",
       "image": "https://static.kivo.wiki/images/timeline/uYAp1B8OUfkpjiuiEld3qy7JTWZULlAe.jpg",
       "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月12日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
       "type": "Maintenance",
@@ -71777,15 +71799,15 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/timeline/?page=614",
       "path": "timeline/pages/614.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/pages/614.json",
-      "item_count": 3
+      "item_count": 5
     }
   ],
   "details": [],
   "lookup": {
     "path": "timeline/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/lookup.json",
-    "alias_count": 6121,
-    "normalized_alias_count": 6112,
-    "total_items": 6133
+    "alias_count": 6123,
+    "normalized_alias_count": 6114,
+    "total_items": 6135
   }
 }

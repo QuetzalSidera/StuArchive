@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 5909,
+        "line_type": "JP",
+        "title": "大决战：屋外戦・ビナー #2",
+        "image": "https://static.kivo.wiki/images/timeline/yIgfsAER95TISirqS3Oxb8Dpljs6Dxt0.png",
+        "body_summary": "【大決戦・予告】 2026年8月19日(水)11:00より、大決戦「屋外戦・ビナー」を開幕します！ 今回難易度「Torment」に挑戦できる防御タイプは「軽装備」と「重装甲」になります。 生徒さん達と",
+        "type": "BigRaid",
+        "url": "x.com/Blue_ArchiveJP/status/2088898701121229125",
+        "start_time": 1787108400,
+        "end_time": 1787687999
+      },
+      {
+        "id": 5832,
+        "line_type": "JP",
+        "title": "迷你剧情「イブキ家出事件」追加",
+        "image": "https://static.kivo.wiki/images/timeline/JkdfN5tmgrC31PQ2tNlutC3z4BqE5sNJ.jpg",
+        "body_summary": "【新情報㉑】 ミニストーリーに「イブキ家出事件」が追加されます！！ ▼実装日時 2026年8月19日(水) 11:00 #ブルアカ #ブルアカらいぶほっとの三段活用SP",
+        "type": "OtherStory",
+        "url": "x.com/Blue_ArchiveJP/status/2081357550243795405",
+        "start_time": 1787108400,
+        "end_time": 1787108400
+      },
       {
         "id": 5966,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2088201567833083965",
         "start_time": 1787032800,
         "end_time": 1787032800
-      },
-      {
-        "id": 5912,
-        "line_type": "Globle",
-        "title": "国际服主线第2部EX. 第1章更新",
-        "image": "https://static.kivo.wiki/images/timeline/6F8d3O4rWvIxaBckI3zCPUEtUzH3vN6o.jpg",
-        "body_summary": "Ex. Lore Pursuit Chapter 1: High Noon Haze is coming soon, Sensei! Please look forward to it! #BlueA",
-        "type": "MainStory",
-        "url": "x.com/EN_BlueArchive/status/2088151131453317145",
-        "start_time": 1787032800,
-        "end_time": 1787032800
-      },
-      {
-        "id": 5896,
-        "line_type": "Globle",
-        "title": "国际服例行维护 #117",
-        "image": "https://static.kivo.wiki/images/timeline/ZlQZ4zVwc3W6GHiAac4b0MDdrG4URtqp.jpg",
-        "body_summary": "[8/18 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 8/18 (Tue). 🗓️Mainte",
-        "type": "Maintenance",
-        "url": "x.com/EN_BlueArchive/status/2088188883037225323",
-        "start_time": 1787018400,
-        "end_time": 1787043600
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836195,
+  "time": 1795915174,
   "version": "v1.0.0-beta.43"
 }

@@ -7,15 +7,157 @@
     "api_path": "/walkthroughs/",
     "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/"
   },
-  "generated_at": "2026-11-28T01:06:47Z",
+  "generated_at": "2026-11-28T23:22:52Z",
   "list_key": "walkthrough",
   "id_key": "id",
   "max_page": 11,
   "synced_pages": 11,
-  "total_items": 109,
-  "details_synced": 109,
+  "total_items": 110,
+  "details_synced": 110,
   "details_enabled": true,
   "items": [
+    {
+      "id": 147,
+      "user": {
+        "id": 30810,
+        "user_name": "Turkey",
+        "introduction": "",
+        "avatar": "https://static.kivo.wiki/images/avatar/30810/CIQsz9Ae5dODCQ7vxbV9xPiWm3ZF9vA2.jpg"
+      },
+      "title": "个人打轻装必备",
+      "server": "China",
+      "game_mode": "Universal",
+      "enemy_defensive_attributes": "Light",
+      "level_terrain": "Other",
+      "introduce_summary": "",
+      "team": [
+        {
+          "student": [
+            {
+              "student_id": 192,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 4,
+              "favorability": 20,
+              "skill_level": [
+                4,
+                8,
+                8,
+                8
+              ],
+              "equipment_level": [
+                7,
+                7,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 10,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 42,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 2,
+              "favorability": 10,
+              "skill_level": [
+                2,
+                8,
+                7,
+                9
+              ],
+              "equipment_level": [
+                7,
+                8,
+                5
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 3,
+              "attack_talent_level": 5,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 346,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 5,
+              "favorability": 10,
+              "skill_level": [
+                5,
+                10,
+                10,
+                10
+              ],
+              "equipment_level": [
+                10,
+                10,
+                10
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 518,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 1,
+              "favorability": 10,
+              "skill_level": [
+                5,
+                10,
+                10,
+                10
+              ],
+              "equipment_level": [
+                10,
+                10,
+                10
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 58,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 0,
+              "favorability": 10,
+              "skill_level": [
+                5,
+                10,
+                10,
+                10
+              ],
+              "equipment_level": [
+                10,
+                10,
+                10
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            }
+          ],
+          "initial_skills": [
+            346,
+            42
+          ],
+          "timeline": []
+        }
+      ],
+      "reference_score": 0,
+      "is_favorite": false,
+      "state": 1,
+      "favorite_num": 0,
+      "created_at": 1795845731,
+      "updated_at": 1795845937
+    },
     {
       "id": 146,
       "user": {
@@ -28200,10 +28342,16 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/?page=11",
       "path": "walkthroughs/pages/11.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/pages/11.json",
-      "item_count": 9
+      "item_count": 10
     }
   ],
   "details": [
+    {
+      "id": 147,
+      "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/147",
+      "path": "walkthroughs/147.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/147.json"
+    },
     {
       "id": 146,
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/146",
@@ -28862,8 +29010,8 @@
   "lookup": {
     "path": "walkthroughs/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/lookup.json",
-    "alias_count": 109,
-    "normalized_alias_count": 109,
-    "total_items": 109
+    "alias_count": 110,
+    "normalized_alias_count": 110,
+    "total_items": 110
   }
 }

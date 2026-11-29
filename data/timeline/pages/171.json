@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 4489,
+        "line_type": "JP",
+        "title": "直播「ブルアカらいぶ！みに♪ ～京都出張編～」",
+        "image": "https://static.kivo.wiki/images/timeline/ZUhYGjqWyDMLZYox8SqG4awKwktliRPZ.png",
+        "body_summary": "【生放送】 9/20(土)15:50～ 京まふステージにて「ブルアカらいぶ！みに♪ ～京都出張編～」を実施します！ ステージの様子は生中継も行いますよ！ ぜひご覧ください！ ▼出演者 #坂巻学 #佐倉",
+        "type": "Live",
+        "url": "x.com/blue_archivejp/status/1966411466162258128",
+        "start_time": 1758354600,
+        "end_time": 1758365400
+      },
+      {
+        "id": 4512,
+        "line_type": "Globle",
+        "title": "国际服直播KIVOTOS LIVE MINI",
+        "image": "https://static.kivo.wiki/images/timeline/Hl3liZoDJvw9jcIbt8G6klZ28EnZmaY8.jpg",
+        "body_summary": "",
+        "type": "Live",
+        "url": "www.youtube.com/watch?v=bzqV3Tu0sl4",
+        "start_time": 1758276020,
+        "end_time": 1758276020
+      },
       {
         "id": 4499,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/blue_archivejp/status/1967061003675529391",
         "start_time": 1758052800,
         "end_time": 1758657599
-      },
-      {
-        "id": 4486,
-        "line_type": "Globle",
-        "title": "国际服课程表2倍 #32",
-        "image": "https://static.kivo.wiki/images/timeline/7PMNiAxKj0MXOjIdn2oSI87OcivddgEG.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be doubled. D",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/1966761263192834421",
-        "start_time": 1758030274,
-        "end_time": 1758635074
-      },
-      {
-        "id": 4485,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「Missed meals?! Not on my watch! Rumi will save the day!!」&「Black and White, Amid a world of gray, shine like con of hope.」",
-        "image": "https://static.kivo.wiki/images/timeline/Y1KjR6UN9lwpVIcU4LwYF7nS9MvQ80P8.jpg",
-        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 9/16 (Tue)! 💌Pick-Up S",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/1966396365841330217",
-        "start_time": 1758029242,
-        "end_time": 1758634042
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836350,
+  "time": 1795915310,
   "version": "v1.0.0-beta.43"
 }

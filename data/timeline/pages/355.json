@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 2662,
+        "line_type": "Globle",
+        "title": "国际服例行维护61",
+        "image": "",
+        "body_summary": "[5/28 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 5/28 (Tue). 🗓️Mainte",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/1793929937180840204",
+        "start_time": 1716861626,
+        "end_time": 1716879626
+      },
+      {
+        "id": 2663,
+        "line_type": "Globle",
+        "title": "国际服任务normal2倍25",
+        "image": "https://static.kivo.wiki/images/timeline/2Up1dFFV26xyByDC5n6toZKYTMSRl5li.jpg",
+        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Mission (Normal) will be doubled. Do",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/1794262125923504507",
+        "start_time": 1716836403,
+        "end_time": 1717441203
+      },
       {
         "id": 2625,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/OfaRzB2zM",
         "start_time": 1716444013,
         "end_time": 1716753553
-      },
-      {
-        "id": 2618,
-        "line_type": "CN",
-        "title": "【综合战术测试 • 突破测试】1",
-        "image": "https://static.kivo.wiki/images/timeline/C0uwQTLx5nHt0h3SpUSK8uu3E9cIAQtd.jpg",
-        "body_summary": "【综合战术测试 • 突破测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
-        "type": "MiniBattle",
-        "url": "weibo.com/6011443154/OftIzi1Ow",
-        "start_time": 1716444005,
-        "end_time": 1717012745
-      },
-      {
-        "id": 2597,
-        "line_type": "Other",
-        "title": "BA日服副总监 朴炳林 离职",
-        "image": "https://static.kivo.wiki/images/timeline/UWAqx1zD2HIwR7cFKPTXrxA6r0fja24i.jpg",
-        "body_summary": "注： 以下内容来自群友转述，并非严谨翻译，如需确认准确信息还请前往报道原页面：https://gamefocus.co.kr/detail.php?number=156156&thread=22r02",
-        "type": "Trivia",
-        "url": "gamefocus.co.kr/detail.php?number=156156&thread=22r02",
-        "start_time": 1716439960,
-        "end_time": 1716439960
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836567,
+  "time": 1795915515,
   "version": "v1.0.0-beta.43"
 }

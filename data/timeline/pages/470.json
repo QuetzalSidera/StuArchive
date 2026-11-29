@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 1791,
+        "line_type": "CN",
+        "title": "蔚蓝档案公测倒计时5天",
+        "image": "",
+        "body_summary": "《蔚蓝档案》公测倒计时5天！ “老师，我预测到你呼唤我名字的时刻……越来越近了。” 《蔚蓝档案》公测倒计时4天！ “本小姐很期待和老师的合作哦？” 《蔚蓝档案》公测倒计时3天！ “我和佩洛洛大人，都在",
+        "type": "Other",
+        "url": "",
+        "start_time": 1690599635,
+        "end_time": 1690945235
+      },
+      {
+        "id": 744,
+        "line_type": "JP",
+        "title": "老师经验2倍集中通知#2",
+        "image": "https://static.kivo.wiki/images/timeline/rqffeOxEtOVdX3zkmSi0QHAaN63lxJxV.jpg",
+        "body_summary": "【キャンペーン予告】 明日7/29(土)から8/21(月)までの間、「先生レベル経験値2倍キャンペーン」が全4回の日程で開催されます！ 効率良く先生のレベルを上げることができますので、スケジュールをご",
+        "type": "Double",
+        "url": "twitter.com/Blue_ArchiveJP/status/1684866421552230400",
+        "start_time": 1690574400,
+        "end_time": 1692561599
+      },
       {
         "id": 743,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1683039248050704384",
         "start_time": 1690281938,
         "end_time": 1691460038
-      },
-      {
-        "id": 2093,
-        "line_type": "Globle",
-        "title": "国际服等级上限提升至85 & 爱用品尼禄、白子、纯子、铃美更新 & 特别依赖难度L更新",
-        "image": "https://static.kivo.wiki/images/timeline/WCueQqivKBswqK9VAw3YJbVltj5kGMmp.jpg",
-        "body_summary": "",
-        "type": "ContentImprovements",
-        "url": "twitter.com/EN_BlueArchive/status/1683791398133452800",
-        "start_time": 1690279242,
-        "end_time": 1690279242
-      },
-      {
-        "id": 1479,
-        "line_type": "Globle",
-        "title": "国际服主线Final. 第二章更新",
-        "image": "https://static.kivo.wiki/images/timeline/1cG0GGwm6yMiP3YTubZzGAOrqlf9UE8H.jpg",
-        "body_summary": "[Nisir's Summit Open Notice] Operational Plan: Nisir's Summit opened 7/25 (Tue) 10:45 AM (UTC)! Sens",
-        "type": "MainStory",
-        "url": "twitter.com/EN_BlueArchive/status/1683039248050704384",
-        "start_time": 1690275638,
-        "end_time": 1690275638
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836704,
+  "time": 1795915636,
   "version": "v1.0.0-beta.43"
 }

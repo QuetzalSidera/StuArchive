@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-11-28T01:06:47Z",
+  "generated_at": "2026-11-28T23:22:52Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6133,
-  "alias_count": 6121,
-  "normalized_alias_count": 6112,
+  "total_items": 6135,
+  "alias_count": 6123,
+  "normalized_alias_count": 6114,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -228,6 +228,24 @@
       },
       "detail_path": "timeline/6278.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6278.json"
+    },
+    "6305": {
+      "id": 6305,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6305,
+        "line_type": "CN",
+        "title": "例行维护 #70",
+        "image": "https://static.kivo.wiki/images/timeline/w0nF9UiChTOvg1x3phQFHjeqcLNJe67p.jpg",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月26日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
+        "type": "Maintenance",
+        "url": "bluearchive-cn.com/news/2026",
+        "start_time": 1795695517,
+        "end_time": 1795695517
+      },
+      "detail_path": "timeline/6305.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6305.json"
     },
     "6286": {
       "id": 6286,
@@ -769,6 +787,24 @@
       "detail_path": "timeline/6247.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6247.json"
     },
+    "6304": {
+      "id": 6304,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6304,
+        "line_type": "CN",
+        "title": "组合月卡内容焕新",
+        "image": "https://static.kivo.wiki/images/timeline/F5Ulllcd30ncpWAod6VR7yie6EdKBhVK.jpg",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 2026年12月17日 维护结束后组合月卡称号将进行更新，购买后将可获得全新主题称号！ ■ 本期主题称号上架时间 2026年12月17日维护结束后起 获取截止时间请关",
+        "type": "ContentImprovements",
+        "url": "weibo.com/6011443154/Rt1seCeHB",
+        "start_time": 1794917025,
+        "end_time": 1794917025
+      },
+      "detail_path": "timeline/6304.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6304.json"
+    },
     "6246": {
       "id": 6246,
       "source_path": "timeline/index.json",
@@ -974,7 +1010,7 @@
       "item": {
         "id": 6263,
         "line_type": "CN",
-        "title": "《蔚蓝档案》11月12日维护更新说明",
+        "title": "例行维护 #69",
         "image": "https://static.kivo.wiki/images/timeline/uYAp1B8OUfkpjiuiEld3qy7JTWZULlAe.jpg",
         "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月12日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
         "type": "Maintenance",
@@ -110445,6 +110481,9 @@
     "美代 & 冬家具互动更新": [
       "6278"
     ],
+    "例行维护 #70": [
+      "6305"
+    ],
     "限时复刻招募【这里是RABBIT 4,凭指尖完成证明】": [
       "6286"
     ],
@@ -110536,6 +110575,9 @@
     "国际服卡池「Sorry,but could you help me?」": [
       "6247"
     ],
+    "组合月卡内容焕新": [
+      "6304"
+    ],
     "国际服总力战 Hieronymus (Urban) #7": [
       "6246"
     ],
@@ -110569,7 +110611,7 @@
     "学院交流会2倍 #33": [
       "6221"
     ],
-    "《蔚蓝档案》11月12日维护更新说明": [
+    "例行维护 #69": [
       "6263"
     ],
     "限时复刻活动【Sheside Outside】": [
@@ -128822,6 +128864,9 @@
     "美代&冬家具互动更新": [
       "6278"
     ],
+    "例行维护#70": [
+      "6305"
+    ],
     "限时复刻招募【这里是rabbit4,凭指尖完成证明】": [
       "6286"
     ],
@@ -128914,6 +128959,9 @@
     "国际服卡池「sorry,butcouldyouhelpme?」": [
       "6247"
     ],
+    "组合月卡内容焕新": [
+      "6304"
+    ],
     "国际服总力战hieronymus(urban)#7": [
       "6246"
     ],
@@ -128947,7 +128995,7 @@
     "学院交流会2倍#33": [
       "6221"
     ],
-    "《蔚蓝档案》11月12日维护更新说明": [
+    "例行维护#69": [
       "6263"
     ],
     "限时复刻活动【shesideoutside】": [

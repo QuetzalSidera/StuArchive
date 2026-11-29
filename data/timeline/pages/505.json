@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 1334,
+        "line_type": "Globle",
+        "title": "国际服违规账号封禁16",
+        "image": "",
+        "body_summary": "[2/21(Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing in-ga",
+        "type": "Other",
+        "url": "twitter.com/EN_BlueArchive/status/1627951772169023489",
+        "start_time": 1676968966,
+        "end_time": 1676968966
+      },
+      {
+        "id": 1331,
+        "line_type": "Globle",
+        "title": "国际服联合火力演习6",
+        "image": "https://static.kivo.wiki/images/timeline/0woqDTuZNL9tK9Hqr6mU4UX9pniBvoyy.jpg",
+        "body_summary": "[Joint Firing Drill Open Notice] The Joint Firing Drill (Breakthrough Drill) has opened, at 02:00 AM",
+        "type": "MiniBattle",
+        "url": "twitter.com/EN_BlueArchive/status/1627850600145735681",
+        "start_time": 1676944834,
+        "end_time": 1677524374
+      },
       {
         "id": 1333,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1625042271044517889",
         "start_time": 1676404800,
         "end_time": 1676750399
-      },
-      {
-        "id": 1328,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「It's a contact, Sensei. Make sure that you think about it carefully. We have a l.o.t of time.」",
-        "image": "https://static.kivo.wiki/images/timeline/np15o6V886jlvQWkhrC5aaQZAAXTJaIb.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A New Pick-Up Recruitment starts 2/14 (Tue)! Pick-Up Student: 3★ Aru P",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1624334928006750208",
-        "start_time": 1676358038,
-        "end_time": 1677549578
-      },
-      {
-        "id": 1330,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「Go with me light at your back, hero.」",
-        "image": "https://static.kivo.wiki/images/timeline/zBnjGTqwBy5CjQs9oaQ1EywM3C0Y82go.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A New Pick-Up Recruitment starts 2/14 (Tue)! Pick-Up Student: 3★ Aris ",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1624339964044677121",
-        "start_time": 1676358015,
-        "end_time": 1677549555
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836746,
+  "time": 1795915678,
   "version": "v1.0.0-beta.43"
 }

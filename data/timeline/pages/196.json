@@ -6,13 +6,13 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 102,
-      "ContentImprovements": 448,
+      "ContentImprovements": 449,
       "Double": 1023,
       "Event": 556,
       "Gacha": 881,
       "Live": 92,
       "MainStory": 136,
-      "Maintenance": 468,
+      "Maintenance": 469,
       "MiniBattle": 226,
       "Other": 747,
       "OtherStory": 75,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 4275,
+        "line_type": "JP",
+        "title": "茶会小剧场 海之日特别回",
+        "image": "https://static.kivo.wiki/images/timeline/4zleGQ871NZRFEsz8N2493L9XXeZ126A.png",
+        "body_summary": "【#ブルアカサマー2025】 先生！ いいお天気で、絶好の海日和ですね！ おや？向こうの方から足音が聞こえませんか？ 誰か生徒さんがやってきたみたいですよ！ 下のボタンから、「#ブルアカサマー2025",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/1947129414761746659",
+        "start_time": 1753070400,
+        "end_time": 1753070400
+      },
+      {
+        "id": 5713,
+        "line_type": "CN",
+        "title": "任务（困难难度）3倍 #14",
+        "image": "https://static.kivo.wiki/images/timeline/2bjJVPQPCweH9hStgfkbxqCvrvBX1JgV.jpg",
+        "body_summary": "【道具掉落量3倍活动】更新预告 【悬赏通缉】道具掉落量3倍 开启时间：07月17日 04:00 ~ 07月24日 03:59 【任务（普通难度）】道具掉落量3倍 开启时间：07月17日 04:00 ~",
+        "type": "Double",
+        "url": "bluearchive-cn.com/news/1467",
+        "start_time": 1753041600,
+        "end_time": 1753300799
+      },
       {
         "id": 4260,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "",
         "start_time": 1752917400,
         "end_time": 1752936992
-      },
-      {
-        "id": 4252,
-        "line_type": "Globle",
-        "title": "国际服老师经验2倍 #23",
-        "image": "https://static.kivo.wiki/images/timeline/gbEGR4VXUX3dAknoAqQurkJUH6jpIHya.jpg",
-        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 7/18 (Fri)! Don't m",
-        "type": "Double",
-        "url": "",
-        "start_time": 1752865200,
-        "end_time": 1753037999
-      },
-      {
-        "id": 4249,
-        "line_type": "Globle",
-        "title": "国际服任务Hard 3倍 #12",
-        "image": "https://static.kivo.wiki/images/timeline/yJ3oyUG4mQwQQL6V6DKRZVXmGEmie90J.jpg",
-        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be tripled. Don",
-        "type": "Double",
-        "url": "",
-        "start_time": 1752865200,
-        "end_time": 1753124399
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1795836380,
+  "time": 1795915339,
   "version": "v1.0.0-beta.43"
 }
