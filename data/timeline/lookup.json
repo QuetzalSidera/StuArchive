@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-11-28T23:22:52Z",
+  "generated_at": "2026-11-29T23:42:29Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6135,
-  "alias_count": 6123,
-  "normalized_alias_count": 6114,
+  "total_items": 6140,
+  "alias_count": 6128,
+  "normalized_alias_count": 6119,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -120,6 +120,78 @@
       },
       "detail_path": "timeline/6283.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6283.json"
+    },
+    "6306": {
+      "id": 6306,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6306,
+        "line_type": "Globle",
+        "title": "国际服大决战 Binah (Field) #2",
+        "image": "https://static.kivo.wiki/images/timeline/bOPSHBz1z1cqyAHstUuDQbEnUzLyksXr.jpg",
+        "body_summary": "[Grand Assault Preview] The Grand Assault - Binah (Field Warfare) will start on 12/1 (Tue)! ➡️Offici",
+        "type": "BigRaid",
+        "url": "x.com/EN_BlueArchive/status/2125484636985806898",
+        "start_time": 1796138448,
+        "end_time": 1796743248
+      },
+      "detail_path": "timeline/6306.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6306.json"
+    },
+    "6309": {
+      "id": 6309,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6309,
+        "line_type": "Globle",
+        "title": " 国际服任务normal3倍 #20",
+        "image": "https://static.kivo.wiki/images/timeline/LJxpIU519ZO7Vh3bJRnfSZ9Cdz1DTA64.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be tripled. D",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2126575569508966855",
+        "start_time": 1796052464,
+        "end_time": 1796398064
+      },
+      "detail_path": "timeline/6309.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6309.json"
+    },
+    "6308": {
+      "id": 6308,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6308,
+        "line_type": "Globle",
+        "title": "国际服特别依赖3倍 #19",
+        "image": "https://static.kivo.wiki/images/timeline/pUBTMNkiosvxr6SrByUXDBGL5A44cClg.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] Starting 11/30 (Mon), Commissions rewards will be tripled! Don't miss",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2126571796275024043",
+        "start_time": 1796052398,
+        "end_time": 1796657198
+      },
+      "detail_path": "timeline/6308.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6308.json"
+    },
+    "6307": {
+      "id": 6307,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6307,
+        "line_type": "Globle",
+        "title": "国际服老师经验2倍 #61",
+        "image": "https://static.kivo.wiki/images/timeline/NhiTMfF8YkDBELVQvm9litYzvCeRtVRs.jpg",
+        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 11/27 (Fri)! Don't ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2126209409810583586",
+        "start_time": 1795793092,
+        "end_time": 1795965892
+      },
+      "detail_path": "timeline/6307.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6307.json"
     },
     "6282": {
       "id": 6282,
@@ -372,6 +444,24 @@
       },
       "detail_path": "timeline/6287.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6287.json"
+    },
+    "6310": {
+      "id": 6310,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6310,
+        "line_type": "JP",
+        "title": "国际服违规账号封禁 #76",
+        "image": "https://static.kivo.wiki/images/timeline/Qufwk1jB2Hzv29ZbObylBta9xEVUrQMS.jpg",
+        "body_summary": "[11/24 (Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing in-",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2125169229423079459",
+        "start_time": 1795534171,
+        "end_time": 1795534171
+      },
+      "detail_path": "timeline/6310.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6310.json"
     },
     "6303": {
       "id": 6303,
@@ -110463,6 +110553,18 @@
     "活动【与联邦理事会一起 沙勒总决算】#14": [
       "6283"
     ],
+    "国际服大决战 Binah (Field) #2": [
+      "6306"
+    ],
+    "国际服任务normal3倍 #20": [
+      "6309"
+    ],
+    "国际服特别依赖3倍 #19": [
+      "6308"
+    ],
+    "国际服老师经验2倍 #61": [
+      "6307"
+    ],
     "【无限制决战:赛特之怒 • 特殊装甲】#7": [
       "6282"
     ],
@@ -110504,6 +110606,9 @@
     ],
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
+    ],
+    "国际服违规账号封禁 #76": [
+      "6310"
     ],
     "国际服活动复刻「Pandemic Hazard: Miraculous Pancake」": [
       "6303"
@@ -128846,6 +128951,18 @@
     "活动【与联邦理事会一起沙勒总决算】#14": [
       "6283"
     ],
+    "国际服大决战binah(field)#2": [
+      "6306"
+    ],
+    "国际服任务normal3倍#20": [
+      "6309"
+    ],
+    "国际服特别依赖3倍#19": [
+      "6308"
+    ],
+    "国际服老师经验2倍#61": [
+      "6307"
+    ],
     "【无限制决战:赛特之怒•特殊装甲】#7": [
       "6282"
     ],
@@ -128887,6 +129004,9 @@
     ],
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
+    ],
+    "国际服违规账号封禁#76": [
+      "6310"
     ],
     "国际服活动复刻「pandemichazard:miraculouspancake」": [
       "6303"
