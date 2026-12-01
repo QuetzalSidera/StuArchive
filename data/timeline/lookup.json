@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-11-29T23:42:29Z",
+  "generated_at": "2026-12-01T08:20:13Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6140,
-  "alias_count": 6128,
-  "normalized_alias_count": 6119,
+  "total_items": 6149,
+  "alias_count": 6137,
+  "normalized_alias_count": 6128,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -121,6 +121,42 @@
       "detail_path": "timeline/6283.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6283.json"
     },
+    "6315": {
+      "id": 6315,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6315,
+        "line_type": "JP",
+        "title": "屋内戦・ホド#2",
+        "image": "https://static.kivo.wiki/images/timeline/rffeRVPqmTUfSiIbVXzVtTPrq7T5eypH.jpg",
+        "body_summary": "【総力戦・予告】 2026年12月2日(水)11:00より、総力戦「屋内戦・ホド」が開幕します！ 「ホド」のEXスキル「インベイドピラー生成」によって召喚された「インベイドピラー」は、一定時間毎に浸食",
+        "type": "Raid",
+        "url": "x.com/Blue_ArchiveJP/status/2126511968211386802",
+        "start_time": 1796180400,
+        "end_time": 1796759999
+      },
+      "detail_path": "timeline/6315.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6315.json"
+    },
+    "6316": {
+      "id": 6316,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6316,
+        "line_type": "JP",
+        "title": "特別依頼2倍#73 & 任务Normal2倍#63",
+        "image": "https://static.kivo.wiki/images/timeline/mGq0pPHk8DPC58cV1ANmlg3ZLtg2ROZz.jpg",
+        "body_summary": "【キャンペーン予告】 2026年12月2日(水)4:00より、「特別依頼」&「任務(Normal)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年12月2日(水)4",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2126874171691155960",
+        "start_time": 1796155200,
+        "end_time": 1796759999
+      },
+      "detail_path": "timeline/6316.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6316.json"
+    },
     "6306": {
       "id": 6306,
       "source_path": "timeline/index.json",
@@ -175,6 +211,24 @@
       "detail_path": "timeline/6308.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6308.json"
     },
+    "6314": {
+      "id": 6314,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6314,
+        "line_type": "JP",
+        "title": "老师经验2倍集中通知#33",
+        "image": "https://static.kivo.wiki/images/timeline/Iaay0HNfkwje3ut8XV5n6mL6DI3DGHVd.jpg",
+        "body_summary": "【キャンペーン予告】 今後開催される「先生レベル経験値2倍キャンペーン」の情報をお知らせします。 詳しい日程は画像をご確認のうえ、ぜひご活用ください！ ※開催期間中、「熟達証書」の獲得量は2倍にはなり",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2126247298917359838",
+        "start_time": 1795809600,
+        "end_time": 1796587199
+      },
+      "detail_path": "timeline/6314.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6314.json"
+    },
     "6307": {
       "id": 6307,
       "source_path": "timeline/index.json",
@@ -210,6 +264,24 @@
       },
       "detail_path": "timeline/6282.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6282.json"
+    },
+    "6318": {
+      "id": 6318,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6318,
+        "line_type": "JP",
+        "title": "官方四格 第300话",
+        "image": "https://static.kivo.wiki/images/timeline/IFwP5P4vM4dnBSBl8mXBIUewJVARQRS5.jpg",
+        "body_summary": "【ぶるーあーかいぶっ！】第300話 「慈愛の怪盗」を捕まえるどころか、正体すらつかめず、頭を悩ませているマナミさん。 気持ちを落ち着かせるため、ウララさんの発案で捕まえた後の事を考えてみたところ…。 ",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2126164226352005307",
+        "start_time": 1795752000,
+        "end_time": 1795752000
+      },
+      "detail_path": "timeline/6318.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6318.json"
     },
     "6224": {
       "id": 6224,
@@ -409,6 +481,24 @@
       "detail_path": "timeline/6274.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6274.json"
     },
+    "6317": {
+      "id": 6317,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6317,
+        "line_type": "JP",
+        "title": "制约解除决战：Chokmah #10",
+        "image": "https://static.kivo.wiki/images/timeline/dPCJ3dUJnogSPcrOEd2wm0PYVinItZzO.jpg",
+        "body_summary": "【制約解除決戦・開催】 先生！キヴォトス極地の火山に「コクマー」が姿を現しました！ 「コクマー」のEXスキル「夜明けを待つ」が発動すると、戦闘が終了するまで火炎放射を浴びることになってしまいます…。 ",
+        "type": "MiniBattle",
+        "url": "x.com/Blue_ArchiveJP/status/2125771794397426026",
+        "start_time": 1795662000,
+        "end_time": 1797969599
+      },
+      "detail_path": "timeline/6317.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6317.json"
+    },
     "6271": {
       "id": 6271,
       "source_path": "timeline/index.json",
@@ -426,6 +516,78 @@
       },
       "detail_path": "timeline/6271.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6271.json"
+    },
+    "6319": {
+      "id": 6319,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6319,
+        "line_type": "JP",
+        "title": "娱乐功能追加",
+        "image": "https://static.kivo.wiki/images/timeline/XibXS8exix8EZaM57UHNplehbhUs6E5g.jpg",
+        "body_summary": "【アミューズメント機能】 今回のアップデートにて、過去のイベントミニゲームの一部を楽しめる「アミューズメント機能」が追加されます！ 「アミューズメント機能」を楽しむための家具「マルチゲーム機」は、「任",
+        "type": "ContentImprovements",
+        "url": "x.com/Blue_ArchiveJP/status/2125424716232147154",
+        "start_time": 1795604100,
+        "end_time": 1795604100
+      },
+      "detail_path": "timeline/6319.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6319.json"
+    },
+    "6313": {
+      "id": 6313,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6313,
+        "line_type": "JP",
+        "title": "违规账号封禁 #62",
+        "image": "https://static.kivo.wiki/images/timeline/EA2BMBZVPUniTObM23GrxHC7c6JiMOGi.jpg",
+        "body_summary": "【不正行為に関するお知らせ】 『ブルーアーカイブ』ではユーザーの皆様が快適にゲームをお楽しみいただけるよう、利用規約への違反行為に対しまして、アカウント永久停止対応を実施しております。 詳細は画像をご",
+        "type": "Other",
+        "url": "x.com/Blue_ArchiveJP/status/2125545314476347620",
+        "start_time": 1795602831,
+        "end_time": 1795602831
+      },
+      "detail_path": "timeline/6313.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6313.json"
+    },
+    "6311": {
+      "id": 6311,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6311,
+        "line_type": "JP",
+        "title": "卡池「猛き狩人の先導者」＆「夢幻の園の茨姫」",
+        "image": "https://static.kivo.wiki/images/timeline/ldDfT1LyRnEup0OsrReHKSQ7EfnyBPdy.jpg",
+        "body_summary": "【ピックアップ募集・予告】 2026年11月25日(水)メンテナンス後より、ピックアップ募集「猛き狩人の先導者」＆「夢幻の園の茨姫」を開催します！ 詳細については下記URLをご確認ください！ 🔹詳細 ",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/2125092103898485059",
+        "start_time": 1795597200,
+        "end_time": 1796785199
+      },
+      "detail_path": "timeline/6311.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6311.json"
+    },
+    "6312": {
+      "id": 6312,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6312,
+        "line_type": "JP",
+        "title": "例行维护#155",
+        "image": "https://static.kivo.wiki/images/timeline/CuSbzR2eFRWi5ojGmEIKNhUx2PCX899y.jpg",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 今回Unityバージョンアップデートに伴い、約8GB(PC版は14.3GB)のデータダウンロードが必要となりますので、ご協力のほど",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2125107286637248617",
+        "start_time": 1795575600,
+        "end_time": 1795604400
+      },
+      "detail_path": "timeline/6312.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6312.json"
     },
     "6287": {
       "id": 6287,
@@ -451,7 +613,7 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
       "item": {
         "id": 6310,
-        "line_type": "JP",
+        "line_type": "Globle",
         "title": "国际服违规账号封禁 #76",
         "image": "https://static.kivo.wiki/images/timeline/Qufwk1jB2Hzv29ZbObylBta9xEVUrQMS.jpg",
         "body_summary": "[11/24 (Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing in-",
@@ -110553,6 +110715,12 @@
     "活动【与联邦理事会一起 沙勒总决算】#14": [
       "6283"
     ],
+    "屋内戦・ホド#2": [
+      "6315"
+    ],
+    "特別依頼2倍#73 & 任务Normal2倍#63": [
+      "6316"
+    ],
     "国际服大决战 Binah (Field) #2": [
       "6306"
     ],
@@ -110562,11 +110730,17 @@
     "国际服特别依赖3倍 #19": [
       "6308"
     ],
+    "老师经验2倍集中通知#33": [
+      "6314"
+    ],
     "国际服老师经验2倍 #61": [
       "6307"
     ],
     "【无限制决战:赛特之怒 • 特殊装甲】#7": [
       "6282"
+    ],
+    "官方四格 第300话": [
+      "6318"
     ],
     "悬赏通缉2倍 #44 & 日程2倍 #44": [
       "6224"
@@ -110601,8 +110775,23 @@
     "限时复刻招募【银装素裹,一樽星月】 #2": [
       "6274"
     ],
+    "制约解除决战:Chokmah #10": [
+      "6317"
+    ],
     "限时活动【为谁而存的艺术~赝品与美学的归宿~】介绍PV": [
       "6271"
+    ],
+    "娱乐功能追加": [
+      "6319"
+    ],
+    "违规账号封禁 #62": [
+      "6313"
+    ],
+    "卡池「猛き狩人の先導者」&「夢幻の園の茨姫」": [
+      "6311"
+    ],
+    "例行维护#155": [
+      "6312"
     ],
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
@@ -128951,6 +129140,12 @@
     "活动【与联邦理事会一起沙勒总决算】#14": [
       "6283"
     ],
+    "屋内戦・ホド#2": [
+      "6315"
+    ],
+    "特別依頼2倍#73&任务normal2倍#63": [
+      "6316"
+    ],
     "国际服大决战binah(field)#2": [
       "6306"
     ],
@@ -128960,11 +129155,17 @@
     "国际服特别依赖3倍#19": [
       "6308"
     ],
+    "老师经验2倍集中通知#33": [
+      "6314"
+    ],
     "国际服老师经验2倍#61": [
       "6307"
     ],
     "【无限制决战:赛特之怒•特殊装甲】#7": [
       "6282"
+    ],
+    "官方四格第300话": [
+      "6318"
     ],
     "悬赏通缉2倍#44&日程2倍#44": [
       "6224"
@@ -128999,8 +129200,23 @@
     "限时复刻招募【银装素裹,一樽星月】#2": [
       "6274"
     ],
+    "制约解除决战:chokmah#10": [
+      "6317"
+    ],
     "限时活动【为谁而存的艺术~赝品与美学的归宿~】介绍pv": [
       "6271"
+    ],
+    "娱乐功能追加": [
+      "6319"
+    ],
+    "违规账号封禁#62": [
+      "6313"
+    ],
+    "卡池「猛き狩人の先導者」&「夢幻の園の茨姫」": [
+      "6311"
+    ],
+    "例行维护#155": [
+      "6312"
     ],
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
