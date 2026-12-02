@@ -2,8 +2,14 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 4,
+    "max_page": 5,
     "bulletin": [
+      {
+        "id": 31,
+        "title": "25年8月站内动态",
+        "created_at": 1754028386,
+        "updated_at": 1756563817
+      },
       {
         "id": 30,
         "title": "25年7月站内动态",
@@ -57,17 +63,11 @@
         "title": "23.12.26 首页日服信息故障 【已修复】",
         "created_at": 1703564076,
         "updated_at": 1715575525
-      },
-      {
-        "id": 21,
-        "title": "站点剧情第4话更新",
-        "created_at": 1702564130,
-        "updated_at": 1727687524
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796121125,
-  "version": "v1.0.0-beta.43"
+  "time": 1796232670,
+  "version": "v1.0.0-beta.44"
 }

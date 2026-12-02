@@ -2,8 +2,14 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 4,
+    "max_page": 5,
     "bulletin": [
+      {
+        "id": 21,
+        "title": "站点剧情第4话更新",
+        "created_at": 1702564130,
+        "updated_at": 1727687524
+      },
       {
         "id": 20,
         "title": "23.12.06 更新内容",
@@ -57,17 +63,11 @@
         "title": "23.08.12 更新内容",
         "created_at": 1691822330,
         "updated_at": 1715575525
-      },
-      {
-        "id": 11,
-        "title": "关于站内存在复制一事的组内排查与说明",
-        "created_at": 1691725910,
-        "updated_at": 1715575525
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796121126,
-  "version": "v1.0.0-beta.43"
+  "time": 1796232671,
+  "version": "v1.0.0-beta.44"
 }

@@ -2,17 +2,323 @@
   "schema_version": "1.0.0",
   "name": "walkthroughs",
   "description": "Shared walkthrough/team composition records.",
-  "generated_at": "2026-12-01T08:20:13Z",
+  "generated_at": "2026-12-02T14:53:36Z",
   "id_key": "id",
   "source_index": {
     "path": "walkthroughs/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 110,
-  "alias_count": 110,
-  "normalized_alias_count": 110,
+  "total_items": 111,
+  "alias_count": 111,
+  "normalized_alias_count": 111,
   "by_id": {
+    "148": {
+      "id": 148,
+      "source_path": "walkthroughs/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/index.json",
+      "item": {
+        "id": 148,
+        "user": {
+          "id": 5579,
+          "user_name": "s1mple",
+          "introduction": "简单",
+          "avatar": "https://static.kivo.wiki/images/avatar/5579/838Ov0ww5QbHTWtyyImGVcNYJ6eKtDJB.png"
+        },
+        "title": "五颜六色超绝无敌万金油推图阵容",
+        "server": "China",
+        "game_mode": "Universal",
+        "enemy_defensive_attributes": "Rainbow",
+        "level_terrain": "Other",
+        "introduce_summary": "如题，适用于各种属性推关场合，费用需求少，出伤快，范围广，学生养成性价比高",
+        "team": [
+          {
+            "student": [
+              {
+                "student_id": 42,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 58,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 69,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 300,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 177,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 179,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [],
+            "timeline": []
+          },
+          {
+            "student": [
+              {
+                "student_id": 42,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 58,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 112,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 300,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 179,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 38,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [],
+            "timeline": []
+          }
+        ],
+        "reference_score": 0,
+        "is_favorite": false,
+        "state": 0,
+        "favorite_num": 0,
+        "created_at": 1796135633,
+        "updated_at": 1796226006
+      },
+      "detail_path": "walkthroughs/148.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/148.json"
+    },
     "147": {
       "id": 147,
       "source_path": "walkthroughs/index.json",
@@ -154,10 +460,10 @@
         ],
         "reference_score": 0,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 0,
         "created_at": 1795845731,
-        "updated_at": 1795845937
+        "updated_at": 1796226008
       },
       "detail_path": "walkthroughs/147.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/147.json"
@@ -326,10 +632,10 @@
         ],
         "reference_score": 0,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 1,
         "created_at": 1795177140,
-        "updated_at": 1795415814
+        "updated_at": 1796226010
       },
       "detail_path": "walkthroughs/146.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/146.json"
@@ -782,10 +1088,10 @@
         ],
         "reference_score": 0,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 1,
         "created_at": 1794753015,
-        "updated_at": 1794753085
+        "updated_at": 1796226012
       },
       "detail_path": "walkthroughs/145.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/145.json"
@@ -955,10 +1261,10 @@
         ],
         "reference_score": 1500000,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 1,
         "created_at": 1793658539,
-        "updated_at": 1793658539
+        "updated_at": 1796226014
       },
       "detail_path": "walkthroughs/144.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/144.json"
@@ -1132,10 +1438,10 @@
         ],
         "reference_score": 0,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 0,
         "created_at": 1792915592,
-        "updated_at": 1792915592
+        "updated_at": 1796226015
       },
       "detail_path": "walkthroughs/143.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/143.json"
@@ -1300,10 +1606,10 @@
         ],
         "reference_score": 1,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 0,
         "created_at": 1792837522,
-        "updated_at": 1792837522
+        "updated_at": 1796226017
       },
       "detail_path": "walkthroughs/142.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/142.json"
@@ -1478,10 +1784,10 @@
         ],
         "reference_score": 277,
         "is_favorite": false,
-        "state": 1,
+        "state": 0,
         "favorite_num": 1,
         "created_at": 1791731601,
-        "updated_at": 1791731601
+        "updated_at": 1796226018
       },
       "detail_path": "walkthroughs/141.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/141.json"
@@ -29034,6 +29340,9 @@
     }
   },
   "by_alias": {
+    "五颜六色超绝无敌万金油推图阵容": [
+      "148"
+    ],
     "个人打轻装必备": [
       "147"
     ],
@@ -29366,6 +29675,9 @@
     ]
   },
   "by_normalized_alias": {
+    "五颜六色超绝无敌万金油推图阵容": [
+      "148"
+    ],
     "个人打轻装必备": [
       "147"
     ],
