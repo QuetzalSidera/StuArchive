@@ -7,13 +7,13 @@
     "api_path": "/musics/",
     "upstream_url": "https://api.kivo.wiki/api/v1/musics/"
   },
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "list_key": "music",
   "id_key": "id",
   "max_page": 104,
   "synced_pages": 104,
-  "total_items": 1037,
-  "details_synced": 1037,
+  "total_items": 1038,
+  "details_synced": 1038,
   "details_enabled": true,
   "items": [
     {
@@ -9348,6 +9348,15 @@
       "album": "游戏内曲目",
       "use": "活动「被操纵的艺术～象牙塔与不速之客～」",
       "original_file_name": "Theme_380"
+    },
+    {
+      "id": 1058,
+      "title": "手心里的明天",
+      "cover": "https://static.kivo.wiki/images/music/cover/6f5OIF334dDbbNy9RPkOy07CBD3KJEkR.jpg",
+      "author": "陆涵艺（Geimu芸芸）",
+      "album": "手心里的明天",
+      "use": "专辑曲目",
+      "original_file_name": ""
     }
   ],
   "pages": [
@@ -10077,7 +10086,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/musics/?page=104",
       "path": "musics/pages/104.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/pages/104.json",
-      "item_count": 7
+      "item_count": 8
     }
   ],
   "details": [
@@ -16302,13 +16311,19 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/musics/1056",
       "path": "musics/1056.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1056.json"
+    },
+    {
+      "id": 1058,
+      "upstream_url": "https://api.kivo.wiki/api/v1/musics/1058",
+      "path": "musics/1058.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1058.json"
     }
   ],
   "lookup": {
     "path": "musics/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/lookup.json",
-    "alias_count": 1363,
-    "normalized_alias_count": 1363,
-    "total_items": 1037
+    "alias_count": 1364,
+    "normalized_alias_count": 1364,
+    "total_items": 1038
   }
 }

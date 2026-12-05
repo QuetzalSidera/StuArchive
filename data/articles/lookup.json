@@ -2,17 +2,33 @@
   "schema_version": "1.0.0",
   "name": "articles",
   "description": "Article records.",
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "id_key": "id",
   "source_index": {
     "path": "articles/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 53,
-  "alias_count": 53,
-  "normalized_alias_count": 53,
+  "total_items": 54,
+  "alias_count": 54,
+  "normalized_alias_count": 54,
   "by_id": {
+    "89": {
+      "id": 89,
+      "source_path": "articles/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/index.json",
+      "item": {
+        "id": 89,
+        "title": "基沃托斯2026年度最佳大选！【ba古书馆年度投票】",
+        "cover": "https://static.kivo.wiki/images/article/cover/gzvU6Mm0al2vao16J6t02mTl6iiXkpOz.png",
+        "state": 0,
+        "summary": "基沃托斯温馨与挑战并存的 2026 即将结束，让我们跟随记忆的脚步，回顾这一年来的点点滴滴，在每个奖项中选出至多三项心仪之选，为最爱的她们投出你的一票！本年度的大选通过站内页面进行投票。今年的奖项列表",
+        "created_at": 1796381266,
+        "updated_at": 1796388170
+      },
+      "detail_path": "articles/89.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/89.json"
+    },
     "83": {
       "id": 83,
       "source_path": "articles/index.json",
@@ -863,6 +879,9 @@
     }
   },
   "by_alias": {
+    "基沃托斯2026年度最佳大选!【ba古书馆年度投票】": [
+      "89"
+    ],
     "蔚蓝档案设定集Vol.4访谈翻译": [
       "83"
     ],
@@ -1024,6 +1043,9 @@
     ]
   },
   "by_normalized_alias": {
+    "基沃托斯2026年度最佳大选!【ba古书馆年度投票】": [
+      "89"
+    ],
     "蔚蓝档案设定集vol.4访谈翻译": [
       "83"
     ],

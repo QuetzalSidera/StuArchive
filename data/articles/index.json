@@ -7,15 +7,24 @@
     "api_path": "/articles/",
     "upstream_url": "https://api.kivo.wiki/api/v1/articles/"
   },
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "list_key": "article",
   "id_key": "id",
   "max_page": 6,
   "synced_pages": 6,
-  "total_items": 53,
-  "details_synced": 53,
+  "total_items": 54,
+  "details_synced": 54,
   "details_enabled": true,
   "items": [
+    {
+      "id": 89,
+      "title": "基沃托斯2026年度最佳大选！【ba古书馆年度投票】",
+      "cover": "https://static.kivo.wiki/images/article/cover/gzvU6Mm0al2vao16J6t02mTl6iiXkpOz.png",
+      "state": 0,
+      "summary": "基沃托斯温馨与挑战并存的 2026 即将结束，让我们跟随记忆的脚步，回顾这一年来的点点滴滴，在每个奖项中选出至多三项心仪之选，为最爱的她们投出你的一票！本年度的大选通过站内页面进行投票。今年的奖项列表",
+      "created_at": 1796381266,
+      "updated_at": 1796388170
+    },
     {
       "id": 83,
       "title": "蔚蓝档案设定集Vol.4访谈翻译",
@@ -535,10 +544,16 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/articles/?page=6",
       "path": "articles/pages/6.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/pages/6.json",
-      "item_count": 3
+      "item_count": 4
     }
   ],
   "details": [
+    {
+      "id": 89,
+      "upstream_url": "https://api.kivo.wiki/api/v1/articles/89",
+      "path": "articles/89.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/89.json"
+    },
     {
       "id": 83,
       "upstream_url": "https://api.kivo.wiki/api/v1/articles/83",
@@ -861,8 +876,8 @@
   "lookup": {
     "path": "articles/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/articles/lookup.json",
-    "alias_count": 53,
-    "normalized_alias_count": 53,
-    "total_items": 53
+    "alias_count": 54,
+    "normalized_alias_count": 54,
+    "total_items": 54
   }
 }

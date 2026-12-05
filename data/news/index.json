@@ -7,15 +7,21 @@
     "api_path": "/news/",
     "upstream_url": "https://api.kivo.wiki/api/v1/news/"
   },
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "list_key": "news",
   "id_key": "id",
-  "max_page": 9,
-  "synced_pages": 9,
-  "total_items": 90,
-  "details_synced": 90,
+  "max_page": 10,
+  "synced_pages": 10,
+  "total_items": 91,
+  "details_synced": 91,
   "details_enabled": true,
   "items": [
+    {
+      "id": 159,
+      "title": "基沃托斯2026年度最佳大选已开始！",
+      "image": "https://static.kivo.wiki/images/news/HPvKciaxfJEthNrxhlXSQeL1IrfoZq93.png",
+      "url": ""
+    },
     {
       "id": 158,
       "title": "[广告]上海蔚蓝档案only 新岁千年 - 2027.1.1",
@@ -620,9 +626,22 @@
       "path": "news/pages/9.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/pages/9.json",
       "item_count": 10
+    },
+    {
+      "page": 10,
+      "upstream_url": "https://api.kivo.wiki/api/v1/news/?page=10",
+      "path": "news/pages/10.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/pages/10.json",
+      "item_count": 1
     }
   ],
   "details": [
+    {
+      "id": 159,
+      "upstream_url": "https://api.kivo.wiki/api/v1/news/159",
+      "path": "news/159.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/159.json"
+    },
     {
       "id": 158,
       "upstream_url": "https://api.kivo.wiki/api/v1/news/158",
@@ -1167,8 +1186,8 @@
   "lookup": {
     "path": "news/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/lookup.json",
-    "alias_count": 90,
-    "normalized_alias_count": 90,
-    "total_items": 90
+    "alias_count": 91,
+    "normalized_alias_count": 91,
+    "total_items": 91
   }
 }

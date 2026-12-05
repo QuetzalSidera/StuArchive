@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "musics",
   "description": "Music metadata.",
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "id_key": "id",
   "source_index": {
     "path": "musics/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 1037,
-  "alias_count": 1363,
-  "normalized_alias_count": 1363,
+  "total_items": 1038,
+  "alias_count": 1364,
+  "normalized_alias_count": 1364,
   "by_id": {
     "1": {
       "id": 1,
@@ -16604,6 +16604,22 @@
       },
       "detail_path": "musics/1056.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1056.json"
+    },
+    "1058": {
+      "id": 1058,
+      "source_path": "musics/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
+      "item": {
+        "id": 1058,
+        "title": "手心里的明天",
+        "cover": "https://static.kivo.wiki/images/music/cover/6f5OIF334dDbbNy9RPkOy07CBD3KJEkR.jpg",
+        "author": "陆涵艺（Geimu芸芸）",
+        "album": "手心里的明天",
+        "use": "专辑曲目",
+        "original_file_name": ""
+      },
+      "detail_path": "musics/1058.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1058.json"
     }
   },
   "by_alias": {
@@ -20696,6 +20712,9 @@
     ],
     "Theme_380": [
       "1056"
+    ],
+    "手心里的明天": [
+      "1058"
     ]
   },
   "by_normalized_alias": {
@@ -24788,6 +24807,9 @@
     ],
     "theme_380": [
       "1056"
+    ],
+    "手心里的明天": [
+      "1058"
     ]
   }
 }

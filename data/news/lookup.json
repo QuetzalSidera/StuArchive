@@ -2,17 +2,30 @@
   "schema_version": "1.0.0",
   "name": "news",
   "description": "News posts.",
-  "generated_at": "2026-12-03T19:19:30Z",
+  "generated_at": "2026-12-05T00:38:35Z",
   "id_key": "id",
   "source_index": {
     "path": "news/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 90,
-  "alias_count": 90,
-  "normalized_alias_count": 90,
+  "total_items": 91,
+  "alias_count": 91,
+  "normalized_alias_count": 91,
   "by_id": {
+    "159": {
+      "id": 159,
+      "source_path": "news/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/index.json",
+      "item": {
+        "id": 159,
+        "title": "基沃托斯2026年度最佳大选已开始！",
+        "image": "https://static.kivo.wiki/images/news/HPvKciaxfJEthNrxhlXSQeL1IrfoZq93.png",
+        "url": ""
+      },
+      "detail_path": "news/159.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/news/159.json"
+    },
     "158": {
       "id": 158,
       "source_path": "news/index.json",
@@ -1185,6 +1198,9 @@
     }
   },
   "by_alias": {
+    "基沃托斯2026年度最佳大选已开始!": [
+      "159"
+    ],
     "[广告]上海蔚蓝档案only 新岁千年 - 2027.1.1": [
       "158"
     ],
@@ -1457,6 +1473,9 @@
     ]
   },
   "by_normalized_alias": {
+    "基沃托斯2026年度最佳大选已开始!": [
+      "159"
+    ],
     "[广告]上海蔚蓝档案only新岁千年-2027.1.1": [
       "158"
     ],
