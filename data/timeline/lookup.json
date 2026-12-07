@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-05T23:50:47Z",
+  "generated_at": "2026-12-06T23:56:14Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6149,
-  "alias_count": 6137,
-  "normalized_alias_count": 6128,
+  "total_items": 6162,
+  "alias_count": 6150,
+  "normalized_alias_count": 6139,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -66,6 +66,204 @@
       },
       "detail_path": "timeline/6226.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6226.json"
+    },
+    "6320": {
+      "id": 6320,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6320,
+        "line_type": "CN",
+        "title": "【逝水年华的清唱剧篇】第2章Part1（01~11话）更新",
+        "image": "https://static.kivo.wiki/images/timeline/rkl8n9TZnijYZM1nwGAsJ4YIrtx9UYLc.jpg",
+        "body_summary": "【逝水年华的清唱剧篇】第2章（01~11话）即将更新！ 老师决定在阿里乌斯分校进行授课，就在一切看似平稳推进之时——不祥的号角声突然响起。 试图阻挠她们迈出崭新一步的人究竟是……？ ■ 更新时间 12",
+        "type": "MainStory",
+        "url": "weibo.com/6011443154/RuFbVzldw",
+        "start_time": 1796882400,
+        "end_time": 1796882400
+      },
+      "detail_path": "timeline/6320.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6320.json"
+    },
+    "6332": {
+      "id": 6332,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6332,
+        "line_type": "JP",
+        "title": "活动「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」复刻",
+        "image": "https://static.kivo.wiki/images/timeline/i9xHwpgFdtdvblijWygpJXK8xEtTuGUq.jpg",
+        "body_summary": "【イベント復刻開催予告】 またまた大変大変！あのイベントが復刻するんだって！！ トリニティとゲヘナの境界線上にある遊園地で悪巧みを企むジャブジャブヘルメット団…。 それに挑むのはスズミさんとレイサさん",
+        "type": "Event",
+        "url": "x.com/Blue_ArchiveJP/status/2129410967251660839",
+        "start_time": 1796806800,
+        "end_time": 1797364799
+      },
+      "detail_path": "timeline/6332.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6332.json"
+    },
+    "6331": {
+      "id": 6331,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6331,
+        "line_type": "JP",
+        "title": " 联合火力演习#57",
+        "image": "https://static.kivo.wiki/images/timeline/5Zqkm99HcYiXknpBpaghxeQal88GE5Su.jpg",
+        "body_summary": "【合同火力演習・予告】 2026年12月9日(水)メンテナンス終了後、合同火力演習「突破演習」が開催されます！ 特殊ルールを確認しながら、クリアを目指してぜひ挑戦してみてください♪ #ブルアカ",
+        "type": "MiniBattle",
+        "url": "x.com/Blue_ArchiveJP/status/2129123801577435352",
+        "start_time": 1796806800,
+        "end_time": 1797364799
+      },
+      "detail_path": "timeline/6331.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6331.json"
+    },
+    "6328": {
+      "id": 6328,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6328,
+        "line_type": "Globle",
+        "title": "国际服学院交流会2倍 #45",
+        "image": "https://static.kivo.wiki/images/timeline/ncfKwuXdxaiwenTNWZAYkXf56kov5T2A.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 12/7 (Mon), Scrimmage reward will be doubled! Don't miss out",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2129112284320403594",
+        "start_time": 1796742016,
+        "end_time": 1797346816
+      },
+      "detail_path": "timeline/6328.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6328.json"
+    },
+    "6325": {
+      "id": 6325,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6325,
+        "line_type": "Globle",
+        "title": " 国际服卡池「II'll...tell you lots of stories from beneath the surface」",
+        "image": "https://static.kivo.wiki/images/timeline/liGxf1rgkomudWue5Ynzu667wsT77bWz.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 12/8 (Tue)! 💌Pick-Up Student: ",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2128749896341782835",
+        "start_time": 1796741332,
+        "end_time": 1797950932
+      },
+      "detail_path": "timeline/6325.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6325.json"
+    },
+    "6324": {
+      "id": 6324,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6324,
+        "line_type": "Globle",
+        "title": "国际服卡池「Sensei,do you enjoy the Sea? I...like it.」",
+        "image": "https://static.kivo.wiki/images/timeline/ohIFYRf0jlux95lH0g3a001vfjqzwdK7.jpg",
+        "body_summary": "A New Pick-Up Recruitment will begin on 12/8 (Tue)! 💌Pick-Up Student: 3★ Kokoro 🗓️Pick-Up Recruitmen",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2128746124328772075",
+        "start_time": 1796741172,
+        "end_time": 1797950772
+      },
+      "detail_path": "timeline/6324.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6324.json"
+    },
+    "6326": {
+      "id": 6326,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6326,
+        "line_type": "Globle",
+        "title": " 国际服例行维护 #125",
+        "image": "https://static.kivo.wiki/images/timeline/DZZvg1F2bAhsLu8AsyQUlcR02aXRxVX8.jpg",
+        "body_summary": "[12/8 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 12/8 (Tue). 🗓️Mainte",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/2128777580325024178",
+        "start_time": 1796695200,
+        "end_time": 1796713200
+      },
+      "detail_path": "timeline/6326.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6326.json"
+    },
+    "6323": {
+      "id": 6323,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6323,
+        "line_type": "Globle",
+        "title": " 国际服Arcie小编阿罗娜冬装换装回 #43",
+        "image": "https://static.kivo.wiki/images/timeline/WnBc6igmOJg9UQT1CCbGj5C0vJbazDty.jpg",
+        "body_summary": "Step out of the shadows, Sensei! 🖤 Special guest FallenShadow, aka Shondo, joins CM Arcie for Blue A",
+        "type": "Live",
+        "url": "x.com/EN_BlueArchive/status/2129380302174957947",
+        "start_time": 1796567774,
+        "end_time": 1796567774
+      },
+      "detail_path": "timeline/6323.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6323.json"
+    },
+    "6327": {
+      "id": 6327,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6327,
+        "line_type": "Globle",
+        "title": "国际服老师经验2倍#61",
+        "image": "https://static.kivo.wiki/images/timeline/drdjten920aFrv04kwCKUI1tErV1UCcj.jpg",
+        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 12/4 (Fri)! Don't m",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2128753673383920046",
+        "start_time": 1796482537,
+        "end_time": 1796655337
+      },
+      "detail_path": "timeline/6327.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6327.json"
+    },
+    "6321": {
+      "id": 6321,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6321,
+        "line_type": "Globle",
+        "title": "国际服任务hard3倍#13",
+        "image": "https://static.kivo.wiki/images/timeline/1n0eTQuFhAtDKE9vIu8p9pX2qYTwtIJF.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be tripled. Don",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2128021352963874948",
+        "start_time": 1796410800,
+        "end_time": 1796670000
+      },
+      "detail_path": "timeline/6321.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6321.json"
+    },
+    "6322": {
+      "id": 6322,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6322,
+        "line_type": "Globle",
+        "title": "国际服主线第2部Vol 2.更新",
+        "image": "https://static.kivo.wiki/images/timeline/1VgKg9MyJfWaHqKySG3qez02ruVOVie2.jpg",
+        "body_summary": "Main Story Act 2, Vol. 2: Odyssey Chapter 1 「The Horizon in Your Eyes」 1st Half is coming soon, Sens",
+        "type": "MainStory",
+        "url": "x.com/EN_BlueArchive/status/2128731022594650231",
+        "start_time": 1796394524,
+        "end_time": 1796394524
+      },
+      "detail_path": "timeline/6322.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6322.json"
     },
     "6225": {
       "id": 6225,
@@ -157,6 +355,24 @@
       "detail_path": "timeline/6316.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6316.json"
     },
+    "6330": {
+      "id": 6330,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6330,
+        "line_type": "JP",
+        "title": "「踊らされし芸術～象牙の塔と招かれざる客～」活动贺图",
+        "image": "https://static.kivo.wiki/images/timeline/nXXq6eju8e6wnKzvZUW9eFGrwCHdNBg1.jpg",
+        "body_summary": "【お祝いイラスト】 油锅なべる(@UGjk0925)先生から、イベント「踊らされし芸術～象牙の塔と招かれざる客～」のお祝いイラストを頂きました。 ありがとうございます！ 「芸術評議会」のお三方を描いた",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2127961415415947497",
+        "start_time": 1796144395,
+        "end_time": 1796144395
+      },
+      "detail_path": "timeline/6330.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6330.json"
+    },
     "6306": {
       "id": 6306,
       "source_path": "timeline/index.json",
@@ -174,6 +390,24 @@
       },
       "detail_path": "timeline/6306.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6306.json"
+    },
+    "6329": {
+      "id": 6329,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6329,
+        "line_type": "JP",
+        "title": "学生生日日历-2026年12月",
+        "image": "https://static.kivo.wiki/images/timeline/d6GZAhtLQuKacGpiDoJ5X9brOL6Gd4LG.jpg",
+        "body_summary": "【カレンダー】 先生、2026年最後の誕生日カレンダーをご用意しました！ ぜひお役立てください。 2026年、最後の月です。 今年も色々なことがありましたが、先生にとってはどんな1年でしたか？ 今年1",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2127599243011711052",
+        "start_time": 1796057776,
+        "end_time": 1796057776
+      },
+      "detail_path": "timeline/6329.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6329.json"
     },
     "6309": {
       "id": 6309,
@@ -110706,6 +110940,39 @@
     "任务(普通难度)2倍 #30": [
       "6226"
     ],
+    "【逝水年华的清唱剧篇】第2章Part1(01~11话)更新": [
+      "6320"
+    ],
+    "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
+      "6332"
+    ],
+    "联合火力演习#57": [
+      "6331"
+    ],
+    "国际服学院交流会2倍 #45": [
+      "6328"
+    ],
+    "国际服卡池「II'll...tell you lots of stories from beneath the surface」": [
+      "6325"
+    ],
+    "国际服卡池「Sensei,do you enjoy the Sea? I...like it.」": [
+      "6324"
+    ],
+    "国际服例行维护 #125": [
+      "6326"
+    ],
+    "国际服Arcie小编阿罗娜冬装换装回 #43": [
+      "6323"
+    ],
+    "国际服老师经验2倍#61": [
+      "6327"
+    ],
+    "国际服任务hard3倍#13": [
+      "6321"
+    ],
+    "国际服主线第2部Vol 2.更新": [
+      "6322"
+    ],
     "特别委托2倍 #25 & 学院交流会2倍 #34": [
       "6225"
     ],
@@ -110721,8 +110988,14 @@
     "特別依頼2倍#73 & 任务Normal2倍#63": [
       "6316"
     ],
+    "「踊らされし芸術~象牙の塔と招かれざる客~」活动贺图": [
+      "6330"
+    ],
     "国际服大决战 Binah (Field) #2": [
       "6306"
+    ],
+    "学生生日日历-2026年12月": [
+      "6329"
     ],
     "国际服任务normal3倍 #20": [
       "6309"
@@ -129131,6 +129404,41 @@
     "任务(普通难度)2倍#30": [
       "6226"
     ],
+    "【逝水年华的清唱剧篇】第2章part1(01~11话)更新": [
+      "6320"
+    ],
+    "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
+      "6332"
+    ],
+    "联合火力演习#57": [
+      "6331"
+    ],
+    "国际服学院交流会2倍#45": [
+      "6328"
+    ],
+    "国际服卡池「ii'll...tellyoulotsofstoriesfrombeneaththesurface」": [
+      "6325"
+    ],
+    "国际服卡池「sensei,doyouenjoythesea?i...likeit.」": [
+      "6324"
+    ],
+    "国际服例行维护#125": [
+      "6326"
+    ],
+    "国际服arcie小编阿罗娜冬装换装回#43": [
+      "6323"
+    ],
+    "国际服老师经验2倍#61": [
+      "6327",
+      "6307"
+    ],
+    "国际服任务hard3倍#13": [
+      "6321",
+      "4313"
+    ],
+    "国际服主线第2部vol2.更新": [
+      "6322"
+    ],
     "特别委托2倍#25&学院交流会2倍#34": [
       "6225"
     ],
@@ -129146,8 +129454,14 @@
     "特別依頼2倍#73&任务normal2倍#63": [
       "6316"
     ],
+    "「踊らされし芸術~象牙の塔と招かれざる客~」活动贺图": [
+      "6330"
+    ],
     "国际服大决战binah(field)#2": [
       "6306"
+    ],
+    "学生生日日历-2026年12月": [
+      "6329"
     ],
     "国际服任务normal3倍#20": [
       "6309"
@@ -129157,9 +129471,6 @@
     ],
     "老师经验2倍集中通知#33": [
       "6314"
-    ],
-    "国际服老师经验2倍#61": [
-      "6307"
     ],
     "【无限制决战:赛特之怒•特殊装甲】#7": [
       "6282"
@@ -134780,9 +135091,6 @@
     ],
     "国际服老师经验2倍#25": [
       "4318"
-    ],
-    "国际服任务hard3倍#13": [
-      "4313"
     ],
     "参与googleplaymemorialdungeon活动": [
       "4308"
