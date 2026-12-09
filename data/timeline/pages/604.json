@@ -7,9 +7,9 @@
       "AlliedOperation": 14,
       "BigRaid": 103,
       "ContentImprovements": 450,
-      "Double": 1031,
+      "Double": 1032,
       "Event": 557,
-      "Gacha": 884,
+      "Gacha": 885,
       "Live": 93,
       "MainStory": 138,
       "Maintenance": 471,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 103,
+        "line_type": "JP",
+        "title": "例行维护 #16",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 6/10(木) 12:00 〜 18:00前後 ▼詳細 https://",
+        "type": "Maintenance",
+        "url": "twitter.com/Blue_ArchiveJP/status/1402490912710664196",
+        "start_time": 1623297600,
+        "end_time": 1623319200
+      },
+      {
+        "id": 106,
+        "line_type": "JP",
+        "title": "指名手配2倍#5",
+        "image": "https://static.kivo.wiki/images/timeline/gtlm5t7cAw26Q25xQR7rV5QWNJHvde6Q.jpg",
+        "body_summary": "【キャンペーン予告】 6月10日(木)04:00から、「指名手配」における素材のドロップ量が2倍になるキャンペーンが開催されます！ この機会に、生徒さんたちのスキルを成長させてみてはいかがでしょうか？",
+        "type": "Double",
+        "url": "twitter.com/Blue_ArchiveJP/status/1402173828088827909",
+        "start_time": 1623268800,
+        "end_time": 1623873599
+      },
       {
         "id": 101,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/blue_archivejp/status/1397417484941025282?s=46&t=JCAusYy30IlDEGpeUVCB0g",
         "start_time": 1622083280,
         "end_time": 1622083280
-      },
-      {
-        "id": 136,
-        "line_type": "JP",
-        "title": "卡池「花散らす仮面舞踏会」",
-        "image": "https://static.kivo.wiki/images/timeline/b4DTnhkZ7NBZja2QjOwiYNKsOgNUStka.jpeg",
-        "body_summary": "【ピックアップ募集・予告】 期間限定のピックアップ募集「花散らす仮面舞踏会」がまもなく開催されます！ 🔷開催期間 2021年5月27日(木) メンテナンス後 ~ 2021年6月10日(木)メンテナンス",
-        "type": "Gacha",
-        "url": "x.com/blue_archivejp/status/1397462776876990469?s=46&t=JCAusYy30IlDEGpeUVCB0g",
-        "start_time": 1622082773,
-        "end_time": 1623292373
-      },
-      {
-        "id": 133,
-        "line_type": "JP",
-        "title": "主线剧情Vol.3「エデン条約」篇第1章「補習授業、スタート！」前篇更新",
-        "image": "https://static.kivo.wiki/images/timeline/jrNNywWm452iQWJmmyLPf3xfFnNkYdBh.jpeg",
-        "body_summary": "【新シナリオ追加・予告】 トリニティ生徒会の招待に応じてやってきた先生は、ある1つのお願いを受けることに…。 ???「……補習授業部の、顧問になっていただけませんか？」 色々な思惑が交錯する新ストーリ",
-        "type": "MainStory",
-        "url": "x.com/blue_archivejp/status/1397100400520568837?s=46&t=JCAusYy30IlDEGpeUVCB0g",
-        "start_time": 1622082624,
-        "end_time": 1622082624
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796718509,
+  "time": 1796795518,
   "version": "v1.0.0-beta.44"
 }

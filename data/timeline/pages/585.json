@@ -7,9 +7,9 @@
       "AlliedOperation": 14,
       "BigRaid": 103,
       "ContentImprovements": 450,
-      "Double": 1031,
+      "Double": 1032,
       "Event": 557,
-      "Gacha": 884,
+      "Gacha": 885,
       "Live": 93,
       "MainStory": 138,
       "Maintenance": 471,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 872,
+        "line_type": "Globle",
+        "title": "国际服卡池「You played our game too, right?」",
+        "image": "https://static.kivo.wiki/images/timeline/R4JSfskEdhrjiDZ7rdAZbawc4bj4XrJ4.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A new Pick-Up Recruitment will begin on 12/14 (Tue)! Target Pick-Up St",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1469592797250732040",
+        "start_time": 1639468800,
+        "end_time": 1640660400
+      },
+      {
+        "id": 870,
+        "line_type": "Globle",
+        "title": "国际服总力战 Chesed（Field）1",
+        "image": "https://static.kivo.wiki/images/timeline/HL9XJUrFGmitTntwk23YEH6WL5bC6j8L.jpg",
+        "body_summary": "[Total Assault Preview] Total Assault - Chesed (Field Warfare) will be held on 12/14 (Tue)! It's tim",
+        "type": "Raid",
+        "url": "twitter.com/EN_BlueArchive/status/1468852326417170433",
+        "start_time": 1639468800,
+        "end_time": 1640012400
+      },
       {
         "id": 224,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1468415036322287617",
         "start_time": 1638932400,
         "end_time": 1638932400
-      },
-      {
-        "id": 217,
-        "line_type": "JP",
-        "title": "指名手配2倍#10",
-        "image": "https://static.kivo.wiki/images/timeline/JCGK4MEGJbDhosxCdz8aQoreMsYwwQbX.jpg",
-        "body_summary": "【キャンペーン予告】 12月8日(水)04:00から、「指名手配」における素材のドロップ量が2倍になるキャンペーンが開催されます！ この機会に、生徒さんたちのスキルを成長させてみてはいかがでしょうか？",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1467705629058170880",
-        "start_time": 1638907200,
-        "end_time": 1639511999
-      },
-      {
-        "id": 867,
-        "line_type": "Globle",
-        "title": "国际服违规账号封禁2",
-        "image": "",
-        "body_summary": "[12/7(Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing the i",
-        "type": "Other",
-        "url": "twitter.com/EN_BlueArchive/status/1468165674107547649",
-        "start_time": 1638872940,
-        "end_time": 1638872940
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796718487,
+  "time": 1796795491,
   "version": "v1.0.0-beta.44"
 }

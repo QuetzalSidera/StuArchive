@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-08T05:58:13Z",
+  "generated_at": "2026-12-09T03:15:19Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6162,
-  "alias_count": 6150,
-  "normalized_alias_count": 6139,
+  "total_items": 6164,
+  "alias_count": 6152,
+  "normalized_alias_count": 6141,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -85,6 +85,24 @@
       "detail_path": "timeline/6320.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6320.json"
     },
+    "6334": {
+      "id": 6334,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6334,
+        "line_type": "JP",
+        "title": "卡池「なぞった言葉が、私になった。」、限定卡池「正義の味方の、あなたを追って。」＆「あなたの元気が、決意をくれた。」复刻、卡池「声なき言葉たちの残花」＆「星ひとつ、23.4°見上げて」复刻",
+        "image": "https://static.kivo.wiki/images/timeline/gLOzDuWnIRCs12zp7yGwxwn5vkeJCynB.jpg",
+        "body_summary": "【ピックアップ募集・予告】 2026年12月9日(水)メンテナンス後より、ピックアップ募集「なぞった言葉が、私になった。」、期間限定復刻ピックアップ募集「正義の味方の、あなたを追って。」＆「あなたの元",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/2130165549728748026",
+        "start_time": 1796806800,
+        "end_time": 1797994799
+      },
+      "detail_path": "timeline/6334.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6334.json"
+    },
     "6332": {
       "id": 6332,
       "source_path": "timeline/index.json",
@@ -120,6 +138,24 @@
       },
       "detail_path": "timeline/6331.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6331.json"
+    },
+    "6333": {
+      "id": 6333,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6333,
+        "line_type": "JP",
+        "title": "指名手配2倍#61",
+        "image": "https://static.kivo.wiki/images/timeline/yFoR01y0sCOgM9nib5Oye3fKgx4g8p0t.jpg",
+        "body_summary": "【キャンペーン予告】 2026年12月9日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年12月9日(水)4:00 ～ 2026年12",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2129863789466251465",
+        "start_time": 1796760000,
+        "end_time": 1797364740
+      },
+      "detail_path": "timeline/6333.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6333.json"
     },
     "6328": {
       "id": 6328,
@@ -110943,11 +110979,17 @@
     "【逝水年华的清唱剧篇】第2章Part1(01~11话)更新": [
       "6320"
     ],
+    "卡池「なぞった言葉が、私になった。」、限定卡池「正義の味方の、あなたを追って。」&「あなたの元気が、決意をくれた。」复刻、卡池「声なき言葉たちの残花」&「星ひとつ、23.4°見上げて」复刻": [
+      "6334"
+    ],
     "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
       "6332"
     ],
     "联合火力演习#57": [
       "6331"
+    ],
+    "指名手配2倍#61": [
+      "6333"
     ],
     "国际服学院交流会2倍 #45": [
       "6328"
@@ -129407,11 +129449,17 @@
     "【逝水年华的清唱剧篇】第2章part1(01~11话)更新": [
       "6320"
     ],
+    "卡池「なぞった言葉が、私になった。」、限定卡池「正義の味方の、あなたを追って。」&「あなたの元気が、決意をくれた。」复刻、卡池「声なき言葉たちの残花」&「星ひとつ、23.4°見上げて」复刻": [
+      "6334"
+    ],
     "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
       "6332"
     ],
     "联合火力演习#57": [
       "6331"
+    ],
+    "指名手配2倍#61": [
+      "6333"
     ],
     "国际服学院交流会2倍#45": [
       "6328"

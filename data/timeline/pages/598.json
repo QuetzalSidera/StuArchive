@@ -7,9 +7,9 @@
       "AlliedOperation": 14,
       "BigRaid": 103,
       "ContentImprovements": 450,
-      "Double": 1031,
+      "Double": 1032,
       "Event": 557,
-      "Gacha": 884,
+      "Gacha": 885,
       "Live": 93,
       "MainStory": 138,
       "Maintenance": 471,
@@ -22,6 +22,28 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 165,
+        "line_type": "JP",
+        "title": "卡池「やがて未来に変わる庇護」",
+        "image": "https://static.kivo.wiki/images/timeline/HP1TsDUSdiSzKPAU2CDSPx754qaXQ1OR.jpg",
+        "body_summary": "【ピックアップ募集・予告】 期間限定のピックアップ募集「やがて未来に変わる庇護」がまもなく開催されます！ 🔷開催期間 2021年8月26日(木) メンテナンス後 ~ 2021年9月9日(木)メンテナン",
+        "type": "Gacha",
+        "url": "twitter.com/Blue_ArchiveJP/status/1430443590409363459",
+        "start_time": 1629979200,
+        "end_time": 1631160000
+      },
+      {
+        "id": 162,
+        "line_type": "JP",
+        "title": "市街地戦・ヒエロニムス1",
+        "image": "https://static.kivo.wiki/images/timeline/WojbLErFdgDDtPiKKlAduydWP1S6lBVa.jpg",
+        "body_summary": "【総力戦予告】 総力戦「市街地戦・ヒエロニムス」がまもなく開催されます！ 「ヒエロニムス(市街地戦)のトロフィー」の獲得を目指して、ぜひ先生のチャレンジをお待ちしております！ 「市街地戦・ヒエロニムス",
+        "type": "Raid",
+        "url": "twitter.com/Blue_ArchiveJP/status/1430077682444759047",
+        "start_time": 1629979200,
+        "end_time": 1630511999
+      },
       {
         "id": 169,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1429639910651142154",
         "start_time": 1629696878,
         "end_time": 1629696878
-      },
-      {
-        "id": 161,
-        "line_type": "JP",
-        "title": "任务Hard3倍#1",
-        "image": "https://static.kivo.wiki/images/timeline/tMdfZmaolERYqQlmkf57E2YXFqsU1dOi.jpg",
-        "body_summary": "【キャンペーン予告】 「任務(Hard)」のドロップ量が3倍になるキャンペーンがまもなく開催されます！ 🔷開催期間 8月23日(月)04:00～8月26日(木)03:59 ハーフアニバーサリー記念の最",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1428628925962350594",
-        "start_time": 1629662400,
-        "end_time": 1629921599
-      },
-      {
-        "id": 828,
-        "line_type": "Globle",
-        "title": "国际服首次PV公开",
-        "image": "",
-        "body_summary": "It's finally here: the premiere of Blue Archive's official trailer! I've been looking forward to thi",
-        "type": "OutsideGames",
-        "url": "twitter.com/EN_BlueArchive/status/1428221889210507267",
-        "start_time": 1629349560,
-        "end_time": 1629349560
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796718502,
+  "time": 1796795510,
   "version": "v1.0.0-beta.44"
 }
