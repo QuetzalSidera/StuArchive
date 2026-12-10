@@ -7,13 +7,13 @@
     "api_path": "/data/spines/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/spines/"
   },
-  "generated_at": "2026-12-09T03:15:19Z",
+  "generated_at": "2026-12-10T07:21:15Z",
   "list_key": "spine",
   "id_key": "id",
   "max_page": 181,
   "synced_pages": 181,
-  "total_items": 1808,
-  "details_synced": 1808,
+  "total_items": 1810,
+  "details_synced": 1810,
   "details_enabled": true,
   "items": [
     {
@@ -10863,6 +10863,18 @@
       "name": "CH0339_home",
       "remark": "",
       "type": "home"
+    },
+    {
+      "id": 1930,
+      "name": "CH0327_home",
+      "remark": "",
+      "type": "home"
+    },
+    {
+      "id": 1931,
+      "name": "CH0327_Emoji",
+      "remark": "技能互动动画",
+      "type": "spr"
     }
   ],
   "pages": [
@@ -12131,7 +12143,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/spines/?page=181",
       "path": "spines/pages/181.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/pages/181.json",
-      "item_count": 8
+      "item_count": 10
     }
   ],
   "details": [
@@ -22982,13 +22994,25 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/spines/1929",
       "path": "spines/1929.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1929.json"
+    },
+    {
+      "id": 1930,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/spines/1930",
+      "path": "spines/1930.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1930.json"
+    },
+    {
+      "id": 1931,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/spines/1931",
+      "path": "spines/1931.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1931.json"
     }
   ],
   "lookup": {
     "path": "spines/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/lookup.json",
-    "alias_count": 1805,
-    "normalized_alias_count": 1805,
-    "total_items": 1808
+    "alias_count": 1807,
+    "normalized_alias_count": 1807,
+    "total_items": 1810
   }
 }

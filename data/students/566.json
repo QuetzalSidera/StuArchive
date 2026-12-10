@@ -6,7 +6,7 @@
     "skin": "魔法",
     "skin_jp": "マジカル",
     "skin_cn": "",
-    "skin_zh_tw": "",
+    "skin_zh_tw": "魔法少女",
     "skin_list": [
       {
         "id": 194,
@@ -16,7 +16,7 @@
       },
       {
         "id": 566,
-        "avatar": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/original/172f5cf85a208844ee036398ecccfe07.png",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/Student_Portrait_CH0327_Collection.png",
         "skin": "魔法",
         "skin_cn": ""
       }
@@ -34,45 +34,757 @@
     "family_name_cn": "圆堂",
     "given_name_cn": "志美子",
     "nick_name": "",
-    "introduction": "",
+    "introduction": "圣三一综合学园所属，图书委员会的图书管理员。\n\n深爱着书本的少女。为了协助圣三一自警团的潜入搜查，接受了扮演邪恶女干部的任务。面对任何事情，她都一定会全力以赴。……是字面意义上的“任何事情”。\n\n> 恶之骑士团啊，苏醒吧！",
     "introduction_cn": "",
-    "momo_talk_signature": "",
+    "momo_talk_signature": "请“务必”在期限内归还书本。",
     "main_relation": 12,
-    "relation": null,
+    "relation": [
+      11
+    ],
     "age": 15,
     "grade": "一年生",
     "height": 157,
     "birthday": "11-30",
-    "hobby": "",
-    "designer": "",
-    "illustrator": "",
+    "hobby": "读书、做书签",
+    "designer": "GumShrew",
+    "illustrator": "GumShrew",
     "character_voice": "富田美忧",
     "character_voice_cn": "白灯",
-    "release_date": null,
+    "release_date": "2026-12-09",
     "release_date_cn": null,
     "release_date_global": null,
-    "sd_model_image": "",
-    "avatar": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/original/172f5cf85a208844ee036398ecccfe07.png",
+    "sd_model_image": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/EnemyInfo_CH0327.png",
+    "avatar": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/Student_Portrait_CH0327_Collection.png",
     "school": 2,
-    "weapon_type": "",
-    "is_install": false,
+    "weapon_type": "AR",
+    "is_install": true,
     "is_install_cn": false,
     "is_install_global": false,
     "is_npc": false,
     "show_list": true,
     "body_shape": "Large",
     "special_appearance": false,
-    "more": "",
-    "recollection_lobby_image": "",
+    "more": "# 官方图集\n\n## 卡池Banner\n\n| 日服              | 简中服 | 繁中服 | 国际服 |\n|:---------------:|:---:|:---:|:---:|\n| なぞった言葉が、私になった。 |     |     |     |\n| ![日服卡池banner](images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/HY_eRX0bUAA5LFT.jpg =450x)                |     |     |     |\n\n## 官方介绍图\n\n| 日服  | 简中服 | 繁中服 | 国际服                          |\n|:---:|:---:|:---:|:----------------------------:|\n| ![日服介绍图](images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/HY55kC3aUAA8V1T.jpg =x700)    |     |     |  |\n",
+    "recollection_lobby_image": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/CH0327_home_Dummy_0.0220332464099057820808.jpg",
     "spine": [
-      1323
+      1323,
+      1930,
+      1931
     ],
     "model": [
       143
     ],
     "voice_play_icon": "",
     "voice_pause_icon": "",
-    "voice": [],
+    "voice": [
+      {
+        "description": "ch0327_battle_buffed_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "感謝するわ♥",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_buffed_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_buffself_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_buffself_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_damage_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_damage_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_damage_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_damage_2.ogg"
+      },
+      {
+        "description": "ch0327_battle_damage_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_damage_3.ogg"
+      },
+      {
+        "description": "ch0327_battle_defense_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "いたぶり甲斐がないと、退屈ね？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_defense_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_in_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "悪の騎士団、行くわよ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_in_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_in_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "おもちゃ、み～つけた♥",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_in_2.ogg"
+      },
+      {
+        "description": "ch0327_battle_move_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "夜の帷を降ろしに行くわよ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_move_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_move_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "いたぶられたい奴がまだいるのね！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_move_2.ogg"
+      },
+      {
+        "description": "ch0327_battle_recovery_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "あら、助かるわね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_recovery_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_retire",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_retire.ogg"
+      },
+      {
+        "description": "ch0327_battle_shout_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_shout_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_shout_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_shout_2.ogg"
+      },
+      {
+        "description": "ch0327_battle_shout_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_shout_3.ogg"
+      },
+      {
+        "description": "ch0327_battle_tacticalaction_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ついてきなさい！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_tacticalaction_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_victory_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "敗者の結末は一つだけ……言わなくても分かるわよね？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_victory_1.ogg"
+      },
+      {
+        "description": "ch0327_battle_victory_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "さあ、ラクにおなりなさい♥",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_battle_victory_2.ogg"
+      },
+      {
+        "description": "ch0327_cafe_monolog_1",
+        "category": "cafe",
+        "text": "",
+        "text_original": "色々な方がいらっしゃいますね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_cafe_monolog_1.ogg"
+      },
+      {
+        "description": "ch0327_cafe_monolog_2",
+        "category": "cafe",
+        "text": "",
+        "text_original": "私の部屋にある本を、少し持ってこようかな……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_cafe_monolog_2.ogg"
+      },
+      {
+        "description": "ch0327_cafe_monolog_3",
+        "category": "cafe",
+        "text": "",
+        "text_original": "落ち着いて座れるところは……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_cafe_monolog_3.ogg"
+      },
+      {
+        "description": "ch0327_cafe_monolog_4",
+        "category": "cafe",
+        "text": "",
+        "text_original": "天日干しをしたほうが良さそうです！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_cafe_monolog_4.ogg"
+      },
+      {
+        "description": "ch0327_cafe_monolog_5",
+        "category": "cafe",
+        "text": "",
+        "text_original": "ふふっ。良いアイデアが浮かんできました！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_cafe_monolog_5.ogg"
+      },
+      {
+        "description": "ch0327_commonskill",
+        "category": "battle",
+        "text": "",
+        "text_original": "ご褒美をあげるわ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_commonskill.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_1",
+        "category": "event",
+        "text": "",
+        "text_original": "その……待っている間、アトラクションにでも乗りますか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_2_1",
+        "category": "event",
+        "text": "",
+        "text_original": "「よくもまあ、好き勝手暴れてくれたわね。」",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_2_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_2_2",
+        "category": "event",
+        "text": "",
+        "text_original": "よしっ！このトーンならバッチリですね！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_2_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_3_1",
+        "category": "event",
+        "text": "",
+        "text_original": "この格好……すごく人目が気になりますね……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_3_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_3_2",
+        "category": "event",
+        "text": "",
+        "text_original": "悪役なのに、どうしてこんなに人気なんでしょう？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_3_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_4_1",
+        "category": "event",
+        "text": "",
+        "text_original": "たまには図書館から出て、お出かけするのも良いものですね！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_4_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlobby_4_2",
+        "category": "event",
+        "text": "",
+        "text_original": "一緒に見て回りませんか？――あっ、エラの設定的にまだダメでしょうか！？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlobby_4_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_1_1",
+        "category": "event",
+        "text": "",
+        "text_original": "「遅いわよ、この愚図」",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_1_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_1_2",
+        "category": "event",
+        "text": "",
+        "text_original": "あっ、先生！今、ちょうどセリフの練習をしていたんです！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_1_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_2",
+        "category": "event",
+        "text": "",
+        "text_original": "「あら？ようやく、このエラ様に降伏する気になったのかしら？」",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_season_1",
+        "category": "event",
+        "text": "",
+        "text_original": "先生と自警団のお二方、とっても楽しそうです！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_season_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_season_2",
+        "category": "event",
+        "text": "",
+        "text_original": "あーあー、こほん。……演技のトーンを変えたほうが良いでしょうか？ちょっと喉への負担が大きくて……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_season_2.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_season_end_1",
+        "category": "event",
+        "text": "",
+        "text_original": "ふぅ！無事に終わりましたね！私……なんだか緊張してたみたいです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_season_end_1.ogg"
+      },
+      {
+        "description": "ch0327_eventlogin_season_end_2",
+        "category": "event",
+        "text": "",
+        "text_original": "楽しかったですね、先生！それでは、またお会いしましょう！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_eventlogin_season_end_2.ogg"
+      },
+      {
+        "description": "ch0327_exskill_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "闇の力に抱かれなさい！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_1.ogg"
+      },
+      {
+        "description": "ch0327_exskill_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "消え失せるがいいわ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_2.ogg"
+      },
+      {
+        "description": "ch0327_exskill_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "全員同じ場所にいてくれて、助かったわ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_3.ogg"
+      },
+      {
+        "description": "ch0327_exskill_level_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "段々とクセになってくるわよ？楽しんでみたら？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_level_1.ogg"
+      },
+      {
+        "description": "ch0327_exskill_level_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "光栄に思いなさい、オーッホッホッホ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_level_2.ogg"
+      },
+      {
+        "description": "ch0327_exskill_level_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "これでとどめよ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exskill_level_3.ogg"
+      },
+      {
+        "description": "ch0327_exweapon_get",
+        "category": "growup",
+        "text": "",
+        "text_original": "「ついに、闇の杖が我が手に！」なんて、どうでしょうか？エラっぽいセリフになったでしょうか……？いつもありがとうございます、先生。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_exweapon_get.ogg"
+      },
+      {
+        "description": "ch0327_formation_in_1",
+        "category": "formation",
+        "text": "",
+        "text_original": "私の力が必要なのかしら？仕方ないわね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_formation_in_1.ogg"
+      },
+      {
+        "description": "ch0327_formation_in_2",
+        "category": "formation",
+        "text": "",
+        "text_original": "あら、悪の騎士団と一緒に行きたいのかしら？ふふっ。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_formation_in_2.ogg"
+      },
+      {
+        "description": "ch0327_formation_select",
+        "category": "formation",
+        "text": "",
+        "text_original": "あっ！先生！えへへっよろしくお願いします。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_formation_select.ogg"
+      },
+      {
+        "description": "ch0327_gachaget",
+        "category": "growup",
+        "text": "",
+        "text_original": "「本に閉じ込められた物語のように――お前たちも封印してあげる！オーッホッホッホ！！」こんな感じでしょうか？先生……よろしくお願いします！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_gachaget.ogg"
+      },
+      {
+        "description": "ch0327_growup_1",
+        "category": "growup",
+        "text": "",
+        "text_original": "いつもありがとうございます、先生。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_growup_1.ogg"
+      },
+      {
+        "description": "ch0327_growup_2",
+        "category": "growup",
+        "text": "",
+        "text_original": "知識が増えると、色々なことができるようになる……私は、それがとても嬉しいんです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_growup_2.ogg"
+      },
+      {
+        "description": "ch0327_growup_3",
+        "category": "growup",
+        "text": "",
+        "text_original": "一緒に、色々な本を読みませんか？絵本、小説、童話――漫画でも、なんでも構いません。先生となら、なんでも。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_growup_3.ogg"
+      },
+      {
+        "description": "ch0327_growup_4",
+        "category": "growup",
+        "text": "",
+        "text_original": "先生と一緒に強くなりたいです、もっと――もっと！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_growup_4.ogg"
+      },
+      {
+        "description": "ch0327_lobby_1_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "この衣装ですか？うーん、どう説明したらいいのでしょうか……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_1_1.ogg"
+      },
+      {
+        "description": "ch0327_lobby_1_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "……あっ！ネタバレになっちゃいますね！秘密です！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_1_2.ogg"
+      },
+      {
+        "description": "ch0327_lobby_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "速読はあまり良いことではありません。読み落とすこともありますから……普通に読むのが一番ですよ。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_2.ogg"
+      },
+      {
+        "description": "ch0327_lobby_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "この衣装、サイズを調整して作ったので着心地がとてもいいんです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_3.ogg"
+      },
+      {
+        "description": "ch0327_lobby_4_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "エラがいいそうなセリフ、ですか……？うーん……。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_4_1.ogg"
+      },
+      {
+        "description": "ch0327_lobby_4_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "「私に命令するなんて、何様のつもり？」",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_4_2.ogg"
+      },
+      {
+        "description": "ch0327_lobby_4_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "こういうの、とかでしょうか……？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_4_3.ogg"
+      },
+      {
+        "description": "ch0327_lobby_5",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生にオススメの本があるんです！健康に関するとても興味深い本でして！よかったら今度お持ちしますね！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_lobby_5.ogg"
+      },
+      {
+        "description": "ch0327_login_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "お待ちしていました、先生！椅子にフカフカのクッションを置いておきましたよ。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_login_1.ogg"
+      },
+      {
+        "description": "ch0327_login_2_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "「遅いっ。」「何をグズグズしているの？」",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_login_2_1.ogg"
+      },
+      {
+        "description": "ch0327_login_2_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "うーん……もうちょっと感情を強くしたほうが……。あ！先生、いらっしゃったんですね。こんにちは！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_login_2_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_1_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ヘヴィキャリバーズ、無駄な抵抗はやめたほうがいいわ。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_1_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_1_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "さあ、大人しくエラ様のおもちゃになりなさい♥",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_1_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_1_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "これでおしまいよ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_1_3.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_2_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "くっ、エラめ……魔法少女は絶対に諦めません！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_2_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_2_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ホワイト、最後まで一緒に頑張りましょう！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_2_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_2_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "く、くぅっ……！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_2_3.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_3_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "良かったです！えへへ、ありがとうございま――",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_3_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_3_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "（……ちょっとくらい、からかっても許されるでしょうか？）",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_3_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_3_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "（ちょっとだけ……役に入り込んじゃってる今だけ）",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_3_3.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_4_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "誰が口を開いていいと言ったのかしら？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_4_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_4_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ご主人様の命令を守れないなんて――",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_4_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_4_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "どうやら、躾が足りなかったみたいね？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_4_3.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_5_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "なーんて……冗談です♪",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_5_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_5_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "『ユーモアの鍛え方』に書いてあったんです。冗談を言い合える関係は親密だ、って！えへへ……ダメ、でしたでしょうか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_5_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_6_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "（先生と一緒に過ごす時間……楽しいです）",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_6_1.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_6_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "（幸せだなぁ……）",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_6_2.ogg"
+      },
+      {
+        "description": "ch0327_memoriallobby_6_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "（これからも、もっと――もっと……！）",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_memoriallobby_6_3.ogg"
+      },
+      {
+        "description": "ch0327_relationship_up_1",
+        "category": "growup",
+        "text": "",
+        "text_original": "先生という本があるのなら――私は、隅々まで読んでみたいです。一字一句漏らさず、全部。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_relationship_up_1.ogg"
+      },
+      {
+        "description": "ch0327_relationship_up_2",
+        "category": "growup",
+        "text": "",
+        "text_original": "愛について、知識としては理解したんですが、やっぱり分からなくて……もう少し、学んでみたいです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_relationship_up_2.ogg"
+      },
+      {
+        "description": "ch0327_relationship_up_3",
+        "category": "growup",
+        "text": "",
+        "text_original": "書物で得られる知識はたくさんありますが、書物にないものはどうしたら知ることができるんでしょうか？……例えば先生が私をどう思っていらっしゃるか、とか。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_relationship_up_3.ogg"
+      },
+      {
+        "description": "ch0327_relationship_up_4",
+        "category": "growup",
+        "text": "",
+        "text_original": "どんなことでも、全力で臨みたいです。図書委員のお仕事も……先生のことも。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_relationship_up_4.ogg"
+      },
+      {
+        "description": "ch0327_season_birthday_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "今日は私の誕生日なんです。その……先生からのプレゼント、期待してもいいでしょうか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_birthday_1.ogg"
+      },
+      {
+        "description": "ch0327_season_birthday_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生自身がプレゼントになってくださっても、いいんですよ。そうだと……嬉しいです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_birthday_2.ogg"
+      },
+      {
+        "description": "ch0327_season_birthday_player_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生、お誕生日おめでとうございます！人生の1ページがまた捲られましたね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_birthday_player_1.ogg"
+      },
+      {
+        "description": "ch0327_season_birthday_player_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "その本に、私の名前がこれまでも――これからも、刻まれていたら、嬉しいです。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_birthday_player_2.ogg"
+      },
+      {
+        "description": "ch0327_season_halloween_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ハッピーハロウィーンです！キャンディーをたくさんいただいたので、おすそ分けしますね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_halloween_1.ogg"
+      },
+      {
+        "description": "ch0327_season_halloween_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "あ……でも、このまま悪戯しちゃっても、許されますか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_halloween_2.ogg"
+      },
+      {
+        "description": "ch0327_season_newyear",
+        "category": "lobby",
+        "text": "",
+        "text_original": "あけましておめでとうございます、先生。今年はどんな物語になるのでしょうね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_newyear.ogg"
+      },
+      {
+        "description": "ch0327_season_xmas_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "メリークリスマス！先生は今年、いい子でしたか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_xmas_1.ogg"
+      },
+      {
+        "description": "ch0327_season_xmas_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "……どうして答えてくれないんですか？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_season_xmas_2.ogg"
+      },
+      {
+        "description": "ch0327_tactic_defeat_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_defeat_1.ogg"
+      },
+      {
+        "description": "ch0327_tactic_defeat_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_defeat_2.ogg"
+      },
+      {
+        "description": "ch0327_tactic_in_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "廃墟にしてあげるわ！",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_in_1.ogg"
+      },
+      {
+        "description": "ch0327_tactic_in_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "ふぅん……火の海が似合いそうな場所ね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_in_2.ogg"
+      },
+      {
+        "description": "ch0327_tactic_victory_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "やっと静かになったわね。",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_victory_1.ogg"
+      },
+      {
+        "description": "ch0327_tactic_victory_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "みんな、ラクになったかしら？",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/ch0327_tactic_victory_2.ogg"
+      },
+      {
+        "description": "CH0327_Title",
+        "category": "lobby",
+        "text": "",
+        "text_original": "こ、こほん……ぶる～あ～かいぶ♥",
+        "file": "https://static.kivo.wiki/voices/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/jp/CH0327_Title.ogg"
+      }
+    ],
     "voice_cn": [],
     "voice_kr": [],
     "gallery": [
@@ -103,61 +815,388 @@
           "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0327_spr_99.png",
           "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0327_spr_14.png"
         ]
+      },
+      {
+        "title": "官方图集",
+        "images": [
+          "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/HY_eRX0bUAA5LFT.jpg",
+          "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/HY55kC3aUAA8V1T.jpg"
+        ]
       }
     ],
-    "gift_data": null,
-    "furniture": null,
+    "gift_data": [
+      {
+        "id": 271,
+        "favorability": 40
+      },
+      {
+        "id": 272,
+        "favorability": 40
+      },
+      {
+        "id": 54,
+        "favorability": 60
+      },
+      {
+        "id": 61,
+        "favorability": 40
+      },
+      {
+        "id": 86,
+        "favorability": 40
+      },
+      {
+        "id": 55,
+        "favorability": 40
+      },
+      {
+        "id": 79,
+        "favorability": 240
+      },
+      {
+        "id": 95,
+        "favorability": 40
+      },
+      {
+        "id": 142,
+        "favorability": 180
+      }
+    ],
+    "furniture": [
+      2114
+    ],
     "character_datas": [
       {
-        "character_id": 0,
+        "character_id": 10155,
         "dev_name": "CH0327",
         "combat_style": "default",
-        "type": "",
-        "attack_attribute": "",
-        "defensive_attributes": "",
+        "type": "Dealer",
+        "attack_attribute": "Explosive",
+        "defensive_attributes": "Light",
         "is_groupc_control": false,
-        "team_position": "",
-        "battlefield_position": "",
-        "rarity": 0,
+        "team_position": "MIDDLE",
+        "battlefield_position": "STRIKER",
+        "rarity": 3,
         "limited": false,
-        "outdoor_adaptability": "",
-        "indoor_adaptability": "",
-        "street_adaptability": "",
-        "equipment": null,
-        "cultivate_material": [],
+        "outdoor_adaptability": "B",
+        "indoor_adaptability": "D",
+        "street_adaptability": "S",
+        "equipment": [
+          7,
+          6,
+          3
+        ],
+        "cultivate_material": [
+          410,
+          409,
+          408,
+          407,
+          374,
+          373,
+          372,
+          185,
+          183,
+          182,
+          179,
+          51,
+          48,
+          46,
+          40,
+          19
+        ],
         "favorite_equipment": 0,
         "skill": {
-          "ex_skill": [],
-          "passive_skill": []
+          "ex_skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_icon/Fr1iaJ5TDMS9KPRKbPKQqk0tFpdC07Px.png",
+              "title": "就用这招把你干掉！",
+              "title_cn": "",
+              "preview": "https://static.kivo.wiki/videos/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_preview/66DSznlimlR47uJRX0ntXWnsuB9v2EYZ.mp4",
+              "max_level": 5,
+              "link_student_id": 0,
+              "is_passive_skill": false,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 4,
+                  "describe": "对圆形范围内的敌人，造成攻击力593%的伤害"
+                },
+                {
+                  "cost": 4,
+                  "describe": "对圆形范围内的敌人，造成攻击力682%的伤害"
+                },
+                {
+                  "cost": 4,
+                  "describe": "对圆形范围内的敌人，造成攻击力860%的伤害"
+                },
+                {
+                  "cost": 4,
+                  "describe": "对圆形范围内的敌人，造成攻击力949%的伤害"
+                },
+                {
+                  "cost": 4,
+                  "describe": "对圆形范围内的敌人，造成攻击力1127%的伤害"
+                }
+              ]
+            }
+          ],
+          "passive_skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_icon/SEuSw9SGqe71LhAZ6mLa0vzEsbEJqbrk.png",
+              "title": "恶之骑士团，上吧！",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 1,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力28.7%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力30.2%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力31.6%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力37.3%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力38.8%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力40.2%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力46%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力47.4%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力48.8%（持续27秒）"
+                },
+                {
+                  "cost": 0,
+                  "describe": "每30秒，对圆形范围内除自身以外的我方，降低暴击伤害抵抗率16.8%（持续15秒），增加自身攻击力54.6%（持续27秒）"
+                }
+              ]
+            },
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_icon/Rx85cjIdY3nmEqDDEODAUSJyM8lTxnS6.png",
+              "title": "要什么奖励才好呢？",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加14%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加14.7%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加15.4%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加18.2%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加18.9%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加19.6%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加22.4%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加23.1%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加23.8%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加26.6%"
+                }
+              ]
+            },
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_icon/SL9IF6pVsF4gQRfkLLxituqYlTSKKeGZ.png",
+              "title": "发现玩具♡",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力5%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力5.2%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力5.5%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力6.5%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力6.7%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力7%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力7.9%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力8.2%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力8.4%的追加伤害"
+                },
+                {
+                  "cost": 0,
+                  "describe": "攻击时，对中型目标造成攻击力9.4%的追加伤害"
+                }
+              ]
+            }
+          ]
         },
         "basic": [
           {
-            "max_hp": 0,
-            "attack": 0,
-            "defense": 0,
-            "healing": 0,
-            "accuracy": 0,
-            "evasion": 0,
-            "crit": 0,
-            "crit_res": 0,
-            "crit_dmg": 0,
-            "crit_dmg_res": 0,
-            "stability": 0,
-            "range": 0,
-            "cc_power": 0,
-            "cc_res": 0,
-            "recovery_boost": 0,
-            "mag_count": 0
+            "max_hp": 2338,
+            "attack": 359,
+            "defense": 18,
+            "healing": 1764,
+            "accuracy": 750,
+            "evasion": 742,
+            "crit": 214,
+            "crit_res": 100,
+            "crit_dmg": 2,
+            "crit_dmg_res": 0.5,
+            "stability": 1296,
+            "range": 650,
+            "cc_power": 100,
+            "cc_res": 100,
+            "recovery_boost": 1,
+            "mag_count": 15
           }
         ],
         "weapons": {
-          "icon": "",
-          "name": "",
+          "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/Weapon_Icon_26004.png",
+          "name": "Library Ruler",
           "name_cn": "",
-          "description": "",
+          "description": "志美子所使用的突击步枪。<br>即使在图书馆以外，它也是端正行为的好帮手。",
           "description_cn": "",
-          "info": [],
-          "skill": []
+          "info": [
+            {
+              "title": "",
+              "description": ""
+            },
+            {
+              "title": "固有武器最大等级 Lv.30 -> Lv.40 / 解锁被动技能+",
+              "description": "「要什么奖励才好呢？」升级为「要什么奖励才好呢？+」。"
+            },
+            {
+              "title": "固有武器最大等级 Lv.40 -> Lv.50 / 地形适应性强化 街道适应性 S -> SS",
+              "description": "在街道地形造成1.3倍伤害。处于掩体掩护下时掩护成功率增加75%，攻击时无视掩体概率增加75%。"
+            },
+            {
+              "title": "固有武器最大等级 Lv.50 -> Lv.60 / 数据强化 爆发克制伤害增加",
+              "description": "攻击类型为爆发的克制伤害增加10%。"
+            }
+          ],
+          "skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E5%9C%86%E5%A0%82%20%E5%BF%97%E7%BE%8E%E5%AD%90/%E9%AD%94%E6%B3%95/skill_icon/QlL0h5hlTzfocG44G5WEPS0melvDAKHz.png",
+              "title": "要什么奖励才好呢？+",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2000，并且暴击伤害增加14%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2100，并且暴击伤害增加14.7%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2200，并且暴击伤害增加15.4%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2600，并且暴击伤害增加18.2%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2700，并且暴击伤害增加18.9%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加2800，并且暴击伤害增加19.6%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加3200，并且暴击伤害增加22.4%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加3300，并且暴击伤害增加23.1%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加3400，并且暴击伤害增加23.8%"
+                },
+                {
+                  "cost": 0,
+                  "describe": "暴击伤害增加3800，并且暴击伤害增加26.6%"
+                }
+              ]
+            }
+          ]
         }
       }
     ],
@@ -168,10 +1207,10 @@
     "supplementary_uuid": "86ba4e40-4275-4e88-83cb-024f0d33c92e",
     "supplementary_declare_uuid": "e01737f6-f962-4e0e-a031-67dca380f1db",
     "created_at": 1761136715,
-    "updated_at": 1790104494
+    "updated_at": 1796877795
   },
   "message": "OK",
   "success": true,
-  "time": 1796786208,
+  "time": 1796887075,
   "version": "v1.0.0-beta.44"
 }

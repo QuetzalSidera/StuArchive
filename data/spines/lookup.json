@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "spines",
   "description": "Spine asset metadata.",
-  "generated_at": "2026-12-09T03:15:19Z",
+  "generated_at": "2026-12-10T07:21:15Z",
   "id_key": "id",
   "source_index": {
     "path": "spines/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 1808,
-  "alias_count": 1805,
-  "normalized_alias_count": 1805,
+  "total_items": 1810,
+  "alias_count": 1807,
+  "normalized_alias_count": 1807,
   "by_id": {
     "1": {
       "id": 1,
@@ -23516,6 +23516,32 @@
       },
       "detail_path": "spines/1929.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1929.json"
+    },
+    "1930": {
+      "id": 1930,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1930,
+        "name": "CH0327_home",
+        "remark": "",
+        "type": "home"
+      },
+      "detail_path": "spines/1930.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1930.json"
+    },
+    "1931": {
+      "id": 1931,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1931,
+        "name": "CH0327_Emoji",
+        "remark": "技能互动动画",
+        "type": "spr"
+      },
+      "detail_path": "spines/1931.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1931.json"
     }
   },
   "by_alias": {
@@ -28936,6 +28962,12 @@
     ],
     "CH0339_home": [
       "1929"
+    ],
+    "CH0327_home": [
+      "1930"
+    ],
+    "CH0327_Emoji": [
+      "1931"
     ]
   },
   "by_normalized_alias": {
@@ -34356,6 +34388,12 @@
     ],
     "ch0339_home": [
       "1929"
+    ],
+    "ch0327_home": [
+      "1930"
+    ],
+    "ch0327_emoji": [
+      "1931"
     ]
   }
 }
