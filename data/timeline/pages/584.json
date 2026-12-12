@@ -5,7 +5,7 @@
     "max_page": 617,
     "type_num": {
       "AlliedOperation": 14,
-      "BigRaid": 103,
+      "BigRaid": 104,
       "ContentImprovements": 450,
       "Double": 1032,
       "Event": 557,
@@ -22,6 +22,17 @@
       "WebEvent": 136
     },
     "timeline": [
+      {
+        "id": 931,
+        "line_type": "JP",
+        "title": "战术对抗战S3开幕",
+        "image": "",
+        "body_summary": "戦術対抗戦シーズン3（屋内戦）開催",
+        "type": "ContentImprovements",
+        "url": "bluearchive.jp/news/newsJump/173",
+        "start_time": 1639562437,
+        "end_time": 1639562437
+      },
       {
         "id": 237,
         "line_type": "JP",
@@ -120,22 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1469955181743939590",
         "start_time": 1639468800,
         "end_time": 1640026800
-      },
-      {
-        "id": 873,
-        "line_type": "Globle",
-        "title": "国际服主线Vol.2更新",
-        "image": "https://static.kivo.wiki/images/timeline/kwXSvhikGJvLYhHFZsgLnxGFY46eGQGb.jpg",
-        "body_summary": "[Update Preview] Sensei, a new main story, Clockwork Flower Pavane will be released on 12/14 (Tue)! ",
-        "type": "MainStory",
-        "url": "twitter.com/EN_BlueArchive/status/1469924982775955456",
-        "start_time": 1639468800,
-        "end_time": 1639468800
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1796988284,
+  "time": 1797075066,
   "version": "v1.0.0-beta.44"
 }

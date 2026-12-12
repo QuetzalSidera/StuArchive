@@ -7,12 +7,12 @@
     "api_path": "/timeline/",
     "upstream_url": "https://api.kivo.wiki/api/v1/timeline/"
   },
-  "generated_at": "2026-12-11T08:54:04Z",
+  "generated_at": "2026-12-12T09:10:13Z",
   "list_key": "timeline",
   "id_key": "id",
   "max_page": 617,
   "synced_pages": 617,
-  "total_items": 6164,
+  "total_items": 6165,
   "details_synced": 0,
   "details_enabled": false,
   "items": [
@@ -53147,6 +53147,17 @@
       "end_time": 1687805960
     },
     {
+      "id": 1447,
+      "line_type": "Globle",
+      "title": "国际服总力战 Perorodzilla (Indoor) 4",
+      "image": "https://static.kivo.wiki/images/timeline/Ic0Z4K70p47QmteclIUQj3LUL5TDSqS3.jpg",
+      "body_summary": "[Total Assault Open Notice] The Total Assault - has opened at 2:00 on 6/20 (Tue) (UTC)! Official Dis",
+      "type": "Raid",
+      "url": "twitter.com/EN_BlueArchive/status/1671050255272648704",
+      "start_time": 1687226420,
+      "end_time": 1687805960
+    },
+    {
       "id": 701,
       "line_type": "JP",
       "title": "活动「夏の特殊作戦！ RABBIT小隊と消えたエビの謎」PV公开",
@@ -72139,7 +72150,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/timeline/?page=617",
       "path": "timeline/pages/617.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/pages/617.json",
-      "item_count": 4
+      "item_count": 5
     }
   ],
   "details": [],
