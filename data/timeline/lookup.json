@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-12T09:10:13Z",
+  "generated_at": "2026-12-13T07:19:26Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6164,
-  "alias_count": 6152,
-  "normalized_alias_count": 6141,
+  "total_items": 6185,
+  "alias_count": 6174,
+  "normalized_alias_count": 6163,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -31,6 +31,60 @@
       "detail_path": "timeline/6270.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6270.json"
     },
+    "6347": {
+      "id": 6347,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6347,
+        "line_type": "JP",
+        "title": "迷你剧情「怪しい配送業者」追加",
+        "image": "https://static.kivo.wiki/images/timeline/BOGFmu3ZNGyTgSRQ3RJlhuVpA1bkxefn.jpg",
+        "body_summary": "【ミニストーリー追加・予告】 2026年12月16日(水)11:00より、ミニストーリー「怪しい配送業者」が追加されます！ ぜひ楽しみにしていてくださいね、先生♪ #ブルアカ",
+        "type": "OtherStory",
+        "url": "x.com/Blue_ArchiveJP/status/2131947655874158629",
+        "start_time": 1797390000,
+        "end_time": 1797390000
+      },
+      "detail_path": "timeline/6347.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6347.json"
+    },
+    "6335": {
+      "id": 6335,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6335,
+        "line_type": "JP",
+        "title": "大决战：市街地戦・KAITEN FX Mk.0 #3",
+        "image": "https://static.kivo.wiki/images/timeline/xa5G4ezvPx366krMpgxoGILfrrLrP4T4.jpg",
+        "body_summary": "【大決戦・予告】 2026年12月16日(水)11:00より、大決戦「市街地戦・KAITEN FX Mk.0」を開幕します！ 今回難易度「Torment」に挑戦できる防御タイプは「軽装備」と「弾力装甲",
+        "type": "BigRaid",
+        "url": "x.com/Blue_ArchiveJP/status/2131660527420235794",
+        "start_time": 1797390000,
+        "end_time": 1797969599
+      },
+      "detail_path": "timeline/6335.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6335.json"
+    },
+    "6342": {
+      "id": 6342,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6342,
+        "line_type": "JP",
+        "title": "任务Hard2倍#60",
+        "image": "https://static.kivo.wiki/images/timeline/pfuQRIFk6AvXaEFwpM7DEhm19VzJ7LaX.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/717",
+        "start_time": 1797364800,
+        "end_time": 1797969599
+      },
+      "detail_path": "timeline/6342.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6342.json"
+    },
     "6227": {
       "id": 6227,
       "source_path": "timeline/index.json",
@@ -49,6 +103,60 @@
       "detail_path": "timeline/6227.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6227.json"
     },
+    "6355": {
+      "id": 6355,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6355,
+        "line_type": "CN",
+        "title": "铃美（魔法）",
+        "image": "https://static.kivo.wiki/images/timeline/8RXoBpIjzS2Zq2kcKT9vaP5YXCcNRhr0.jpg",
+        "body_summary": "//////////档案启封////////// ■ 铃美（魔法） 作为崔尼蒂自警团潜伏行动的一环，她被迫穿上了魔法少女的服装。 她对魔法少女几乎一无所知，而且也很害怕在众人面前露面，但她还是靠着自己",
+        "type": "Other",
+        "url": "weibo.com/6011443154/RvAVYhck9",
+        "start_time": 1797055200,
+        "end_time": 1797055200
+      },
+      "detail_path": "timeline/6355.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6355.json"
+    },
+    "6354": {
+      "id": 6354,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6354,
+        "line_type": "CN",
+        "title": "兰舞",
+        "image": "https://static.kivo.wiki/images/timeline/T9NhlAp4RQgJYYfYsREbjoj5mWmyi3MV.jpg",
+        "body_summary": "//////////档案启封////////// ■ 兰舞 咕咚咕咚头盔团的队长。 深受部下信赖的领导者。虽然什么事情都愿意尝试，但运气似乎不是特别好。 “就这点本事还敢嘚瑟！” ​​​",
+        "type": "Other",
+        "url": "weibo.com/6011443154/RvzKUmtkA",
+        "start_time": 1797044400,
+        "end_time": 1797044400
+      },
+      "detail_path": "timeline/6354.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6354.json"
+    },
+    "6353": {
+      "id": 6353,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6353,
+        "line_type": "CN",
+        "title": "限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "image": "https://static.kivo.wiki/images/timeline/n9BBlKdxOF2chWQC1Bykyj1SW278nt9g.png",
+        "body_summary": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV 为了阻止游乐园里发生的某起事件，铃美、玲纱与志美子化身魔法少女潜入其中。 尽管各自心怀迷茫，她们还是选择了",
+        "type": "OutsideGames",
+        "url": "weibo.com/6011443154/RvqkqpKsA",
+        "start_time": 1796958000,
+        "end_time": 1796958000
+      },
+      "detail_path": "timeline/6353.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6353.json"
+    },
     "6226": {
       "id": 6226,
       "source_path": "timeline/index.json",
@@ -66,6 +174,96 @@
       },
       "detail_path": "timeline/6226.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6226.json"
+    },
+    "6352": {
+      "id": 6352,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6352,
+        "line_type": "CN",
+        "title": "【现在是——基沃托斯时间！】#8",
+        "image": "https://static.kivo.wiki/images/timeline/sKFLyfkNfGxwqs1VpA7OI4h8ywm764Wl.jpg",
+        "body_summary": "《蔚蓝档案》特别前瞻【现在是——基沃托斯时间！】第八期！ 聚焦沙勒最硬核的攻略秘籍！直击基沃托斯最前沿的神秘八卦？！ 无论你所在何地无论你身处何时，欢迎锁定【现在是——基沃托斯时间！】 本期内容老师将",
+        "type": "OutsideGames",
+        "url": "weibo.com/6011443154/RvjKu6d2Q",
+        "start_time": 1796897700,
+        "end_time": 1796897700
+      },
+      "detail_path": "timeline/6352.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6352.json"
+    },
+    "6356": {
+      "id": 6356,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6356,
+        "line_type": "CN",
+        "title": "阿洛娜的日程笔记（第33期）",
+        "image": "https://static.kivo.wiki/images/timeline/cd0oCJf8arJZ4VN5hcJMg5JJgbYdJm3K.png",
+        "body_summary": "\"欢迎连接什亭之箱，老师。\" 老师！阿洛娜有一个特大新闻要报告——红冬学院的出版部好像在筹备一场冬日里的盛大活动哦！而且阿洛娜听说，玲纱和铃美两位同学最近一直在偷偷练习什么\"魔法少女\"的变身台词！阿洛",
+        "type": "Other",
+        "url": "weibo.com/ttarticle/p/show?id=2309405374637109543281",
+        "start_time": 1796896800,
+        "end_time": 1796896800
+      },
+      "detail_path": "timeline/6356.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6356.json"
+    },
+    "6351": {
+      "id": 6351,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6351,
+        "line_type": "CN",
+        "title": "【综合战术测试 • 射击测试】#13",
+        "image": "https://static.kivo.wiki/images/timeline/WviM0CInacurFRguSWXuHuvVQU9ixu87.jpg",
+        "body_summary": "【综合战术测试 • 射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑",
+        "type": "MiniBattle",
+        "url": "weibo.com/6011443154/Rv8Eu26gi",
+        "start_time": 1796882400,
+        "end_time": 1797451199
+      },
+      "detail_path": "timeline/6351.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6351.json"
+    },
+    "6350": {
+      "id": 6350,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6350,
+        "line_type": "CN",
+        "title": "限时复刻招募【威震七海的温柔月光】 & 【扰乱夏日的无情艳阳】",
+        "image": "https://static.kivo.wiki/images/timeline/p6YsUCt5CKiuadsTPCnsVnGLcovXQbSA.jpg",
+        "body_summary": "限时复刻招募活动即将开启，请老师不要错过哦！ ■ 招募时间 12月10日 14:00 ~ 12月17日 13:59 限时限定复刻招募【威震七海的温柔月光】即将开启！ 在本次招募中，3★限定成员“日奈（",
+        "type": "Gacha",
+        "url": "weibo.com/6011443154/Rv7tqsggz",
+        "start_time": 1796882400,
+        "end_time": 1797487199
+      },
+      "detail_path": "timeline/6350.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6350.json"
+    },
+    "6349": {
+      "id": 6349,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6349,
+        "line_type": "CN",
+        "title": "律家具互动更新",
+        "image": "https://static.kivo.wiki/images/timeline/lAxyJhDVlhM8Uo6G0NkDmQaQghMNAJxh.gif",
+        "body_summary": "全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 12月10日 14:00后 ■ 互动更新 • 律 & 雕刻工作台 放置雕刻石材",
+        "type": "ContentImprovements",
+        "url": "weibo.com/6011443154/RuY2VA7rK",
+        "start_time": 1796882400,
+        "end_time": 1796882400
+      },
+      "detail_path": "timeline/6349.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6349.json"
     },
     "6320": {
       "id": 6320,
@@ -128,7 +326,7 @@
       "item": {
         "id": 6331,
         "line_type": "JP",
-        "title": " 联合火力演习#57",
+        "title": " 联合火力演习#58",
         "image": "https://static.kivo.wiki/images/timeline/5Zqkm99HcYiXknpBpaghxeQal88GE5Su.jpg",
         "body_summary": "【合同火力演習・予告】 2026年12月9日(水)メンテナンス終了後、合同火力演習「突破演習」が開催されます！ 特殊ルールを確認しながら、クリアを目指してぜひ挑戦してみてください♪ #ブルアカ",
         "type": "MiniBattle",
@@ -146,7 +344,7 @@
       "item": {
         "id": 6333,
         "line_type": "JP",
-        "title": "指名手配2倍#61",
+        "title": "指名手配2倍#62",
         "image": "https://static.kivo.wiki/images/timeline/yFoR01y0sCOgM9nib5Oye3fKgx4g8p0t.jpg",
         "body_summary": "【キャンペーン予告】 2026年12月9日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年12月9日(水)4:00 ～ 2026年12",
         "type": "Double",
@@ -228,6 +426,24 @@
       },
       "detail_path": "timeline/6326.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6326.json"
+    },
+    "6348": {
+      "id": 6348,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6348,
+        "line_type": "CN",
+        "title": "律",
+        "image": "https://static.kivo.wiki/images/timeline/py7Pr9nMVWSvxNlmWdkb7EV8jtdWYVVb.jpg",
+        "body_summary": "//////////档案启封////////// ■ 律 从事不法走私的非官方社团“特殊交易部”的执行责任人。 其实是特殊交易部最初的建立者，也是特殊交易部的武力担当。性格乐观且单纯，享受着社团活动。",
+        "type": "Other",
+        "url": "weibo.com/6011443154/RuOCqph4c",
+        "start_time": 1796612400,
+        "end_time": 1796612400
+      },
+      "detail_path": "timeline/6348.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6348.json"
     },
     "6323": {
       "id": 6323,
@@ -650,7 +866,7 @@
       "item": {
         "id": 6305,
         "line_type": "CN",
-        "title": "例行维护 #70",
+        "title": "例行维护 #71",
         "image": "https://static.kivo.wiki/images/timeline/w0nF9UiChTOvg1x3phQFHjeqcLNJe67p.jpg",
         "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月26日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
         "type": "Maintenance",
@@ -660,6 +876,24 @@
       },
       "detail_path": "timeline/6305.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6305.json"
+    },
+    "6285": {
+      "id": 6285,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6285,
+        "line_type": "CN",
+        "title": "总力战：格武拉 • 野外战 #3",
+        "image": "https://static.kivo.wiki/images/timeline/n7ltjpgsIHUufzuaObb9tAbmS9RdYTsT.png",
+        "body_summary": "神名十文字是一个自称为神圣求道者的人工智能系统。追随它的10名先知目前正在基沃托斯各地出没。 格武拉是神名十文字的第5个先知，它原本是极地研究基地的一台无人探测机，受到不明AI骇入后，不断自我进化，最",
+        "type": "Raid",
+        "url": "bluearchive-cn.com/news/2020",
+        "start_time": 1795687200,
+        "end_time": 1796241599
+      },
+      "detail_path": "timeline/6285.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6285.json"
     },
     "6286": {
       "id": 6286,
@@ -877,6 +1111,24 @@
       "detail_path": "timeline/6287.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6287.json"
     },
+    "6341": {
+      "id": 6341,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6341,
+        "line_type": "JP",
+        "title": "课程表2倍#49 & 学院交流会2倍#49",
+        "image": "https://static.kivo.wiki/images/timeline/AVJWrAshFETvkpR6ywMGcF7wviuxAhAc.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/717",
+        "start_time": 1795550400,
+        "end_time": 1796155199
+      },
+      "detail_path": "timeline/6341.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6341.json"
+    },
     "6310": {
       "id": 6310,
       "source_path": "timeline/index.json",
@@ -1021,24 +1273,6 @@
       "detail_path": "timeline/6223.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6223.json"
     },
-    "6285": {
-      "id": 6285,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6285,
-        "line_type": "CN",
-        "title": "总力战：格武拉 • 野外战 #3",
-        "image": "https://static.kivo.wiki/images/timeline/n7ltjpgsIHUufzuaObb9tAbmS9RdYTsT.png",
-        "body_summary": "神名十文字是一个自称为神圣求道者的人工智能系统。追随它的10名先知目前正在基沃托斯各地出没。 格武拉是神名十文字的第5个先知，它原本是极地研究基地的一台无人探测机，受到不明AI骇入后，不断自我进化，最",
-        "type": "Raid",
-        "url": "bluearchive-cn.com/news/2020",
-        "start_time": 1795269642,
-        "end_time": 1795269642
-      },
-      "detail_path": "timeline/6285.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6285.json"
-    },
     "6273": {
       "id": 6273,
       "source_path": "timeline/index.json",
@@ -1118,7 +1352,7 @@
       "item": {
         "id": 6254,
         "line_type": "CN",
-        "title": " 【综合战术测试 • 突破测试】#10",
+        "title": " 【综合战术测试 • 突破测试】#11",
         "image": "https://static.kivo.wiki/images/timeline/ainiMmEzU74G7Z9ulMSN4ScpVvsWmVCl.png",
         "body_summary": "\"欢迎连接【什亭之箱】，老师。\" 在【基沃托斯综合战术测试】中可以评估学员们的战斗能力，根据成绩还能获得特别奖励。 每个考场都有各自的【特殊规则】，按照规则越快完成测试，获得的分数也越高！ ■ 活动简",
         "type": "MiniBattle",
@@ -1208,7 +1442,7 @@
       "item": {
         "id": 6267,
         "line_type": "JP",
-        "title": " 大决战：屋外戦・ゴズ #3",
+        "title": " 大决战：屋内戦・ゴズ #1",
         "image": "https://static.kivo.wiki/images/timeline/pMAmqjgUuFtIAKfOOmSso2UwRKB65mSi.png",
         "body_summary": "【大決戦・予告】 2026年11月18日(水)11:00より、大決戦「屋内戦・ゴズ」を開催します！ 「ゴズ」はEXスキル「スクリームライダー」など、各フェーズで範囲攻撃を行ってきます…。 編成に全体移",
         "type": "BigRaid",
@@ -1532,7 +1766,7 @@
       "item": {
         "id": 6263,
         "line_type": "CN",
-        "title": "例行维护 #69",
+        "title": "例行维护 #70",
         "image": "https://static.kivo.wiki/images/timeline/uYAp1B8OUfkpjiuiEld3qy7JTWZULlAe.jpg",
         "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 11月12日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
         "type": "Maintenance",
@@ -1723,23 +1957,23 @@
       "detail_path": "timeline/6229.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6229.json"
     },
-    "6233": {
-      "id": 6233,
+    "6343": {
+      "id": 6343,
       "source_path": "timeline/index.json",
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
       "item": {
-        "id": 6233,
-        "line_type": "Globle",
-        "title": "国际服制约解除作战：赛特之怒 #16",
-        "image": "https://static.kivo.wiki/images/timeline/wySKs5OcSNNssBq6hHon5dsluPsqRRqy.jpg",
-        "body_summary": "[Final Restriction Release Preview] Final Restriction Release - The Fury of Set (Defense Type: Light",
-        "type": "MiniBattle",
-        "url": "x.com/EN_BlueArchive/status/2118236873344925706",
-        "start_time": 1794406316,
-        "end_time": 1794406316
+        "id": 6343,
+        "line_type": "JP",
+        "title": "日服账号继承登记申请开始受理",
+        "image": "https://static.kivo.wiki/images/timeline/7nBCE5taLDWSka1weQndbqeG8HNvOF7M.png",
+        "body_summary": "【アカウント引き継ぎ開始】 『ブルーアーカイブ』パブリッシャー変更に伴う、アカウント引き継ぎ申請の受付を開始しました。 お手数ですが下記ページの内容をご確認のうえ、お手続きをお願いいたします。 ▼詳細",
+        "type": "Other",
+        "url": "x.com/Blue_ArchiveJP/status/2120457864498266570",
+        "start_time": 1794394800,
+        "end_time": 1794394800
       },
-      "detail_path": "timeline/6233.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6233.json"
+      "detail_path": "timeline/6343.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6343.json"
     },
     "6218": {
       "id": 6218,
@@ -1754,7 +1988,7 @@
         "type": "Event",
         "url": "x.com/Blue_ArchiveJP/status/2119339271752728835",
         "start_time": 1794391200,
-        "end_time": 1795082400
+        "end_time": 1795600800
       },
       "detail_path": "timeline/6218.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6218.json"
@@ -1795,6 +2029,24 @@
       "detail_path": "timeline/6264.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6264.json"
     },
+    "6340": {
+      "id": 6340,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6340,
+        "line_type": "JP",
+        "title": "「仮想適性試験BETA版」调查问卷",
+        "image": "https://static.kivo.wiki/images/timeline/P123fTzaqk1GfDnxUq9uPjFBNL9NfHEU.jpg",
+        "body_summary": "【お知らせ】 先生、先日お伝えした「仮想適性試験BETA」に関するアンケートを実施いたします！ アンケートにご協力いただいた先生には後日プレゼントをお送りしますので、たくさんのご意見・ご感想をお待ちし",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2120380981563871497",
+        "start_time": 1794369600,
+        "end_time": 1794369600
+      },
+      "detail_path": "timeline/6340.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6340.json"
+    },
     "6266": {
       "id": 6266,
       "source_path": "timeline/index.json",
@@ -1820,7 +2072,7 @@
       "item": {
         "id": 6178,
         "line_type": "JP",
-        "title": "联合火力演习#56",
+        "title": "联合火力演习#57",
         "image": "https://static.kivo.wiki/images/timeline/trmguuzmPK97jt2CYmXQMnUiU4JKngmv.jpg",
         "body_summary": "【新情報⑫】 11月11日(水)メンテナンス後より、合同火力演習「防御演習」が開催されます！ 地形：屋内戦 防御タイプ：軽装備 ▼開催期間 2026年11月11日(水) メンテナンス後 ~ 11月18",
         "type": "MiniBattle",
@@ -1849,6 +2101,24 @@
       "detail_path": "timeline/6177.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6177.json"
     },
+    "6233": {
+      "id": 6233,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6233,
+        "line_type": "Globle",
+        "title": "国际服制约解除作战：赛特之怒 #16",
+        "image": "https://static.kivo.wiki/images/timeline/wySKs5OcSNNssBq6hHon5dsluPsqRRqy.jpg",
+        "body_summary": "[Final Restriction Release Preview] Final Restriction Release - The Fury of Set (Defense Type: Light",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/2118236873344925706",
+        "start_time": 1794362400,
+        "end_time": 1796669999
+      },
+      "detail_path": "timeline/6233.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6233.json"
+    },
     "6171": {
       "id": 6171,
       "source_path": "timeline/index.json",
@@ -1856,7 +2126,7 @@
       "item": {
         "id": 6171,
         "line_type": "JP",
-        "title": "课程表2倍#46 & 学院交流会2倍#46",
+        "title": "课程表2倍#48 & 学院交流会2倍#48",
         "image": "https://static.kivo.wiki/images/timeline/v0NWBU0ETy4LojEs0oB6ajefw7zbESgh.jpg",
         "body_summary": "【新情報④】 期間限定で「ドロップ量2倍キャンペーン」と「先生レベル経験値2倍キャンペーン」の開催が決定です！ それぞれのキャンペーンスケジュールはこちら！ #ブルアカ #ブルアカらいぶ秋の夜長SP",
         "type": "Double",
@@ -1911,7 +2181,7 @@
         "id": 6237,
         "line_type": "Globle",
         "title": "国际服卡池「Sensei's hand truly is Warm.」",
-        "image": "https://static.kivo.wiki/images/timeline/B82goXVbKMurfY6PzTv5d7JSjFPbFS7g.jpg",
+        "image": "https://static.kivo.wiki/images/timeline/39PzmFJ66TxmjLcBlgwxed52enDW8KjK.jpg",
         "body_summary": "[Unique Pick-Up Recruitment Preview] A New Unique Pick-Up Recruitment will begin on 11/10 (Tue)! 💌Pi",
         "type": "Gacha",
         "url": "x.com/EN_BlueArchive/status/2118603036096344330",
@@ -1929,7 +2199,7 @@
         "id": 6236,
         "line_type": "Globle",
         "title": "国际服卡池「Weigh anchor ! It's time to set Sail !」",
-        "image": "https://static.kivo.wiki/images/timeline/2c4ft3Nn2IQerPOdSILUTayMyGVGgeqe.jpg",
+        "image": "https://static.kivo.wiki/images/timeline/cDWWoDW8HPWNaFYQhFT2eDndTIj1zPAp.jpg",
         "body_summary": "[Unique Pick-Up Recruitment Preview] A New Unique Pick-Up Recruitment will begin on 11/10 (Tue)! 💌Pi",
         "type": "Gacha",
         "url": "x.com/EN_BlueArchive/status/2118599268097519744",
@@ -2011,6 +2281,24 @@
       "detail_path": "timeline/6241.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6241.json"
     },
+    "6235": {
+      "id": 6235,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6235,
+        "line_type": "Globle",
+        "title": "国际服主线第2部Vol 1.  第一章&第二章 更新",
+        "image": "https://static.kivo.wiki/images/timeline/YcXJFATTnfdg3DtFWX5fLqjGmSv3o7VT.jpg",
+        "body_summary": "[Main Story Announcement] Sensei, Chapters 1 and 2 of Main Story Act 2, Vol 1. Flame and Shadow are ",
+        "type": "MainStory",
+        "url": "x.com/EN_BlueArchive/status/2118584168443679226",
+        "start_time": 1794290400,
+        "end_time": 1794290400
+      },
+      "detail_path": "timeline/6235.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6235.json"
+    },
     "6239": {
       "id": 6239,
       "source_path": "timeline/index.json",
@@ -2036,7 +2324,7 @@
       "item": {
         "id": 6170,
         "line_type": "JP",
-        "title": "任务hard2倍#59",
+        "title": "任务Hard2倍#59",
         "image": "https://static.kivo.wiki/images/timeline/a1E1ayZO1hdAsrThW9bov0nmsOkFXFhr.jpg",
         "body_summary": "【新情報④】 期間限定で「ドロップ量2倍キャンペーン」と「先生レベル経験値2倍キャンペーン」の開催が決定です！ それぞれのキャンペーンスケジュールはこちら！ #ブルアカ #ブルアカらいぶ秋の夜長SP",
         "type": "Double",
@@ -2082,24 +2370,6 @@
       },
       "detail_path": "timeline/6099.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6099.json"
-    },
-    "6235": {
-      "id": 6235,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6235,
-        "line_type": "Globle",
-        "title": "国际服主线第2部Vol 1.  第一章&第二章 更新",
-        "image": "https://static.kivo.wiki/images/timeline/YcXJFATTnfdg3DtFWX5fLqjGmSv3o7VT.jpg",
-        "body_summary": "[Main Story Announcement] Sensei, Chapters 1 and 2 of Main Story Act 2, Vol 1. Flame and Shadow are ",
-        "type": "MainStory",
-        "url": "x.com/EN_BlueArchive/status/2118584168443679226",
-        "start_time": 1793974655,
-        "end_time": 1793974655
-      },
-      "detail_path": "timeline/6235.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6235.json"
     },
     "6228": {
       "id": 6228,
@@ -2324,7 +2594,7 @@
       "item": {
         "id": 6230,
         "line_type": "Globle",
-        "title": "国际服活动常驻化「Balancing Schale's Books with the General Student Council」#19",
+        "title": "国际服活动「Balancing Schale's Books with the General Student Council」#19",
         "image": "https://static.kivo.wiki/images/timeline/Wzi6yVOBiFDQy64Mt1b2acn9DKrZvJL1.jpg",
         "body_summary": "[Mini Event Notice] Balancing Schale's Books with the General Student Council is back! Earn enhancem",
         "type": "Event",
@@ -2486,7 +2756,7 @@
       "item": {
         "id": 6202,
         "line_type": "CN",
-        "title": "例行维护 #68",
+        "title": "例行维护 #69",
         "image": "https://static.kivo.wiki/images/timeline/rsu27zDpNDbXRPgF4QB0bjY5XPjeKgKP.jpg",
         "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 10月29日 14:00 开始进行维护更新，预计持续5小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
         "type": "Maintenance",
@@ -2756,7 +3026,7 @@
       "item": {
         "id": 6168,
         "line_type": "JP",
-        "title": "指名手配2倍#60",
+        "title": "指名手配2倍#61",
         "image": "https://static.kivo.wiki/images/timeline/EMgBy2D885Z7oLP8B745e5Dk1f20POhy.jpg",
         "body_summary": "【新情報④】 期間限定で「ドロップ量2倍キャンペーン」と「先生レベル経験値2倍キャンペーン」の開催が決定です！ それぞれのキャンペーンスケジュールはこちら！ #ブルアカ #ブルアカらいぶ秋の夜長SP",
         "type": "Double",
@@ -3392,7 +3662,7 @@
         "type": "Event",
         "url": "x.com/Blue_ArchiveJP/status/2111729128303190284",
         "start_time": 1792551600,
-        "end_time": 1792551600
+        "end_time": 1793156400
       },
       "detail_path": "timeline/6143.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6143.json"
@@ -3566,7 +3836,7 @@
       "item": {
         "id": 6148,
         "line_type": "CN",
-        "title": "例行维护 #67",
+        "title": "例行维护 #68",
         "image": "https://static.kivo.wiki/images/timeline/OQ5jYHn2ul0O65Audt0n0TfUzZjSOptZ.jpg",
         "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 10月15日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
         "type": "Maintenance",
@@ -4052,7 +4322,7 @@
       "item": {
         "id": 6104,
         "line_type": "JP",
-        "title": "联合火力演习#55",
+        "title": "联合火力演习#56",
         "image": "https://static.kivo.wiki/images/timeline/KNesLozCtGPmKHDWIegF8AEsXPvyHCrD.jpg",
         "body_summary": "【合同火力演習・予告】 2026年10月7日(水)メンテナンス終了後より、合同火力演習「護衛演習」が開催されます！ 今回の特殊ルールでは、敵の被ダメージ量が大幅に減少してしまうそうです。 これを解除す",
         "type": "MiniBattle",
@@ -4135,6 +4405,24 @@
       "detail_path": "timeline/6115.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6115.json"
     },
+    "6337": {
+      "id": 6337,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6337,
+        "line_type": "JP",
+        "title": "课程表2倍#47 & 学院交流会2倍#47",
+        "image": "https://static.kivo.wiki/images/timeline/RTcKCBJlLJqi7YxTcGRjq5vc7IUx51ne.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/694",
+        "start_time": 1791316800,
+        "end_time": 1791921599
+      },
+      "detail_path": "timeline/6337.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6337.json"
+    },
     "6121": {
       "id": 6121,
       "source_path": "timeline/index.json",
@@ -4214,10 +4502,10 @@
       "item": {
         "id": 6096,
         "line_type": "Globle",
-        "title": "国际服总力战 Hovercraft (Field) #6",
+        "title": "国际服大决战 Hovercraft (Field) #2",
         "image": "https://static.kivo.wiki/images/timeline/ycqfZ4zeltgd3xZrHPziIdKDEPSFsTfg.png",
         "body_summary": "[Grand Assault Preview] The Grand Assault - Hovercraft (Field Warfare) will start on 10/6 (Tue)! ➡️O",
-        "type": "Raid",
+        "type": "BigRaid",
         "url": "x.com/EN_BlueArchive/status/2105190914020815216",
         "start_time": 1791252000,
         "end_time": 1791831600
@@ -4862,7 +5150,7 @@
       "item": {
         "id": 6075,
         "line_type": "CN",
-        "title": "国服累计登录奖励",
+        "title": "活动【碧波&海风夏日嘉年华！】纪念登录活动",
         "image": "https://static.kivo.wiki/images/timeline/SETRJ1yMkYBUu9mrEuu1NRxCysSmhnfa.jpg",
         "body_summary": "纪念登录活动即将开始，活动期间累计登录游戏，即可获得青辉石和可互动家具，可千万不要错过啦！ ■ 活动时间 09月24日 维护结束后 ~ 10月22日 03:59 ■ 奖励内容 累计登录1天：青辉石×2",
         "type": "Event",
@@ -4872,6 +5160,42 @@
       },
       "detail_path": "timeline/6075.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6075.json"
+    },
+    "6346": {
+      "id": 6346,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6346,
+        "line_type": "CN",
+        "title": "限时活动【夏日天空的约定】",
+        "image": "https://static.kivo.wiki/images/timeline/QjLcgPsLgBbRzThPtxrvvhuHE9cnXhCO.jpg",
+        "body_summary": "#蔚蓝档案‬#蔚蓝档案[超话]#蔚蓝档案超话 老师，维护更新已结束 限时活动【夏日天空的约定】现已开启！ “为公主拉动南瓜马车的小老鼠，究竟来自何处？” 茶话会的三人迎来的特别暑假，又将去往怎样的终点",
+        "type": "Event",
+        "url": "weibo.com/6011443154/5346742029255241",
+        "start_time": 1790244000,
+        "end_time": 1791439199
+      },
+      "detail_path": "timeline/6346.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6346.json"
+    },
+    "6345": {
+      "id": 6345,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6345,
+        "line_type": "CN",
+        "title": "圣娅（泳装）& 莲见（泳装）& 一花（泳装）家具互动更新",
+        "image": "https://static.kivo.wiki/images/timeline/FDGBOkWGvDd9ldJgugF3eEtkcuyeQnsq.gif",
+        "body_summary": "#蔚蓝档案‬#蔚蓝档案[超话]#蔚蓝档案超话 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 09月24日 维护结束后 ■ 互",
+        "type": "ContentImprovements",
+        "url": "weibo.com/6011443154/5345585658860505",
+        "start_time": 1790244000,
+        "end_time": 1790244000
+      },
+      "detail_path": "timeline/6345.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6345.json"
     },
     "6040": {
       "id": 6040,
@@ -4980,6 +5304,24 @@
       },
       "detail_path": "timeline/6029.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6029.json"
+    },
+    "6344": {
+      "id": 6344,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6344,
+        "line_type": "CN",
+        "title": "例行维护 #67",
+        "image": "https://static.kivo.wiki/images/timeline/hZSLuzYMOd2D3cWok9tJmIbhXCMscXWE.jpg",
+        "body_summary": "\"欢迎连接【什亭之箱】，老师。\" 为保证更好的游戏体验，我们计划于 09月24日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
+        "type": "Maintenance",
+        "url": "weibo.com/ttarticle/p/show?id=2309405346370876997888",
+        "start_time": 1790229600,
+        "end_time": 1790244000
+      },
+      "detail_path": "timeline/6344.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6344.json"
     },
     "6067": {
       "id": 6067,
@@ -5286,6 +5628,24 @@
       },
       "detail_path": "timeline/6044.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6044.json"
+    },
+    "6339": {
+      "id": 6339,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6339,
+        "line_type": "JP",
+        "title": "指名手配2倍#60",
+        "image": "https://static.kivo.wiki/images/timeline/FPirTQHnoBHY0Os9Ea7z9opRRcIArINB.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/694",
+        "start_time": 1790107200,
+        "end_time": 1790711999
+      },
+      "detail_path": "timeline/6339.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6339.json"
     },
     "6036": {
       "id": 6036,
@@ -5909,7 +6269,7 @@
         "title": "2026教师节礼物",
         "image": "https://static.kivo.wiki/images/timeline/Na6DHb6oJ9VTg1CnwxKWOgFUR9jJwm0j.jpg",
         "body_summary": "数字、公式与方程，对被称作“天才”的她们而言，也只是再平常不过的事。 但再耀眼的天才也会遇到解不开的难题，看不清的前路。 而在老师面前，天才也永远愿意做那个举手提问的学生。 ■ 沙勒赠礼 青辉石×60",
-        "type": "OutsideGames",
+        "type": "Other",
         "url": "weibo.com/6011443154/Rhrp5f8ws",
         "start_time": 1789012800,
         "end_time": 1789012800
@@ -5934,6 +6294,24 @@
       },
       "detail_path": "timeline/5981.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5981.json"
+    },
+    "6336": {
+      "id": 6336,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6336,
+        "line_type": "JP",
+        "title": "联合火力演习#55",
+        "image": "https://static.kivo.wiki/images/timeline/OapGjo35po9hanSfFcYbO8ZwjJKE1kWH.png",
+        "body_summary": "（3）キヴォトス合同火力演習「射撃演習」開催 ▼開催期間 2026年9月9日(水) メンテナンス後 ~ 2026年9月16日(水) 3:59 ▼挑戦回数のリセット時間 イベント開催期間中の毎日 4:0",
+        "type": "MiniBattle",
+        "url": "bluearchive.jp/news/newsJump/691",
+        "start_time": 1788951600,
+        "end_time": 1789502399
+      },
+      "detail_path": "timeline/6336.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6336.json"
     },
     "6012": {
       "id": 6012,
@@ -6277,6 +6655,24 @@
       "detail_path": "timeline/5976.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5976.json"
     },
+    "5962": {
+      "id": 5962,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 5962,
+        "line_type": "JP",
+        "title": "任务Hard2倍#57",
+        "image": "https://static.kivo.wiki/images/timeline/0qhFymdL0XmxnnpjV8cisnaqZUXY6t7p.jpg",
+        "body_summary": "【キャンペーン予告】 2026年9月6日(日) 4:00より、「任務(Hard)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年9月6日(日) 4:00 ～ 202",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2095784347743965225",
+        "start_time": 1788638400,
+        "end_time": 1788897599
+      },
+      "detail_path": "timeline/5962.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5962.json"
+    },
     "5972": {
       "id": 5972,
       "source_path": "timeline/index.json",
@@ -6294,24 +6690,6 @@
       },
       "detail_path": "timeline/5972.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5972.json"
-    },
-    "5962": {
-      "id": 5962,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 5962,
-        "line_type": "JP",
-        "title": "任务Hard2倍#57",
-        "image": "https://static.kivo.wiki/images/timeline/0qhFymdL0XmxnnpjV8cisnaqZUXY6t7p.jpg",
-        "body_summary": "【キャンペーン予告】 2026年9月6日(日) 4:00より、「任務(Hard)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年9月6日(日) 4:00 ～ 202",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/2095784347743965225",
-        "start_time": 1788465600,
-        "end_time": 1788897599
-      },
-      "detail_path": "timeline/5962.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5962.json"
     },
     "5973": {
       "id": 5973,
@@ -6834,6 +7212,24 @@
       },
       "detail_path": "timeline/5944.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5944.json"
+    },
+    "6338": {
+      "id": 6338,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6338,
+        "line_type": "JP",
+        "title": "课程表2倍#46 & 学院交流会2倍#46",
+        "image": "https://static.kivo.wiki/images/timeline/hb1XyCVbgvyzZvlme67mMEpfUiNkKGLh.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/688",
+        "start_time": 1787688000,
+        "end_time": 1788292799
+      },
+      "detail_path": "timeline/6338.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6338.json"
     },
     "5919": {
       "id": 5919,
@@ -58070,7 +58466,7 @@
       "item": {
         "id": 2959,
         "line_type": "CN",
-        "title": "【综合战术测试 • 突破测试】2",
+        "title": "【综合战术测试 • 突破测试】#2",
         "image": "https://static.kivo.wiki/images/timeline/oQVfBvK6pP1RjTsBMZS5G24uVtfe8h8y.jpg",
         "body_summary": "【综合战术测试 • 突破测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -64442,7 +64838,7 @@
       "item": {
         "id": 2618,
         "line_type": "CN",
-        "title": "【综合战术测试 • 突破测试】1",
+        "title": "【综合战术测试 • 突破测试】#1",
         "image": "https://static.kivo.wiki/images/timeline/C0uwQTLx5nHt0h3SpUSK8uu3E9cIAQtd.jpg",
         "body_summary": "【综合战术测试 • 突破测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -68647,24 +69043,6 @@
       "detail_path": "timeline/2375.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/2375.json"
     },
-    "6198": {
-      "id": 6198,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6198,
-        "line_type": "JP",
-        "title": "电台节目「ブルアカらじお！」#1",
-        "image": "https://static.kivo.wiki/images/timeline/bfYdn72603pIOWzjUl2SChcbDyJz5Sam.png",
-        "body_summary": "📻「ブルアカらじお！」放送決定📻 文化放送 超!A&G＋にて放送が決定しました✨ 初回放送は4月1日(月)の21:00～22:00です！ #十六夜ノノミ 役の #三浦千幸 さんと #伊草ハルカ 役の ",
-        "type": "OutsideGames",
-        "url": "x.com/bluearchive_tv/status/1771786775926870032",
-        "start_time": 1711976400,
-        "end_time": 1711980000
-      },
-      "detail_path": "timeline/6198.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6198.json"
-    },
     "2318": {
       "id": 2318,
       "source_path": "timeline/index.json",
@@ -70202,7 +70580,7 @@
       "item": {
         "id": 2280,
         "line_type": "CN",
-        "title": "【综合战术测试 • 射击测试】1",
+        "title": "【综合战术测试 • 射击测试】#1",
         "image": "https://static.kivo.wiki/images/timeline/0ihCpekWAaPdD0q10En1Rye81dydBMvn.jpg",
         "body_summary": "【综合战术测试 • 射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -110970,11 +111348,44 @@
     "C109悠星参展": [
       "6270"
     ],
+    "迷你剧情「怪しい配送業者」追加": [
+      "6347"
+    ],
+    "大决战:市街地戦・KAITEN FX Mk.0 #3": [
+      "6335"
+    ],
+    "任务Hard2倍#60": [
+      "6342"
+    ],
     "任务(困难难度)2倍 #30": [
       "6227"
     ],
+    "铃美(魔法)": [
+      "6355"
+    ],
+    "兰舞": [
+      "6354"
+    ],
+    "限时活动【魔法少女Heavy Caliber~埃拉的野心与正义的资格~】介绍PV": [
+      "6353"
+    ],
     "任务(普通难度)2倍 #30": [
       "6226"
+    ],
+    "【现在是——基沃托斯时间!】#8": [
+      "6352"
+    ],
+    "阿洛娜的日程笔记(第33期)": [
+      "6356"
+    ],
+    "【综合战术测试 • 射击测试】#13": [
+      "6351"
+    ],
+    "限时复刻招募【威震七海的温柔月光】 & 【扰乱夏日的无情艳阳】": [
+      "6350"
+    ],
+    "律家具互动更新": [
+      "6349"
     ],
     "【逝水年华的清唱剧篇】第2章Part1(01~11话)更新": [
       "6320"
@@ -110985,10 +111396,10 @@
     "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
       "6332"
     ],
-    "联合火力演习#57": [
+    "联合火力演习#58": [
       "6331"
     ],
-    "指名手配2倍#61": [
+    "指名手配2倍#62": [
       "6333"
     ],
     "国际服学院交流会2倍 #45": [
@@ -111002,6 +111413,9 @@
     ],
     "国际服例行维护 #125": [
       "6326"
+    ],
+    "律": [
+      "6348"
     ],
     "国际服Arcie小编阿罗娜冬装换装回 #43": [
       "6323"
@@ -111072,8 +111486,11 @@
     "美代 & 冬家具互动更新": [
       "6278"
     ],
-    "例行维护 #70": [
+    "例行维护 #71": [
       "6305"
+    ],
+    "总力战:格武拉 • 野外战 #3": [
+      "6285"
     ],
     "限时复刻招募【这里是RABBIT 4,凭指尖完成证明】": [
       "6286"
@@ -111111,6 +111528,9 @@
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
     ],
+    "课程表2倍#49 & 学院交流会2倍#49": [
+      "6341"
+    ],
     "国际服违规账号封禁 #76": [
       "6310"
     ],
@@ -111135,9 +111555,6 @@
     "任务(困难难度)2倍 #29": [
       "6223"
     ],
-    "总力战:格武拉 • 野外战 #3": [
-      "6285"
-    ],
     "美代": [
       "6273"
     ],
@@ -111150,9 +111567,8 @@
     "冬": [
       "6272"
     ],
-    "【综合战术测试 • 突破测试】#10": [
-      "6254",
-      "5850"
+    "【综合战术测试 • 突破测试】#11": [
+      "6254"
     ],
     "国际服5周年纪念OST发布": [
       "6294"
@@ -111166,7 +111582,7 @@
     "活动「五塵来降」常驻化": [
       "6268"
     ],
-    "大决战:屋外戦・ゴズ #3": [
+    "大决战:屋内戦・ゴズ #1": [
       "6267"
     ],
     "迷你剧情「183 VS 227」追加": [
@@ -111220,7 +111636,7 @@
     "学院交流会2倍 #33": [
       "6221"
     ],
-    "例行维护 #69": [
+    "例行维护 #70": [
       "6263"
     ],
     "限时复刻活动【Sheside Outside】": [
@@ -111253,8 +111669,8 @@
     "美咲(泳装)家具互动更新": [
       "6229"
     ],
-    "国际服制约解除作战:赛特之怒 #16": [
-      "6233"
+    "日服账号继承登记申请开始受理": [
+      "6343"
     ],
     "活动「誰が為の芸術~偽飾の絵画と美学の行方~」复刻": [
       "6218"
@@ -111265,16 +111681,22 @@
     "《蔚蓝档案》【今日几分甜】魔卡少女艾利": [
       "6264"
     ],
+    "「仮想適性試験BETA版」调查问卷": [
+      "6340"
+    ],
     "例行维护#154": [
       "6266"
     ],
-    "联合火力演习#56": [
+    "联合火力演习#57": [
       "6178"
     ],
     "战术对抗赛S12开幕": [
       "6177"
     ],
-    "课程表2倍#46 & 学院交流会2倍#46": [
+    "国际服制约解除作战:赛特之怒 #16": [
+      "6233"
+    ],
+    "课程表2倍#48 & 学院交流会2倍#48": [
       "6171"
     ],
     "国际服学院交流会3倍 #15": [
@@ -111301,10 +111723,13 @@
     "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」": [
       "6241"
     ],
+    "国际服主线第2部Vol 1. 第一章&第二章 更新": [
+      "6235"
+    ],
     "国际服指名手配3倍#19": [
       "6239"
     ],
-    "任务hard2倍#59": [
+    "任务Hard2倍#59": [
       "6170"
     ],
     "大决战:切赛德 • 野外战": [
@@ -111312,9 +111737,6 @@
     ],
     "国际服5周年韩国线下庆典活动": [
       "6099"
-    ],
-    "国际服主线第2部Vol 1. 第一章&第二章 更新": [
-      "6235"
     ],
     "美咲(泳装)": [
       "6228"
@@ -111352,7 +111774,7 @@
     "国际服活动常驻化「Basking in the Brilliance of Their Serenade」": [
       "6231"
     ],
-    "国际服活动常驻化「Balancing Schale's Books with the General Student Council」#19": [
+    "国际服活动「Balancing Schale's Books with the General Student Council」#19": [
       "6230"
     ],
     "国际服任务Hard2倍 #51": [
@@ -111379,7 +111801,7 @@
     "总力战 佩洛洛斯拉 • 野外战 #4": [
       "6201"
     ],
-    "例行维护 #68": [
+    "例行维护 #69": [
       "6202"
     ],
     "限时活动【我等乃神秘学研究会!】": [
@@ -111424,7 +111846,7 @@
     "限定卡池「無限の軌道は希望なりや!」&「夢幻の機動は奇謀なりや?」": [
       "6164"
     ],
-    "指名手配2倍#60": [
+    "指名手配2倍#61": [
       "6168"
     ],
     "国际服违规账号封禁 #74": [
@@ -111559,7 +111981,7 @@
     "《蔚蓝档案》EP-彩色画布": [
       "6149"
     ],
-    "例行维护 #67": [
+    "例行维护 #68": [
       "6148"
     ],
     "【区域29】开放": [
@@ -111640,7 +112062,7 @@
     "悬赏通缉3倍 #23 & 日程3倍 #23": [
       "6059"
     ],
-    "联合火力演习#55": [
+    "联合火力演习#56": [
       "6104"
     ],
     "社团剧情「神秘学研究会(第4宿舍404室)」篇追加": [
@@ -111655,6 +112077,9 @@
     "例行维护#152": [
       "6115"
     ],
+    "课程表2倍#47 & 学院交流会2倍#47": [
+      "6337"
+    ],
     "「It’s our Engine! ~183号を脱出せよ!~」活动贺图": [
       "6121"
     ],
@@ -111667,7 +112092,7 @@
     "国际服卡池复刻「Let's sing a sweet Rhapsody!!」&「Stairway to Bitter Sweet YOU」": [
       "6097"
     ],
-    "国际服总力战 Hovercraft (Field) #6": [
+    "国际服大决战 Hovercraft (Field) #2": [
       "6096"
     ],
     "国际服任务Normal2倍 #52": [
@@ -111775,8 +112200,14 @@
     "总力战:霍德·街区战": [
       "6076"
     ],
-    "国服累计登录奖励": [
+    "活动【碧波&海风夏日嘉年华!】纪念登录活动": [
       "6075"
+    ],
+    "限时活动【夏日天空的约定】": [
+      "6346"
+    ],
+    "圣娅(泳装)& 莲见(泳装)& 一花(泳装)家具互动更新": [
+      "6345"
     ],
     "限时限定招募【思绪飘散在漫漫夏夜里】": [
       "6040"
@@ -111795,6 +112226,9 @@
     ],
     "【茶话会】咖啡厅套装更新": [
       "6029"
+    ],
+    "例行维护 #67": [
+      "6344"
     ],
     "100次免费招募#8": [
       "6067",
@@ -111847,6 +112281,9 @@
     ],
     "国际服开发者来信与特别礼品通知": [
       "6044"
+    ],
+    "指名手配2倍#60": [
+      "6339"
     ],
     "国际服总力战 Drumbarka (Urban) #1": [
       "6036"
@@ -111956,6 +112393,9 @@
     "学院交流会2倍 #32": [
       "5981"
     ],
+    "联合火力演习#55": [
+      "6336"
+    ],
     "卡池「そして夏は爆破で終わる!」、限定卡池「ただ思惟は夏夜の先にただありて」&「正しいは波間の煌めきに隠されて」复刻、卡池「緊急浮上 泡影を導べに」&「監視員、了解。ドーナッツアイス食べたらね」复刻": [
       "6012"
     ],
@@ -112013,11 +112453,11 @@
     "紫(泳装)": [
       "5976"
     ],
-    "莲华(泳装)": [
-      "5972"
-    ],
     "任务Hard2倍#57": [
       "5962"
+    ],
+    "莲华(泳装)": [
+      "5972"
     ],
     "炸服 #23(【0068 来自歌剧的爱】活动无法正常进入)": [
       "5973"
@@ -112105,6 +112545,9 @@
     ],
     "例行维护#149": [
       "5944"
+    ],
+    "课程表2倍#46 & 学院交流会2倍#46": [
+      "6338"
     ],
     "国际服总力战 KAITEN FX Mk.0 (Urban) #4": [
       "5919"
@@ -112306,6 +112749,9 @@
     ],
     "菲娜(导游)": [
       "5887"
+    ],
+    "【综合战术测试 • 突破测试】#10": [
+      "5850"
     ],
     "学院交流会3倍 #19": [
       "5788"
@@ -120628,7 +121074,7 @@
     "限时招募【明朝和煦,梅香满园】 & 限时招募【全年无休 沉迷研啾!】 & 限时招募【守护,终将化作未来】": [
       "2961"
     ],
-    "【综合战术测试 • 突破测试】2": [
+    "【综合战术测试 • 突破测试】#2": [
       "2959"
     ],
     "心奈家具互动更新": [
@@ -121692,7 +122138,7 @@
     "紧急总力战 希罗尼穆斯 • 室内战 2": [
       "2614"
     ],
-    "【综合战术测试 • 突破测试】1": [
+    "【综合战术测试 • 突破测试】#1": [
       "2618"
     ],
     "BA日服副总监 朴炳林 离职": [
@@ -122395,9 +122841,6 @@
     "国际服课程表2倍17 学院交流会2倍16": [
       "2375"
     ],
-    "电台节目「ブルアカらじお!」#1": [
-      "6198"
-    ],
     "广播节目「ブルアカらじお!」开始播送": [
       "2318"
     ],
@@ -122653,7 +123096,7 @@
     "日程区域【红冬联邦学院】更新 & 日程券上限提升至7": [
       "2281"
     ],
-    "【综合战术测试 • 射击测试】1": [
+    "【综合战术测试 • 射击测试】#1": [
       "2280"
     ],
     "红冬事务局、227号特别班社团剧情更新": [
@@ -129440,11 +129883,44 @@
     "c109悠星参展": [
       "6270"
     ],
+    "迷你剧情「怪しい配送業者」追加": [
+      "6347"
+    ],
+    "大决战:市街地戦・kaitenfxmk.0#3": [
+      "6335"
+    ],
+    "任务hard2倍#60": [
+      "6342"
+    ],
     "任务(困难难度)2倍#30": [
       "6227"
     ],
+    "铃美(魔法)": [
+      "6355"
+    ],
+    "兰舞": [
+      "6354"
+    ],
+    "限时活动【魔法少女heavycaliber~埃拉的野心与正义的资格~】介绍pv": [
+      "6353"
+    ],
     "任务(普通难度)2倍#30": [
       "6226"
+    ],
+    "【现在是——基沃托斯时间!】#8": [
+      "6352"
+    ],
+    "阿洛娜的日程笔记(第33期)": [
+      "6356"
+    ],
+    "【综合战术测试•射击测试】#13": [
+      "6351"
+    ],
+    "限时复刻招募【威震七海的温柔月光】&【扰乱夏日的无情艳阳】": [
+      "6350"
+    ],
+    "律家具互动更新": [
+      "6349"
     ],
     "【逝水年华的清唱剧篇】第2章part1(01~11话)更新": [
       "6320"
@@ -129455,10 +129931,10 @@
     "活动「魔法少女ヘヴィキャリバー~エラの野望と正義の資格~」复刻": [
       "6332"
     ],
-    "联合火力演习#57": [
+    "联合火力演习#58": [
       "6331"
     ],
-    "指名手配2倍#61": [
+    "指名手配2倍#62": [
       "6333"
     ],
     "国际服学院交流会2倍#45": [
@@ -129472,6 +129948,9 @@
     ],
     "国际服例行维护#125": [
       "6326"
+    ],
+    "律": [
+      "6348"
     ],
     "国际服arcie小编阿罗娜冬装换装回#43": [
       "6323"
@@ -129541,8 +130020,11 @@
     "美代&冬家具互动更新": [
       "6278"
     ],
-    "例行维护#70": [
+    "例行维护#71": [
       "6305"
+    ],
+    "总力战:格武拉•野外战#3": [
+      "6285"
     ],
     "限时复刻招募【这里是rabbit4,凭指尖完成证明】": [
       "6286"
@@ -129580,6 +130062,9 @@
     "活动「踊らされし芸術~象牙の塔と招かれざる客~」": [
       "6287"
     ],
+    "课程表2倍#49&学院交流会2倍#49": [
+      "6341"
+    ],
     "国际服违规账号封禁#76": [
       "6310"
     ],
@@ -129604,9 +130089,6 @@
     "任务(困难难度)2倍#29": [
       "6223"
     ],
-    "总力战:格武拉•野外战#3": [
-      "6285"
-    ],
     "美代": [
       "6273"
     ],
@@ -129620,9 +130102,8 @@
     "冬": [
       "6272"
     ],
-    "【综合战术测试•突破测试】#10": [
-      "6254",
-      "5850"
+    "【综合战术测试•突破测试】#11": [
+      "6254"
     ],
     "国际服5周年纪念ost发布": [
       "6294"
@@ -129636,7 +130117,7 @@
     "活动「五塵来降」常驻化": [
       "6268"
     ],
-    "大决战:屋外戦・ゴズ#3": [
+    "大决战:屋内戦・ゴズ#1": [
       "6267"
     ],
     "迷你剧情「183vs227」追加": [
@@ -129690,7 +130171,7 @@
     "学院交流会2倍#33": [
       "6221"
     ],
-    "例行维护#69": [
+    "例行维护#70": [
       "6263"
     ],
     "限时复刻活动【shesideoutside】": [
@@ -129723,8 +130204,8 @@
     "美咲(泳装)家具互动更新": [
       "6229"
     ],
-    "国际服制约解除作战:赛特之怒#16": [
-      "6233"
+    "日服账号继承登记申请开始受理": [
+      "6343"
     ],
     "活动「誰が為の芸術~偽飾の絵画と美学の行方~」复刻": [
       "6218"
@@ -129735,16 +130216,22 @@
     "《蔚蓝档案》【今日几分甜】魔卡少女艾利": [
       "6264"
     ],
+    "「仮想適性試験beta版」调查问卷": [
+      "6340"
+    ],
     "例行维护#154": [
       "6266"
     ],
-    "联合火力演习#56": [
+    "联合火力演习#57": [
       "6178"
     ],
     "战术对抗赛s12开幕": [
       "6177"
     ],
-    "课程表2倍#46&学院交流会2倍#46": [
+    "国际服制约解除作战:赛特之怒#16": [
+      "6233"
+    ],
+    "课程表2倍#48&学院交流会2倍#48": [
       "6171"
     ],
     "国际服学院交流会3倍#15": [
@@ -129771,6 +130258,9 @@
     "国际服活动「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」": [
       "6241"
     ],
+    "国际服主线第2部vol1.第一章&第二章更新": [
+      "6235"
+    ],
     "国际服指名手配3倍#19": [
       "6239"
     ],
@@ -129782,9 +130272,6 @@
     ],
     "国际服5周年韩国线下庆典活动": [
       "6099"
-    ],
-    "国际服主线第2部vol1.第一章&第二章更新": [
-      "6235"
     ],
     "美咲(泳装)": [
       "6228"
@@ -129823,7 +130310,7 @@
     "国际服活动常驻化「baskinginthebrillianceoftheirserenade」": [
       "6231"
     ],
-    "国际服活动常驻化「balancingschale'sbookswiththegeneralstudentcouncil」#19": [
+    "国际服活动「balancingschale'sbookswiththegeneralstudentcouncil」#19": [
       "6230"
     ],
     "国际服任务hard2倍#51": [
@@ -129850,7 +130337,7 @@
     "总力战佩洛洛斯拉•野外战#4": [
       "6201"
     ],
-    "例行维护#68": [
+    "例行维护#69": [
       "6202"
     ],
     "限时活动【我等乃神秘学研究会!】": [
@@ -129895,7 +130382,7 @@
     "限定卡池「無限の軌道は希望なりや!」&「夢幻の機動は奇謀なりや?」": [
       "6164"
     ],
-    "指名手配2倍#60": [
+    "指名手配2倍#61": [
       "6168"
     ],
     "国际服违规账号封禁#74": [
@@ -130030,7 +130517,7 @@
     "《蔚蓝档案》ep-彩色画布": [
       "6149"
     ],
-    "例行维护#67": [
+    "例行维护#68": [
       "6148"
     ],
     "【区域29】开放": [
@@ -130111,7 +130598,7 @@
     "悬赏通缉3倍#23&日程3倍#23": [
       "6059"
     ],
-    "联合火力演习#55": [
+    "联合火力演习#56": [
       "6104"
     ],
     "社团剧情「神秘学研究会(第4宿舍404室)」篇追加": [
@@ -130126,6 +130613,9 @@
     "例行维护#152": [
       "6115"
     ],
+    "课程表2倍#47&学院交流会2倍#47": [
+      "6337"
+    ],
     "「it’sourengine!~183号を脱出せよ!~」活动贺图": [
       "6121"
     ],
@@ -130138,7 +130628,7 @@
     "国际服卡池复刻「let'ssingasweetrhapsody!!」&「stairwaytobittersweetyou」": [
       "6097"
     ],
-    "国际服总力战hovercraft(field)#6": [
+    "国际服大决战hovercraft(field)#2": [
       "6096"
     ],
     "国际服任务normal2倍#52": [
@@ -130246,8 +130736,14 @@
     "总力战:霍德·街区战": [
       "6076"
     ],
-    "国服累计登录奖励": [
+    "活动【碧波&海风夏日嘉年华!】纪念登录活动": [
       "6075"
+    ],
+    "限时活动【夏日天空的约定】": [
+      "6346"
+    ],
+    "圣娅(泳装)&莲见(泳装)&一花(泳装)家具互动更新": [
+      "6345"
     ],
     "限时限定招募【思绪飘散在漫漫夏夜里】": [
       "6040"
@@ -130266,6 +130762,9 @@
     ],
     "【茶话会】咖啡厅套装更新": [
       "6029"
+    ],
+    "例行维护#67": [
+      "6344"
     ],
     "100次免费招募#8": [
       "6067",
@@ -130318,6 +130817,9 @@
     ],
     "国际服开发者来信与特别礼品通知": [
       "6044"
+    ],
+    "指名手配2倍#60": [
+      "6339"
     ],
     "国际服总力战drumbarka(urban)#1": [
       "6036"
@@ -130427,6 +130929,9 @@
     "学院交流会2倍#32": [
       "5981"
     ],
+    "联合火力演习#55": [
+      "6336"
+    ],
     "卡池「そして夏は爆破で終わる!」、限定卡池「ただ思惟は夏夜の先にただありて」&「正しいは波間の煌めきに隠されて」复刻、卡池「緊急浮上泡影を導べに」&「監視員、了解。ドーナッツアイス食べたらね」复刻": [
       "6012"
     ],
@@ -130484,11 +130989,11 @@
     "紫(泳装)": [
       "5976"
     ],
-    "莲华(泳装)": [
-      "5972"
-    ],
     "任务hard2倍#57": [
       "5962"
+    ],
+    "莲华(泳装)": [
+      "5972"
     ],
     "炸服#23(【0068来自歌剧的爱】活动无法正常进入)": [
       "5973"
@@ -130576,6 +131081,9 @@
     ],
     "例行维护#149": [
       "5944"
+    ],
+    "课程表2倍#46&学院交流会2倍#46": [
+      "6338"
     ],
     "国际服总力战kaitenfxmk.0(urban)#4": [
       "5919"
@@ -130777,6 +131285,9 @@
     ],
     "菲娜(导游)": [
       "5887"
+    ],
+    "【综合战术测试•突破测试】#10": [
+      "5850"
     ],
     "学院交流会3倍#19": [
       "5788"
@@ -139092,7 +139603,7 @@
     "限时招募【明朝和煦,梅香满园】&限时招募【全年无休沉迷研啾!】&限时招募【守护,终将化作未来】": [
       "2961"
     ],
-    "【综合战术测试•突破测试】2": [
+    "【综合战术测试•突破测试】#2": [
       "2959"
     ],
     "心奈家具互动更新": [
@@ -140151,7 +140662,7 @@
     "紧急总力战希罗尼穆斯•室内战2": [
       "2614"
     ],
-    "【综合战术测试•突破测试】1": [
+    "【综合战术测试•突破测试】#1": [
       "2618"
     ],
     "ba日服副总监朴炳林离职": [
@@ -140854,9 +141365,6 @@
     "国际服课程表2倍17学院交流会2倍16": [
       "2375"
     ],
-    "电台节目「ブルアカらじお!」#1": [
-      "6198"
-    ],
     "广播节目「ブルアカらじお!」开始播送": [
       "2318"
     ],
@@ -141112,7 +141620,7 @@
     "日程区域【红冬联邦学院】更新&日程券上限提升至7": [
       "2281"
     ],
-    "【综合战术测试•射击测试】1": [
+    "【综合战术测试•射击测试】#1": [
       "2280"
     ],
     "红冬事务局、227号特别班社团剧情更新": [
