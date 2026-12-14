@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "name": "musics",
   "description": "Music metadata.",
-  "generated_at": "2026-12-13T07:19:26Z",
+  "generated_at": "2026-12-14T07:22:35Z",
   "id_key": "id",
   "source_index": {
     "path": "musics/index.json",
@@ -10,8 +10,8 @@
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
   "total_items": 1038,
-  "alias_count": 1364,
-  "normalized_alias_count": 1364,
+  "alias_count": 1368,
+  "normalized_alias_count": 1368,
   "by_id": {
     "1": {
       "id": 1,
@@ -14323,7 +14323,7 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
       "item": {
         "id": 914,
-        "title": "Theme_338",
+        "title": "Connected Sky (Night Arrange)",
         "cover": "https://static.kivo.wiki/images/music/cover/aATgn6dKcT66rafluBL0AdXf2nyMj7iq.png",
         "author": "KARUT",
         "album": "游戏内曲目",
@@ -14627,7 +14627,7 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
       "item": {
         "id": 933,
-        "title": "Theme_353",
+        "title": "Dreamy Beach",
         "cover": "",
         "author": "",
         "album": "游戏内曲目",
@@ -15699,9 +15699,9 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
       "item": {
         "id": 1000,
-        "title": "Theme_370",
+        "title": "Sublimation",
         "cover": "https://static.kivo.wiki/images/music/cover/YAxC0ylddN5H4pIb7NSBN8PC0qwVwJLF.jpg",
-        "author": "",
+        "author": "KARUT",
         "album": "游戏内曲目",
         "use": "",
         "original_file_name": "Theme_370"
@@ -15763,7 +15763,7 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
       "item": {
         "id": 1004,
-        "title": "Theme_348",
+        "title": "NK ULTRA",
         "cover": "",
         "author": "",
         "album": "游戏内曲目",
@@ -20242,6 +20242,9 @@
     "Theme_337": [
       "913"
     ],
+    "Connected Sky (Night Arrange)": [
+      "914"
+    ],
     "Theme_338": [
       "914"
     ],
@@ -20307,6 +20310,9 @@
     ],
     "Theme_343_Verse": [
       "932"
+    ],
+    "Dreamy Beach": [
+      "933"
     ],
     "Theme_353": [
       "933"
@@ -20518,6 +20524,9 @@
     "Theme_366": [
       "999"
     ],
+    "Sublimation": [
+      "1000"
+    ],
     "Theme_370": [
       "1000"
     ],
@@ -20532,6 +20541,9 @@
     ],
     "全速向光 (伴奏)": [
       "1003"
+    ],
+    "NK ULTRA": [
+      "1004"
     ],
     "Theme_348": [
       "1004"
@@ -24337,6 +24349,9 @@
     "theme_337": [
       "913"
     ],
+    "connectedsky(nightarrange)": [
+      "914"
+    ],
     "theme_338": [
       "914"
     ],
@@ -24402,6 +24417,9 @@
     ],
     "theme_343_verse": [
       "932"
+    ],
+    "dreamybeach": [
+      "933"
     ],
     "theme_353": [
       "933"
@@ -24613,6 +24631,9 @@
     "theme_366": [
       "999"
     ],
+    "sublimation": [
+      "1000"
+    ],
     "theme_370": [
       "1000"
     ],
@@ -24627,6 +24648,9 @@
     ],
     "全速向光(伴奏)": [
       "1003"
+    ],
+    "nkultra": [
+      "1004"
     ],
     "theme_348": [
       "1004"

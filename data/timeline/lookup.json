@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-13T07:19:26Z",
+  "generated_at": "2026-12-14T07:22:35Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6185,
-  "alias_count": 6174,
-  "normalized_alias_count": 6163,
+  "total_items": 6200,
+  "alias_count": 6189,
+  "normalized_alias_count": 6178,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -85,6 +85,42 @@
       "detail_path": "timeline/6342.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6342.json"
     },
+    "6367": {
+      "id": 6367,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6367,
+        "line_type": "Globle",
+        "title": "国际服总力战 Perorodzilla (Indoor) #6",
+        "image": "https://static.kivo.wiki/images/timeline/F22sLA0pFSUWxRHFZukbvbj9H38rBxvD.jpg",
+        "body_summary": "[Total Assault Preview] The Total Assault - Perorodzilla (Indoor Warfare) will start on 12/15 (Tue)!",
+        "type": "Raid",
+        "url": "x.com/EN_BlueArchive/status/2130561836227444797",
+        "start_time": 1797300000,
+        "end_time": 1797879599
+      },
+      "detail_path": "timeline/6367.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6367.json"
+    },
+    "6371": {
+      "id": 6371,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6371,
+        "line_type": "Globle",
+        "title": "国际服任务Normal2倍 #54",
+        "image": "https://static.kivo.wiki/images/timeline/B5E3nKxjZhaDPaC3u31D2xgE7J5816WT.jpg",
+        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be doubled. D",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2131645232685134222",
+        "start_time": 1797274800,
+        "end_time": 1797620399
+      },
+      "detail_path": "timeline/6371.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6371.json"
+    },
     "6227": {
       "id": 6227,
       "source_path": "timeline/index.json",
@@ -138,6 +174,42 @@
       },
       "detail_path": "timeline/6354.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6354.json"
+    },
+    "6370": {
+      "id": 6370,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6370,
+        "line_type": "Globle",
+        "title": "国际服活动OST<Bon Voyage>MV发布",
+        "image": "https://static.kivo.wiki/images/timeline/U6QGnfpahvPPTTyQGIjZPy3bwALKmxaA.jpg",
+        "body_summary": "[Odyssey Maritime School OST <Bon Voyage> MV Release] Sensei! Thanks to Kotone’s pitch correction, w",
+        "type": "OutsideGames",
+        "url": "x.com/EN_BlueArchive/status/2131584853199966469",
+        "start_time": 1797021411,
+        "end_time": 1797021411
+      },
+      "detail_path": "timeline/6370.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6370.json"
+    },
+    "6369": {
+      "id": 6369,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6369,
+        "line_type": "Globle",
+        "title": "国际服老师经验2倍#62",
+        "image": "https://static.kivo.wiki/images/timeline/ic1tk22V3E3N0mNncw3DtLm1NgMjASuy.jpg",
+        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 12/11 (Fri)! Don't ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2131282838658138320",
+        "start_time": 1797015600,
+        "end_time": 1797188399
+      },
+      "detail_path": "timeline/6369.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6369.json"
     },
     "6353": {
       "id": 6353,
@@ -218,7 +290,7 @@
       "item": {
         "id": 6351,
         "line_type": "CN",
-        "title": "【综合战术测试 • 射击测试】#13",
+        "title": "【综合战术测试 • 射击测试】#12",
         "image": "https://static.kivo.wiki/images/timeline/WviM0CInacurFRguSWXuHuvVQU9ixu87.jpg",
         "body_summary": "【综合战术测试 • 射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑",
         "type": "MiniBattle",
@@ -337,6 +409,42 @@
       "detail_path": "timeline/6331.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6331.json"
     },
+    "6366": {
+      "id": 6366,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6366,
+        "line_type": "Globle",
+        "title": "国际服制约解除作战: 霍克玛 #9",
+        "image": "https://static.kivo.wiki/images/timeline/GXmSzrVOLgWoBPT2HcoKGZafg7HMWNC5.jpg",
+        "body_summary": "[Final Restriction Release Opening Notice] Final Restriction Release: Chokmah (Defense Type: Special",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/2130558062423396381",
+        "start_time": 1796778000,
+        "end_time": 1799042399
+      },
+      "detail_path": "timeline/6366.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6366.json"
+    },
+    "6368": {
+      "id": 6368,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6368,
+        "line_type": "Globle",
+        "title": "国际服违规账号封禁 #78",
+        "image": "https://static.kivo.wiki/images/timeline/4W67nxfmvQgxnqZfT51HVo0zttbQJHls.jpg",
+        "body_summary": "[12/9 (Wed) Ban Notice] We have taken disciplinary actions against the players who were found to be ",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2130603138130542911",
+        "start_time": 1796761978,
+        "end_time": 1796761978
+      },
+      "detail_path": "timeline/6368.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6368.json"
+    },
     "6333": {
       "id": 6333,
       "source_path": "timeline/index.json",
@@ -409,6 +517,24 @@
       "detail_path": "timeline/6324.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6324.json"
     },
+    "6364": {
+      "id": 6364,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6364,
+        "line_type": "Globle",
+        "title": "国际服活动「DIVE into OCEAN!」",
+        "image": "https://static.kivo.wiki/images/timeline/aCUFJJ12trbYd0lCXf4P1p2A1utnM1rH.jpg",
+        "body_summary": "[Event Update Notice] 'DIVE into OCEAN!' Event Story has started! 🗓️Period: 12/8 (Tue) After Mainten",
+        "type": "Event",
+        "url": "x.com/EN_BlueArchive/status/2130222097150652904",
+        "start_time": 1796716800,
+        "end_time": 1797901199
+      },
+      "detail_path": "timeline/6364.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6364.json"
+    },
     "6326": {
       "id": 6326,
       "source_path": "timeline/index.json",
@@ -426,6 +552,24 @@
       },
       "detail_path": "timeline/6326.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6326.json"
+    },
+    "6365": {
+      "id": 6365,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6365,
+        "line_type": "Globle",
+        "title": "国际服违规账号封禁 #77",
+        "image": "https://static.kivo.wiki/images/timeline/1K6ElaEygFVMA4e95dGQILvgBNyQBPeA.jpg",
+        "body_summary": "[12/8 (Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing in-g",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2130268132912795728",
+        "start_time": 1796675201,
+        "end_time": 1796675201
+      },
+      "detail_path": "timeline/6365.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6365.json"
     },
     "6348": {
       "id": 6348,
@@ -1597,6 +1741,24 @@
       "detail_path": "timeline/6243.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6243.json"
     },
+    "6361": {
+      "id": 6361,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6361,
+        "line_type": "Globle",
+        "title": "国际服迷你剧情更新「Ibuki Runaway Incident」",
+        "image": "https://static.kivo.wiki/images/timeline/h7RsYTh6yE1fFGuYJpb6h5JD8WYIWxU1.jpg",
+        "body_summary": "",
+        "type": "OtherStory",
+        "url": "x.com/EN_BlueArchive/status/2120079560628928788",
+        "start_time": 1794880800,
+        "end_time": 1794880800
+      },
+      "detail_path": "timeline/6361.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6361.json"
+    },
     "6301": {
       "id": 6301,
       "source_path": "timeline/index.json",
@@ -2281,6 +2443,60 @@
       "detail_path": "timeline/6241.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6241.json"
     },
+    "6363": {
+      "id": 6363,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6363,
+        "line_type": "Globle",
+        "title": "国际服网页活动「My Office」特别活动任务「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」",
+        "image": "",
+        "body_summary": "🔹 Event PeriodEvent Period: 11/10 (Tue) After Maintenance – 11/24 (Tue) 1:59 AM (UTC) 🔹 Event Detail",
+        "type": "OutsideGames",
+        "url": "forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3574749",
+        "start_time": 1794304800,
+        "end_time": 1795532399
+      },
+      "detail_path": "timeline/6363.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6363.json"
+    },
+    "6362": {
+      "id": 6362,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6362,
+        "line_type": "Globle",
+        "title": "国际服新家具套装「Shanhaijing Hidden Haven」",
+        "image": "https://static.kivo.wiki/images/timeline/KxNlTBX0FhW3tKqFfySaW10fTRV3n5Ns.jpg",
+        "body_summary": "",
+        "type": "ContentImprovements",
+        "url": "x.com/EN_BlueArchive/status/2120079560628928788",
+        "start_time": 1794304800,
+        "end_time": 1794304800
+      },
+      "detail_path": "timeline/6362.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6362.json"
+    },
+    "6358": {
+      "id": 6358,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6358,
+        "line_type": "Globle",
+        "title": "国际服5.5fes免费200抽",
+        "image": "https://static.kivo.wiki/images/timeline/pzoI9DLVqdp7AwTuEK1G7sfrrApHrJAq.jpg",
+        "body_summary": "老师，200次免费招募活动即将开始！ 如果您对诚（泳装）和皐月（泳装）的限定抽取招募感到兴奋，这些活动将在11/10（周二）维护结束后开始，请查看下方完整活动详情！ ✨ forum.nexon.com",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2119361787707654339",
+        "start_time": 1794304800,
+        "end_time": 1794880799
+      },
+      "detail_path": "timeline/6358.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6358.json"
+    },
     "6235": {
       "id": 6235,
       "source_path": "timeline/index.json",
@@ -2316,6 +2532,60 @@
       },
       "detail_path": "timeline/6239.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6239.json"
+    },
+    "6360": {
+      "id": 6360,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6360,
+        "line_type": "Globle",
+        "title": "国际服妃咲、爱丽丝&凯伊专辑「Memories in Melody」上线",
+        "image": "https://static.kivo.wiki/images/timeline/Cxj4R8PIeH9UFCOsxoSNmFcErlLiFBly.jpg",
+        "body_summary": "Sensei, the digital soundtrack for Kisaki and Aris & Kei's episodes of \"Memories in Melody\" is out n",
+        "type": "OutsideGames",
+        "url": "x.com/EN_BlueArchive/status/2119641133705781751",
+        "start_time": 1794196800,
+        "end_time": 1794196800
+      },
+      "detail_path": "timeline/6360.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6360.json"
+    },
+    "6359": {
+      "id": 6359,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6359,
+        "line_type": "Globle",
+        "title": "国际服活动「Blue Archive 5-Year Anniversary Celebration Coupon」礼物兑换码",
+        "image": "https://static.kivo.wiki/images/timeline/00ThqmZl9zgBtGOHeLswBQqZJZtPaVf7.jpg",
+        "body_summary": "We already have 5 years' worth of precious memories together, Sensei! 🎉 We prepared a special gift t",
+        "type": "WebEvent",
+        "url": "x.com/EN_BlueArchive/status/2119369339660878154",
+        "start_time": 1794132000,
+        "end_time": 1795532399
+      },
+      "detail_path": "timeline/6359.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6359.json"
+    },
+    "6357": {
+      "id": 6357,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6357,
+        "line_type": "Globle",
+        "title": "国际服五周年纪念特别准时礼物",
+        "image": "https://static.kivo.wiki/images/timeline/BFcdxbpOtERFPmjJl64Sq9e6wXXfisQl.jpg",
+        "body_summary": "In celebration of the 5-Year Anniversary , we prepared special on-time rewards to express our gratit",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2119354242850799739",
+        "start_time": 1794128400,
+        "end_time": 1794754799
+      },
+      "detail_path": "timeline/6357.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6357.json"
     },
     "6170": {
       "id": 6170,
@@ -4106,7 +4376,7 @@
       "item": {
         "id": 6132,
         "line_type": "Globle",
-        "title": "国际服 My Office 更新",
+        "title": "国际服网页活动「My Office」菜单更新",
         "image": "https://static.kivo.wiki/images/timeline/FZhPUDw5Kdk0y3JDvKusMM3RP31432xQ.jpg",
         "body_summary": "Sensei, After the maintenance on Tuesday, October 13, a new menu, ‘Angel 24,’ will be added to My Of",
         "type": "OutsideGames",
@@ -7058,7 +7328,7 @@
       "item": {
         "id": 5937,
         "line_type": "CN",
-        "title": "【综合战术测试·射击测试】 #12",
+        "title": "【综合战术测试·射击测试】 #11",
         "image": "https://static.kivo.wiki/images/timeline/xZx3ZCvdNyqeagkBN1NQ4TgVeywIcNgl.jpg",
         "body_summary": "【综合战术测试·射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑战机",
         "type": "MiniBattle",
@@ -12494,7 +12764,7 @@
       "item": {
         "id": 5604,
         "line_type": "CN",
-        "title": "【综合战术测试·射击测试】 #11",
+        "title": "【综合战术测试·防御测试】 #10",
         "image": "https://static.kivo.wiki/images/timeline/Zv9JUw9lGbqjeIJjiCtNQbFenurnxe1k.jpg",
         "body_summary": "【综合战术测试·射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑战机",
         "type": "MiniBattle",
@@ -55118,7 +55388,7 @@
       "item": {
         "id": 3182,
         "line_type": "CN",
-        "title": "【综合战术测试 • 防御测试】3",
+        "title": "【综合战术测试 • 防御测试】#3",
         "image": "https://static.kivo.wiki/images/timeline/HmPfX6EDUNbZYLZud5zaBGDnkTwbN241.jpg",
         "body_summary": "【综合战术测试 • 防御测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -57098,7 +57368,7 @@
       "item": {
         "id": 3064,
         "line_type": "CN",
-        "title": "【综合战术测试 • 射击测试】3",
+        "title": "【综合战术测试 • 射击测试】#3",
         "image": "https://static.kivo.wiki/images/timeline/H5ARI0Arkk5Lsqm6JbOE3EjwTXu7Guq2.jpg",
         "body_summary": "【综合战术测试 • 射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -61346,7 +61616,7 @@
       "item": {
         "id": 2821,
         "line_type": "CN",
-        "title": "【综合战术测试 • 防御测试】2",
+        "title": "【综合战术测试 • 防御测试】#2",
         "image": "https://static.kivo.wiki/images/timeline/vNfa9cwpa7Ru3NGk8UP9hqpu9yirHE6o.jpg",
         "body_summary": "【综合战术测试 • 防御测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -63128,7 +63398,7 @@
       "item": {
         "id": 2756,
         "line_type": "CN",
-        "title": "【综合战术测试 • 射击测试】2",
+        "title": "【综合战术测试 • 射击测试】#2",
         "image": "https://static.kivo.wiki/images/timeline/3eXJyQsxc0ue0VmXDhA8FgTawhJ60J4x.jpg",
         "body_summary": "【综合战术测试 • 射击测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有3种类型（射击/防御/突破），将轮流开放，不同类型的挑战机制",
         "type": "MiniBattle",
@@ -66962,7 +67232,7 @@
       "item": {
         "id": 2448,
         "line_type": "CN",
-        "title": "【综合战术测试 • 防御测试】1",
+        "title": "【综合战术测试 • 防御测试】#1",
         "image": "https://static.kivo.wiki/images/timeline/lhRishAOoSOcGUNy29P2IWTP3F4GNfQv.jpg",
         "body_summary": "在【基沃托斯综合战术测试】中可以评估学员们的战斗能力，根据成绩还能获得特别奖励。 每个考场都有各自的【特殊规则】，按照规则越快完成测试，获得的分数也越高！ ■ 活动简介 • 综合战术测试是使用3支不同",
         "type": "MiniBattle",
@@ -111357,6 +111627,12 @@
     "任务Hard2倍#60": [
       "6342"
     ],
+    "国际服总力战 Perorodzilla (Indoor) #6": [
+      "6367"
+    ],
+    "国际服任务Normal2倍 #54": [
+      "6371"
+    ],
     "任务(困难难度)2倍 #30": [
       "6227"
     ],
@@ -111365,6 +111641,12 @@
     ],
     "兰舞": [
       "6354"
+    ],
+    "国际服活动OST<Bon Voyage>MV发布": [
+      "6370"
+    ],
+    "国际服老师经验2倍#62": [
+      "6369"
     ],
     "限时活动【魔法少女Heavy Caliber~埃拉的野心与正义的资格~】介绍PV": [
       "6353"
@@ -111378,7 +111660,7 @@
     "阿洛娜的日程笔记(第33期)": [
       "6356"
     ],
-    "【综合战术测试 • 射击测试】#13": [
+    "【综合战术测试 • 射击测试】#12": [
       "6351"
     ],
     "限时复刻招募【威震七海的温柔月光】 & 【扰乱夏日的无情艳阳】": [
@@ -111399,6 +111681,12 @@
     "联合火力演习#58": [
       "6331"
     ],
+    "国际服制约解除作战: 霍克玛 #9": [
+      "6366"
+    ],
+    "国际服违规账号封禁 #78": [
+      "6368"
+    ],
     "指名手配2倍#62": [
       "6333"
     ],
@@ -111411,8 +111699,14 @@
     "国际服卡池「Sensei,do you enjoy the Sea? I...like it.」": [
       "6324"
     ],
+    "国际服活动「DIVE into OCEAN!」": [
+      "6364"
+    ],
     "国际服例行维护 #125": [
       "6326"
+    ],
+    "国际服违规账号封禁 #77": [
+      "6365"
     ],
     "律": [
       "6348"
@@ -111609,6 +111903,9 @@
     "国际服Arcie小编阿罗娜海盗装换装回 #42": [
       "6243"
     ],
+    "国际服迷你剧情更新「Ibuki Runaway Incident」": [
+      "6361"
+    ],
     "国际服总力战 Hieronymus (Urban) #8": [
       "6301"
     ],
@@ -111723,11 +112020,29 @@
     "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」": [
       "6241"
     ],
+    "国际服网页活动「My Office」特别活动任务「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」": [
+      "6363"
+    ],
+    "国际服新家具套装「Shanhaijing Hidden Haven」": [
+      "6362"
+    ],
+    "国际服5.5fes免费200抽": [
+      "6358"
+    ],
     "国际服主线第2部Vol 1. 第一章&第二章 更新": [
       "6235"
     ],
     "国际服指名手配3倍#19": [
       "6239"
+    ],
+    "国际服妃咲、爱丽丝&凯伊专辑「Memories in Melody」上线": [
+      "6360"
+    ],
+    "国际服活动「Blue Archive 5-Year Anniversary Celebration Coupon」礼物兑换码": [
+      "6359"
+    ],
+    "国际服五周年纪念特别准时礼物": [
+      "6357"
     ],
     "任务Hard2倍#59": [
       "6170"
@@ -112026,7 +112341,7 @@
     "国际服违规账号封禁 #73": [
       "6133"
     ],
-    "国际服 My Office 更新": [
+    "国际服网页活动「My Office」菜单更新": [
       "6132"
     ],
     "国际服指名手配2倍#51": [
@@ -112519,7 +112834,7 @@
     "【无限制决战:获刻玛 • 重装甲】#2": [
       "5938"
     ],
-    "【综合战术测试·射击测试】 #12": [
+    "【综合战术测试·射击测试】 #11": [
       "5937"
     ],
     "【百花缭乱篇】第2章Part2(16~28话)更新": [
@@ -113425,7 +113740,7 @@
     "迷你故事剧情更新:【一段2月19日的记录】": [
       "5605"
     ],
-    "【综合战术测试·射击测试】 #11": [
+    "【综合战术测试·防御测试】 #10": [
       "5604"
     ],
     "限时复刻活动【电脑新春进行曲】": [
@@ -120516,7 +120831,7 @@
     "夏莱的总决算with联邦学生会 #9": [
       "3169"
     ],
-    "【综合战术测试 • 防御测试】3": [
+    "【综合战术测试 • 防御测试】#3": [
       "3182"
     ],
     "国际服三周年预约页面上线": [
@@ -120846,7 +121161,7 @@
     "日奈(泳装)家具互动更新": [
       "3065"
     ],
-    "【综合战术测试 • 射击测试】3": [
+    "【综合战术测试 • 射击测试】#3": [
       "3064"
     ],
     "限定限时招募复刻【威震七海的温柔月光】&【扰乱夏日的无情艳阳】": [
@@ -121555,7 +121870,7 @@
     "例行维护 #22 &维护延长": [
       "2833"
     ],
-    "【综合战术测试 • 防御测试】2": [
+    "【综合战术测试 • 防御测试】#2": [
       "2821"
     ],
     "周年庆创作征集活动": [
@@ -121853,7 +122168,7 @@
     "2024年基沃托斯古书馆建设报告": [
       "4170"
     ],
-    "【综合战术测试 • 射击测试】2": [
+    "【综合战术测试 • 射击测试】#2": [
       "2756"
     ],
     "任务(普通难度)3倍 #5": [
@@ -122493,7 +122808,7 @@
     "制约解除决战:赛特之怒 2": [
       "2470"
     ],
-    "【综合战术测试 • 防御测试】1": [
+    "【综合战术测试 • 防御测试】#1": [
       "2448"
     ],
     "国际服任务hard2倍23": [
@@ -129892,6 +130207,12 @@
     "任务hard2倍#60": [
       "6342"
     ],
+    "国际服总力战perorodzilla(indoor)#6": [
+      "6367"
+    ],
+    "国际服任务normal2倍#54": [
+      "6371"
+    ],
     "任务(困难难度)2倍#30": [
       "6227"
     ],
@@ -129900,6 +130221,12 @@
     ],
     "兰舞": [
       "6354"
+    ],
+    "国际服活动ost<bonvoyage>mv发布": [
+      "6370"
+    ],
+    "国际服老师经验2倍#62": [
+      "6369"
     ],
     "限时活动【魔法少女heavycaliber~埃拉的野心与正义的资格~】介绍pv": [
       "6353"
@@ -129913,7 +130240,7 @@
     "阿洛娜的日程笔记(第33期)": [
       "6356"
     ],
-    "【综合战术测试•射击测试】#13": [
+    "【综合战术测试•射击测试】#12": [
       "6351"
     ],
     "限时复刻招募【威震七海的温柔月光】&【扰乱夏日的无情艳阳】": [
@@ -129934,6 +130261,12 @@
     "联合火力演习#58": [
       "6331"
     ],
+    "国际服制约解除作战:霍克玛#9": [
+      "6366"
+    ],
+    "国际服违规账号封禁#78": [
+      "6368"
+    ],
     "指名手配2倍#62": [
       "6333"
     ],
@@ -129946,8 +130279,14 @@
     "国际服卡池「sensei,doyouenjoythesea?i...likeit.」": [
       "6324"
     ],
+    "国际服活动「diveintoocean!」": [
+      "6364"
+    ],
     "国际服例行维护#125": [
       "6326"
+    ],
+    "国际服违规账号封禁#77": [
+      "6365"
     ],
     "律": [
       "6348"
@@ -130144,6 +130483,9 @@
     "国际服arcie小编阿罗娜海盗装换装回#42": [
       "6243"
     ],
+    "国际服迷你剧情更新「ibukirunawayincident」": [
+      "6361"
+    ],
     "国际服总力战hieronymus(urban)#8": [
       "6301"
     ],
@@ -130258,11 +130600,29 @@
     "国际服活动「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」": [
       "6241"
     ],
+    "国际服网页活动「myoffice」特别活动任务「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」": [
+      "6363"
+    ],
+    "国际服新家具套装「shanhaijinghiddenhaven」": [
+      "6362"
+    ],
+    "国际服5.5fes免费200抽": [
+      "6358"
+    ],
     "国际服主线第2部vol1.第一章&第二章更新": [
       "6235"
     ],
     "国际服指名手配3倍#19": [
       "6239"
+    ],
+    "国际服妃咲、爱丽丝&凯伊专辑「memoriesinmelody」上线": [
+      "6360"
+    ],
+    "国际服活动「bluearchive5-yearanniversarycelebrationcoupon」礼物兑换码": [
+      "6359"
+    ],
+    "国际服五周年纪念特别准时礼物": [
+      "6357"
     ],
     "任务hard2倍#59": [
       "6170"
@@ -130562,7 +130922,7 @@
     "国际服违规账号封禁#73": [
       "6133"
     ],
-    "国际服myoffice更新": [
+    "国际服网页活动「myoffice」菜单更新": [
       "6132"
     ],
     "国际服指名手配2倍#51": [
@@ -131055,7 +131415,7 @@
     "【无限制决战:获刻玛•重装甲】#2": [
       "5938"
     ],
-    "【综合战术测试·射击测试】#12": [
+    "【综合战术测试·射击测试】#11": [
       "5937"
     ],
     "【百花缭乱篇】第2章part2(16~28话)更新": [
@@ -131961,7 +132321,7 @@
     "迷你故事剧情更新:【一段2月19日的记录】": [
       "5605"
     ],
-    "【综合战术测试·射击测试】#11": [
+    "【综合战术测试·防御测试】#10": [
       "5604"
     ],
     "限时复刻活动【电脑新春进行曲】": [
@@ -139045,7 +139405,7 @@
     "夏莱的总决算with联邦学生会#9": [
       "3169"
     ],
-    "【综合战术测试•防御测试】3": [
+    "【综合战术测试•防御测试】#3": [
       "3182"
     ],
     "国际服三周年预约页面上线": [
@@ -139375,7 +139735,7 @@
     "日奈(泳装)家具互动更新": [
       "3065"
     ],
-    "【综合战术测试•射击测试】3": [
+    "【综合战术测试•射击测试】#3": [
       "3064"
     ],
     "限定限时招募复刻【威震七海的温柔月光】&【扰乱夏日的无情艳阳】": [
@@ -140081,7 +140441,7 @@
     "例行维护#22&维护延长": [
       "2833"
     ],
-    "【综合战术测试•防御测试】2": [
+    "【综合战术测试•防御测试】#2": [
       "2821"
     ],
     "周年庆创作征集活动": [
@@ -140379,7 +140739,7 @@
     "2024年基沃托斯古书馆建设报告": [
       "4170"
     ],
-    "【综合战术测试•射击测试】2": [
+    "【综合战术测试•射击测试】#2": [
       "2756"
     ],
     "任务(普通难度)3倍#5": [
@@ -141017,7 +141377,7 @@
     "制约解除决战:赛特之怒2": [
       "2470"
     ],
-    "【综合战术测试•防御测试】1": [
+    "【综合战术测试•防御测试】#1": [
       "2448"
     ],
     "国际服任务hard2倍23": [
