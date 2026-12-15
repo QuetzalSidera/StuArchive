@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 545,
+        "line_type": "JP",
+        "title": "2周年调查问卷",
+        "image": "https://static.kivo.wiki/images/timeline/Vu5sW1QvScJFpJT2D3dQAMbTLB4qUOUj.jpg",
+        "body_summary": "【2nd Anniversary】 今回のメンテナンス後、「ブルーアーカイブ 2nd Anniversary 特別アンケート」が実施されます！ 今回のアンケートは、ゲーム内のメニュー欄にある「アカウン",
+        "type": "OutsideGames",
+        "url": "twitter.com/Blue_ArchiveJP/status/1613060666210004993",
+        "start_time": 1673422200,
+        "end_time": 1673422200
+      },
+      {
+        "id": 543,
+        "line_type": "JP",
+        "title": "例行维护60",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 1/11(水) 11:00 〜 17:00前後 ▼詳細 https://",
+        "type": "Maintenance",
+        "url": "twitter.com/Blue_ArchiveJP/status/1612690753897234432",
+        "start_time": 1673406000,
+        "end_time": 1673427600
+      },
       {
         "id": 540,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1610209351045619714",
         "start_time": 1672738820,
         "end_time": 1672738820
-      },
-      {
-        "id": 1287,
-        "line_type": "Globle",
-        "title": "国际服卡池「I'll use all the Power I possess to help you.」",
-        "image": "https://static.kivo.wiki/images/timeline/fWt4We1ta205IUickp1ngYj971WqeWZu.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A New Pick-Up Recruitment starts 1/3 (Tue)! Target Pick-Up Student: 3★",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1609119799673606149",
-        "start_time": 1672729224,
-        "end_time": 1673920824
-      },
-      {
-        "id": 1286,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「yawwwm I had no idea I could have so much fun by myself at the aquarium, Sensei!」",
-        "image": "https://static.kivo.wiki/images/timeline/rDktwV7MsbePRp0Kk2vn0eRmzyDH7Ouu.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A New Pick-Up Recruitment starts 1/3 (Tue)! Target Pick-Up Student: 3★",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1609117280322863105",
-        "start_time": 1672729224,
-        "end_time": 1673920824
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241400,
+  "time": 1797348772,
   "version": "v1.0.0-beta.44"
 }

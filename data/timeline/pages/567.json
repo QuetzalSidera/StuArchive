@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 321,
+        "line_type": "JP",
+        "title": "指名手配2倍#15",
+        "image": "https://static.kivo.wiki/images/timeline/xt1xk8BXcfR5yAcThOcxavwnn7FDzbhn.jpg",
+        "body_summary": "【キャンペーン予告】 4月27日(水)04:00より、「指名手配」でのドロップ量が2倍になるキャンペーンが開催します！ 「戦術教育BD」や「戦術ノート」、「オーパーツ」といった、スキル強化に必要な素材",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/1517065632751427584?s=20",
+        "start_time": 1651068590,
+        "end_time": 1651673390
+      },
+      {
+        "id": 1085,
+        "line_type": "Globle",
+        "title": "国际服巴哈姆特获奖特别礼物",
+        "image": "https://static.kivo.wiki/images/timeline/XewBUctrWJRCh1Hce4vpujSJioXxiu13.jpg",
+        "body_summary": "[Bahamut Award Celebratory Special Gift] We won a bronze award in Taiwan’s biggest game website, Bah",
+        "type": "Other",
+        "url": "twitter.com/EN_BlueArchive/status/1518783171323596801",
+        "start_time": 1650941133,
+        "end_time": 1650941133
+      },
       {
         "id": 324,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1515525757917102083",
         "start_time": 1650398454,
         "end_time": 1651003194
-      },
-      {
-        "id": 1081,
-        "line_type": "Globle",
-        "title": " 国际服「Playing Tag at Neverland」活动PV公开",
-        "image": "",
-        "body_summary": "[Event Update Notice] The \"Playing Tag at Neverland\" event has started! Log in and see how Shun sudd",
-        "type": "OutsideGames",
-        "url": "twitter.com/EN_BlueArchive/status/1516310880446734338",
-        "start_time": 1650351691,
-        "end_time": 1650351691
-      },
-      {
-        "id": 1078,
-        "line_type": "Globle",
-        "title": "国际服卡池「Welcome Sensei, to My secret lab!」",
-        "image": "https://static.kivo.wiki/images/timeline/K1U3RvqwM1lULGE3HKAOZRWkKN4XeYnc.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A new Pick Up Recruitment will begin on 4/19 (Tue)! Target Pick Up Stu",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1515253664394321924",
-        "start_time": 1650351655,
-        "end_time": 1651546855
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241452,
+  "time": 1797348812,
   "version": "v1.0.0-beta.44"
 }

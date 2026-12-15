@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3923,
+        "line_type": "JP",
+        "title": "老师经验2倍集中通知#15",
+        "image": "https://static.kivo.wiki/images/timeline/WsjzMddLzmog9ZbyprmRP7l9FFuaDDaZ.jpg",
+        "body_summary": "【新情報 ④】 期間限定で「ドロップ量2倍」と「先生レベル経験値2倍キャンペーン」の開催が決定です！ それぞれのキャンペーンスケジュールはこちら！ ※熟達証書の獲得量は変わりません。 #ブルアカ #ブ",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/1913918036261933459",
+        "start_time": 1745611200,
+        "end_time": 1746561599
+      },
+      {
+        "id": 3942,
+        "line_type": "Globle",
+        "title": "国际服3.5周年纪念OST专辑包装和官方商品预购",
+        "image": "https://static.kivo.wiki/images/timeline/A2Jzxzk7psv3WNtrX02gVhtXsEgYNLoi.jpg",
+        "body_summary": "[3.5-Year Anniversary OST Album Package & Official Merchandise Pre-Order Announcement] To celebrate ",
+        "type": "OutsideGames",
+        "url": "x.com/EN_BlueArchive/status/1915639408776138802",
+        "start_time": 1745557200,
+        "end_time": 1745557200
+      },
       {
         "id": 3950,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "bluearchive-cn.com/news/1392",
         "start_time": 1745488800,
         "end_time": 1746043199
-      },
-      {
-        "id": 3898,
-        "line_type": "CN",
-        "title": "签到活动【海滨晴夏 踏浪游】",
-        "image": "https://static.kivo.wiki/images/timeline/CTW0RKxtjfmx16ajjoMPOLiL06kGXWvH.png",
-        "body_summary": "“欢迎连接【什亭之箱】，老师。” 海滨晴夏踏浪游签到活动即将开始，活动期间累计登录游戏，即可获得青辉石及互动家具奖励！可千万不要错过啦！ ■ 活动时间 04月24日 维护结束后 ~ 05月22日 13",
-        "type": "Event",
-        "url": "bluearchive-cn.com/news/1391",
-        "start_time": 1745488800,
-        "end_time": 1747893600
-      },
-      {
-        "id": 3897,
-        "line_type": "CN",
-        "title": "等级上限提升至87级",
-        "image": "https://static.kivo.wiki/images/timeline/6SzmjRdB0RUTBK0F1xRensTEqRSzUTQG.png",
-        "body_summary": "“欢迎连接【什亭之箱】，老师。” 等级上限将于04月24日维护结束后扩张！ 因为老师的等级上限提升了，所以相应的成员们的等级上限也会提升，趁此机会和成员们一起成长，挑战强敌吧！ ■ 更新时间 04月2",
-        "type": "ContentImprovements",
-        "url": "bluearchive-cn.com/news/1394",
-        "start_time": 1745488800,
-        "end_time": 1745133013
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241085,
+  "time": 1797348512,
   "version": "v1.0.0-beta.44"
 }

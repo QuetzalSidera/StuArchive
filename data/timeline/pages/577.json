@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1015,
+        "line_type": "Globle",
+        "title": "国际服卡池「Cute swimsuits are justice... I'll keep that in mind.」",
+        "image": "https://static.kivo.wiki/images/timeline/IwP61wlFj3lmaVl38qDAQkUQ6HGoPMTi.jpg",
+        "body_summary": "[Pick Up Recruitment Preview] A new Unique Pick Up Recruitment will begin on 2/22 (Tue)! Target Pick",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1494960767585583107",
+        "start_time": 1645516800,
+        "end_time": 1646708400
+      },
+      {
+        "id": 1014,
+        "line_type": "Globle",
+        "title": "国际服卡池「Arrived at the objective. Let's go straight to the next mission.」",
+        "image": "https://static.kivo.wiki/images/timeline/DgpHDAi3nEmi8bFqyjQjXlPUGr4wtNCU.jpg",
+        "body_summary": "[Pick Up Recruitment Preview] A new Unique Pick Up Recruitment will begin on 2/22 (Tue)! Target Pick",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1494960230865661953",
+        "start_time": 1645516800,
+        "end_time": 1646708400
+      },
       {
         "id": 1016,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1493148291596681220",
         "start_time": 1644984000,
         "end_time": 1645545599
-      },
-      {
-        "id": 261,
-        "line_type": "JP",
-        "title": "任务Normal3倍#3",
-        "image": "https://static.kivo.wiki/images/timeline/xL5dfIe1pHZ3L1goDhTAoWjpVFYHR0SU.jpg",
-        "body_summary": "【キャンペーン予告】 2月16日(水)04:00から、「任務(Normal)」の報酬量が3倍キャンペーンの第2弾が開催されます！ 新しく解放された「Area17」では「Tier6」装備アイテムの設計図",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1492332656885137410",
-        "start_time": 1644955200,
-        "end_time": 1645300799
-      },
-      {
-        "id": 260,
-        "line_type": "JP",
-        "title": "特别依赖3倍 #3",
-        "image": "https://static.kivo.wiki/images/timeline/wuop5yE6BesyRXQCgBv5WZNC1q7Mp33L.jpg",
-        "body_summary": "【キャンペーン予告】 「特別依頼」のドロップ量が3倍になるキャンペーンの第2弾が間もなく開催です！ 1周年記念の「特別依頼」ドロップ量3倍はこれが最後の期間ですので、ぜひ沢山の「レポート」や「クレジッ",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1491970684725379072",
-        "start_time": 1644955200,
-        "end_time": 1645559999
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241463,
+  "time": 1797348821,
   "version": "v1.0.0-beta.44"
 }

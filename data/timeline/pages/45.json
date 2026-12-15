@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 5966,
+        "line_type": "Globle",
+        "title": "国际服制约解除作战: 霍克玛 #8",
+        "image": "https://static.kivo.wiki/images/timeline/EdGpRgqXMqw9K01jmTO3bppSDV0yQzVc.jpg",
+        "body_summary": "[Final Restriction Release Opening Notice] Final Restriction Release: Chokmah (Defense Type: Heavy A",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/2089895127347036669",
+        "start_time": 1787104800,
+        "end_time": 1789412399
+      },
+      {
+        "id": 5818,
+        "line_type": "JP",
+        "title": "任务Normal3倍#19",
+        "image": "https://static.kivo.wiki/images/timeline/GfeuhbrBxJRLVZg3kny7KPBIn1mnelGg.jpg",
+        "body_summary": "【新情報⑧】 ブルアカの5.5周年を記念して、期間限定で「報酬ドロップ量3倍キャンペーン」が開催されます！ また、「先生レベル経験値2倍キャンペーン」も開催されますのでご活用ください♪ ※熟達証書の獲",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2081349057646305521",
+        "start_time": 1787083200,
+        "end_time": 1787428799
+      },
       {
         "id": 5817,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2088188883037225323",
         "start_time": 1787018400,
         "end_time": 1787043600
-      },
-      {
-        "id": 5897,
-        "line_type": "Globle",
-        "title": "国际服卡池「Fox 2, Mission complete.」",
-        "image": "https://static.kivo.wiki/images/timeline/rkAqA68LgPSap8gfVGxfX1isrPTrLrLg.jpg",
-        "body_summary": "[Unique Pick-Up Recruitment Preview] A New Unique Pick-Up Recruitment will begin on 8/18 (Tue)! 💌Pic",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/2088158689630761308",
-        "start_time": 1787011200,
-        "end_time": 1788227940
-      },
-      {
-        "id": 5895,
-        "line_type": "Globle",
-        "title": "国际服卡池「Fox 3, Going in!」",
-        "image": "https://static.kivo.wiki/images/timeline/cFmyX0wjWZuh4SiiosInOY9WAjLGEZK7.jpg",
-        "body_summary": "[Unique Pick-Up Recruitment Preview] A New Unique Pick-Up Recruitment will begin on 8/18 (Tue)! 💌Pic",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/2088192702928298175",
-        "start_time": 1787011200,
-        "end_time": 1788227940
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240883,
+  "time": 1797348343,
   "version": "v1.0.0-beta.44"
 }

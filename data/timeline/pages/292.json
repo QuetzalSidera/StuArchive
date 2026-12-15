@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3278,
+        "line_type": "JP",
+        "title": "指名手配2倍#42",
+        "image": "https://static.kivo.wiki/images/timeline/hbih2QqMAFzTR9yI8L6juTJxvmXB6V04.jpg",
+        "body_summary": "【キャンペーン予告】 11月20日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 🔷開催期間 11月20日(水)4:00 ～ 11月27日(水)3:59 ぜ",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/1858347387770769816",
+        "start_time": 1732046400,
+        "end_time": 1732651199
+      },
+      {
+        "id": 3317,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「We have a huge problem, Sensei. I am bored.」",
+        "image": "https://static.kivo.wiki/images/timeline/esxn8e956WEsyMH4maS69Djl1mp3dXQH.jpg",
+        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 11/19 (Tue)! 💌Pick-Up ",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/1857328935358316664",
+        "start_time": 1732010400,
+        "end_time": 1733191200
+      },
       {
         "id": 3316,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1857679998917714339",
         "start_time": 1731956400,
         "end_time": 1732561200
-      },
-      {
-        "id": 3320,
-        "line_type": "Globle",
-        "title": "国际服OST流媒体上线",
-        "image": "https://static.kivo.wiki/images/timeline/WJhcaW6sZFXP8UULEySCn1vVjKPEYmF2.jpg",
-        "body_summary": "[Digital Soundtrack Release Notice] Blue Archive's Anniversary OST Digital Soundtracks are out! To c",
-        "type": "OutsideGames",
-        "url": "x.com/EN_BlueArchive/status/1858359477818569079",
-        "start_time": 1731902400,
-        "end_time": 1731902400
-      },
-      {
-        "id": 3392,
-        "line_type": "CN",
-        "title": "任务（困难难度）3倍 #9",
-        "image": "https://static.kivo.wiki/images/timeline/xHNLqQn1HzyaJnhWnlN8qCgRxi8gKk8T.jpg",
-        "body_summary": "【任务（困难难度）】道具掉落量3倍活动即将开启！请老师不要错过哦！ 以下是阿洛娜为老师整理的活动开启日程表，老师可根据日程表进行工作安排！ 【任务（困难难度）】道具掉落量3倍 ■ 活动时间 11月18",
-        "type": "Double",
-        "url": "weibo.com/6011443154/P0xA9xc8C",
-        "start_time": 1731873600,
-        "end_time": 1732132800
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241148,
+  "time": 1797348565,
   "version": "v1.0.0-beta.44"
 }

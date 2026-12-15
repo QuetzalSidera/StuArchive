@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-14T07:22:35Z",
+  "generated_at": "2026-12-15T13:42:02Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6200,
-  "alias_count": 6189,
-  "normalized_alias_count": 6178,
+  "total_items": 6202,
+  "alias_count": 6191,
+  "normalized_alias_count": 6180,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -30,6 +30,24 @@
       },
       "detail_path": "timeline/6270.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6270.json"
+    },
+    "6373": {
+      "id": 6373,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6373,
+        "line_type": "JP",
+        "title": "直播「ブルアカらいぶ！先生、よいお年を♪SP」",
+        "image": "https://static.kivo.wiki/images/timeline/RbFJmf9E5Qgr7rYWXEncPj4sfRZ5n9Ke.jpg",
+        "body_summary": "【生放送】 12/19(土)19時～ 「ブルアカらいぶ！先生、よいお年を♪SP」配信決定！ ▼出演者 #坂巻学 #佐倉薫 #春花らん #白砂沙帆 #高塚智人 #市来光弘 ※公式Xでの配信は番組開始時の",
+        "type": "Live",
+        "url": "x.com/Blue_ArchiveJP/status/2132415306467533070",
+        "start_time": 1797678000,
+        "end_time": 1797685200
+      },
+      "detail_path": "timeline/6373.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6373.json"
     },
     "6347": {
       "id": 6347,
@@ -138,6 +156,24 @@
       },
       "detail_path": "timeline/6227.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6227.json"
+    },
+    "6372": {
+      "id": 6372,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6372,
+        "line_type": "JP",
+        "title": "周一小剧场 第12季 #12",
+        "image": "https://static.kivo.wiki/images/timeline/J4wHnq1zrkthEHfpJvnI8nld6Zavp9Q8.jpg",
+        "body_summary": "【#ちょっとお時間もらいます】 先生、おはようございます♪ 朝からなにやら元気な気配を感じます！ 元気なのはとってもいいことですが、少し声量を抑えていただいた方がいいかもしれませんね…！ #ブルアカ",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2132252013597769934",
+        "start_time": 1797206400,
+        "end_time": 1797206400
+      },
+      "detail_path": "timeline/6372.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6372.json"
     },
     "6355": {
       "id": 6355,
@@ -5240,7 +5276,7 @@
       "item": {
         "id": 6101,
         "line_type": "JP",
-        "title": "莉音小剧场 #1",
+        "title": "周一小剧场 第12季 #1",
         "image": "https://static.kivo.wiki/images/timeline/Bjxl4a0CfgEl3ZjpXFJvWdPMdkTeO6al.jpg",
         "body_summary": "【#少しお時間頂くわね】 先生、おはようございます♪ 今日のシャーレからは…むむ、なんだかいつもと違う雰囲気を感じます。 誰がいらっしゃってるんでしょう？ #ブルアカ",
         "type": "OutsideGames",
@@ -111618,6 +111654,9 @@
     "C109悠星参展": [
       "6270"
     ],
+    "直播「ブルアカらいぶ!先生、よいお年を♪SP」": [
+      "6373"
+    ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
     ],
@@ -111635,6 +111674,9 @@
     ],
     "任务(困难难度)2倍 #30": [
       "6227"
+    ],
+    "周一小剧场 第12季 #12": [
+      "6372"
     ],
     "铃美(魔法)": [
       "6355"
@@ -112485,7 +112527,7 @@
     "渚(泳装)": [
       "6085"
     ],
-    "莉音小剧场 #1": [
+    "周一小剧场 第12季 #1": [
       "6101"
     ],
     "2026中秋节礼物": [
@@ -130198,6 +130240,9 @@
     "c109悠星参展": [
       "6270"
     ],
+    "直播「ブルアカらいぶ!先生、よいお年を♪sp」": [
+      "6373"
+    ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
     ],
@@ -130215,6 +130260,9 @@
     ],
     "任务(困难难度)2倍#30": [
       "6227"
+    ],
+    "周一小剧场第12季#12": [
+      "6372"
     ],
     "铃美(魔法)": [
       "6355"
@@ -131066,7 +131114,7 @@
     "渚(泳装)": [
       "6085"
     ],
-    "莉音小剧场#1": [
+    "周一小剧场第12季#1": [
       "6101"
     ],
     "2026中秋节礼物": [

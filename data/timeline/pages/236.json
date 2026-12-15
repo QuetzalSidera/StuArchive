@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 5094,
+        "line_type": "JP",
+        "title": "指名手配2倍#46",
+        "image": "https://static.kivo.wiki/images/timeline/B72IheASBPPz46By3hXbfSTz1Iv4F11N.png",
+        "body_summary": "（8）その他 ▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/545",
+        "start_time": 1745265600,
+        "end_time": 1745956799
+      },
+      {
+        "id": 3909,
+        "line_type": "Globle",
+        "title": "国际服特别依赖2倍 #39",
+        "image": "https://static.kivo.wiki/images/timeline/a21PKEAAe8aKaZUt4D64fwKTsOqMGLLg.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 4/21 (Mon), Commissions rewards will be doubled! Don't miss ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/1913490246366359684",
+        "start_time": 1745262000,
+        "end_time": 1745866800
+      },
       {
         "id": 3908,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1913932949982163199",
         "start_time": 1745158721,
         "end_time": 1745158721
-      },
-      {
-        "id": 3881,
-        "line_type": "JP",
-        "title": "直播「すぷりんぐはずかむ！SP」",
-        "image": "https://static.kivo.wiki/images/timeline/7YGbcRIFE0kWjaoKF9bBgpHVFDMRyn1y.png",
-        "body_summary": "【生放送】 4/20(日)19時～ 「ブルアカらいぶ！すぷりんぐはずかむ！SP」配信決定！ ▼出演者 #坂巻学 #寺澤百花 #高田憂希 #白砂沙帆 #石上静香 #石飛恵里花 #市来光弘 ▼視聴ページ ",
-        "type": "Live",
-        "url": "x.com/Blue_ArchiveJP/status/1913533033564541385?s=19",
-        "start_time": 1745146800,
-        "end_time": 1745154000
-      },
-      {
-        "id": 3911,
-        "line_type": "Globle",
-        "title": "国际服愚人节维护通告",
-        "image": "https://static.kivo.wiki/images/timeline/6ITzigLawjSV1c91XWwp0SzYpHCLBTT2.jpg",
-        "body_summary": "▎ 4/1(二) 定期維護起......痛 （13：00完成） ​ 🤖 夏萊行政室通知各位目前即將進行維護。 ​ • 時間 : 2024/4/1(二) 10:00 ~ 2077/4/1(四) 15:0",
-        "type": "OutsideGames",
-        "url": "www.facebook.com/TW.BlueArchive/posts/pfbid0fDkKkZuw4w9eKX6waxc8ZhCaBkQ317PBD2TaM4p5PEgRsh4Rtn5wfMzUWoHof9YJl",
-        "start_time": 1745145590,
-        "end_time": 1745145590
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241088,
+  "time": 1797348515,
   "version": "v1.0.0-beta.44"
 }

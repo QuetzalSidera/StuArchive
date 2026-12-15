@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6218,
+        "line_type": "JP",
+        "title": "活动「誰が為の芸術～偽飾の絵画と美学の行方～」复刻",
+        "image": "https://static.kivo.wiki/images/timeline/uLo6Lof57OjcwmpqOOt32HONEATxLmGO.jpg",
+        "body_summary": "【イベント復刻開催予告】 先生！期間限定イベント「誰が為の芸術～偽飾の絵画と美学の行方～」が2026年11月11日(水)メンテナンス後より復刻開催します！ お金さえ出せばなんでも仕入れてくれる「特殊交",
+        "type": "Event",
+        "url": "x.com/Blue_ArchiveJP/status/2119339271752728835",
+        "start_time": 1794391200,
+        "end_time": 1795600800
+      },
+      {
+        "id": 6265,
+        "line_type": "JP",
+        "title": " 卡池「Amiable,Advisor, Analytica!」＆「Collect, Convey, Conclude★★★」＆「Bringer, Brave, Bloom!!!」复刻",
+        "image": "https://static.kivo.wiki/images/timeline/5Z1ke0PMQeeu0hUFbWjJsXSzaxPg2BBh.jpg",
+        "body_summary": "【ピックアップ募集・予告】 2026年11月11日(水) メンテナンス後より、復刻ピックアップ募集「Amiable,Advisor, Analytica!」＆「Collect, Convey, Con",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/2120018693942022633",
+        "start_time": 1794387600,
+        "end_time": 1794970799
+      },
       {
         "id": 6264,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2118965424268472518",
         "start_time": 1794323766,
         "end_time": 1794928566
-      },
-      {
-        "id": 6238,
-        "line_type": "Globle",
-        "title": "国际服例行维护 #123",
-        "image": "https://static.kivo.wiki/images/timeline/L4gbBxgKhnJsAX3Ox2uj8kwqmcC9Szlq.jpg",
-        "body_summary": "[11/10 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 11/10 (Tue). 🗓️Main",
-        "type": "Maintenance",
-        "url": "x.com/EN_BlueArchive/status/2118630719694295152",
-        "start_time": 1794322819,
-        "end_time": 1794322819
-      },
-      {
-        "id": 6237,
-        "line_type": "Globle",
-        "title": "国际服卡池「Sensei's hand truly is Warm.」",
-        "image": "https://static.kivo.wiki/images/timeline/39PzmFJ66TxmjLcBlgwxed52enDW8KjK.jpg",
-        "body_summary": "[Unique Pick-Up Recruitment Preview] A New Unique Pick-Up Recruitment will begin on 11/10 (Tue)! 💌Pi",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/2118603036096344330",
-        "start_time": 1794322299,
-        "end_time": 1794927099
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240848,
+  "time": 1797348314,
   "version": "v1.0.0-beta.44"
 }

@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6364,
+        "line_type": "Globle",
+        "title": "国际服活动「DIVE into OCEAN!」",
+        "image": "https://static.kivo.wiki/images/timeline/aCUFJJ12trbYd0lCXf4P1p2A1utnM1rH.jpg",
+        "body_summary": "[Event Update Notice] 'DIVE into OCEAN!' Event Story has started! 🗓️Period: 12/8 (Tue) After Mainten",
+        "type": "Event",
+        "url": "x.com/EN_BlueArchive/status/2130222097150652904",
+        "start_time": 1796716800,
+        "end_time": 1797901199
+      },
+      {
+        "id": 6326,
+        "line_type": "Globle",
+        "title": " 国际服例行维护 #125",
+        "image": "https://static.kivo.wiki/images/timeline/DZZvg1F2bAhsLu8AsyQUlcR02aXRxVX8.jpg",
+        "body_summary": "[12/8 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 12/8 (Tue). 🗓️Mainte",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/2128777580325024178",
+        "start_time": 1796695200,
+        "end_time": 1796713200
+      },
       {
         "id": 6365,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "bluearchive-cn.com/news/2019",
         "start_time": 1796277600,
         "end_time": 1796882399
-      },
-      {
-        "id": 6283,
-        "line_type": "CN",
-        "title": "活动【与联邦理事会一起 沙勒总决算】#14",
-        "image": "https://static.kivo.wiki/images/timeline/u3mvYlz1rqfYtdIQWyTPLk1OfFVfz6Ex.png",
-        "body_summary": "\"欢迎连接【什亭之箱】，老师。\" 限时活动：沙勒总决算即将开启！完成活动可获得互动家具以及秘仪之书碎片等奖励。 ■ 活动时间 • 活动持续时间：12月03日 04:00 ~ 12月17日 13:59 ",
-        "type": "Event",
-        "url": "bluearchive-cn.com/news/2018",
-        "start_time": 1796241600,
-        "end_time": 1797451199
-      },
-      {
-        "id": 6315,
-        "line_type": "JP",
-        "title": "屋内戦・ホド#2",
-        "image": "https://static.kivo.wiki/images/timeline/rffeRVPqmTUfSiIbVXzVtTPrq7T5eypH.jpg",
-        "body_summary": "【総力戦・予告】 2026年12月2日(水)11:00より、総力戦「屋内戦・ホド」が開幕します！ 「ホド」のEXスキル「インベイドピラー生成」によって召喚された「インベイドピラー」は、一定時間毎に浸食",
-        "type": "Raid",
-        "url": "x.com/Blue_ArchiveJP/status/2126511968211386802",
-        "start_time": 1796180400,
-        "end_time": 1796759999
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240839,
+  "time": 1797348306,
   "version": "v1.0.0-beta.44"
 }

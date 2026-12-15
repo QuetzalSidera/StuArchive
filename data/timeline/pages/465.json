@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1515,
+        "line_type": "Globle",
+        "title": "国际服「Phrenapates Showdown」活动PV公开",
+        "image": "",
+        "body_summary": "[Phrenapates Showdown Event Notice] Sensei, the Phrenapates Showdown animation PV is available now! ",
+        "type": "OutsideGames",
+        "url": "twitter.com/EN_BlueArchive/status/1697536352957735267",
+        "start_time": 1693559179,
+        "end_time": 1693559179
+      },
+      {
+        "id": 1756,
+        "line_type": "CN",
+        "title": "在线更新2",
+        "image": "https://static.kivo.wiki/images/timeline/iCl3RNVkmyvuAnPiTqv2ZMRqCewQc7YG.jpg",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 我们已于 08月31日 19:30 进行一次在线更新，重新登录游戏即可获取最新的更新资源。 以下是本次在线更新的详细内容： ■ 更新时间 08月31日 19:30 ■",
+        "type": "Maintenance",
+        "url": "www.bilibili.com/opus/835985435626831875",
+        "start_time": 1693491316,
+        "end_time": 1693491318
+      },
       {
         "id": 1755,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "bluearchive-cn.com/news/206",
         "start_time": 1693476032,
         "end_time": 1693476032
-      },
-      {
-        "id": 1752,
-        "line_type": "CN",
-        "title": "网页活动【Best Game！ 游戏开发部的制作日记】",
-        "image": "https://static.kivo.wiki/images/timeline/pANnLCmMB9YQcjipyrRdT5wWsHPxFDs9.jpg",
-        "body_summary": "【Best Game！ 游戏开发部的制作日记】特别网页活动即将开启！ 老师！游戏开发部的成员们似乎打算在最近推出他们的最新力作，据说是有史以来最好的游戏！但目前开发似乎遇到了难题，老师，您能帮帮她们吗",
-        "type": "WebEvent",
-        "url": "www.bilibili.com/opus/835189513530638340",
-        "start_time": 1693476012,
-        "end_time": 1695239952
-      },
-      {
-        "id": 1747,
-        "line_type": "CN",
-        "title": "总力战 比纳 • 野外战",
-        "image": "https://static.kivo.wiki/images/timeline/vtFvOaOzuz3vEwqyzpk13Zn3StpXV2m1.jpg",
-        "body_summary": "神名十文字是一个自称为神圣求道者的人工智能系统。追随它的10名先知目前正在基沃托斯各地出没。 比纳是神名十文字的第3个先知，在阿拜多斯的沙漠地区首次被发现。 比纳来到这里的目的尚不明确，但可以肯定的是",
-        "type": "Raid",
-        "url": "www.bilibili.com/opus/834740809681076278",
-        "start_time": 1693476005,
-        "end_time": 1694066345
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241338,
+  "time": 1797348720,
   "version": "v1.0.0-beta.44"
 }

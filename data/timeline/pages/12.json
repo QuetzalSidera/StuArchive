@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6261,
+        "line_type": "CN",
+        "title": "限时招募【夏霭隐阳炎】",
+        "image": "https://static.kivo.wiki/images/timeline/ojg0ArpSyUfG4DAduPoWqjiYx38lGH41.png",
+        "body_summary": "欢迎连接【什亭之箱】，老师。 限时招募【夏霭隐阳炎】即将开启！在本次招募中，全新3★成员\"美咲（泳装）\"登场，且招募概率得到提升！ ■ 招募时间 11月12日 维护结束后 ~ 11月26日 13:59",
+        "type": "Gacha",
+        "url": "bluearchive-cn.com/news/2007",
+        "start_time": 1794456000,
+        "end_time": 1795672799
+      },
+      {
+        "id": 6260,
+        "line_type": "CN",
+        "title": "限时限定复刻招募【春阴映白浪】",
+        "image": "https://static.kivo.wiki/images/timeline/qgU8Z2fpkakvcqT4tlSJK9IWAZgJy3OT.png",
+        "body_summary": "欢迎连接【什亭之箱】，老师。 限时限定复刻招募【春阴映白浪】即将开启！在本次招募中，3★限定成员\"纱织（泳装）\"的招募概率得到提升！ ■ 招募时间 11月12日 维护结束后 ~ 11月26日 13:5",
+        "type": "Gacha",
+        "url": "bluearchive-cn.com/news/2006",
+        "start_time": 1794456000,
+        "end_time": 1795672799
+      },
       {
         "id": 6259,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/2120457864498266570",
         "start_time": 1794394800,
         "end_time": 1794394800
-      },
-      {
-        "id": 6218,
-        "line_type": "JP",
-        "title": "活动「誰が為の芸術～偽飾の絵画と美学の行方～」复刻",
-        "image": "https://static.kivo.wiki/images/timeline/uLo6Lof57OjcwmpqOOt32HONEATxLmGO.jpg",
-        "body_summary": "【イベント復刻開催予告】 先生！期間限定イベント「誰が為の芸術～偽飾の絵画と美学の行方～」が2026年11月11日(水)メンテナンス後より復刻開催します！ お金さえ出せばなんでも仕入れてくれる「特殊交",
-        "type": "Event",
-        "url": "x.com/Blue_ArchiveJP/status/2119339271752728835",
-        "start_time": 1794391200,
-        "end_time": 1795600800
-      },
-      {
-        "id": 6265,
-        "line_type": "JP",
-        "title": " 卡池「Amiable,Advisor, Analytica!」＆「Collect, Convey, Conclude★★★」＆「Bringer, Brave, Bloom!!!」复刻",
-        "image": "https://static.kivo.wiki/images/timeline/5Z1ke0PMQeeu0hUFbWjJsXSzaxPg2BBh.jpg",
-        "body_summary": "【ピックアップ募集・予告】 2026年11月11日(水) メンテナンス後より、復刻ピックアップ募集「Amiable,Advisor, Analytica!」＆「Collect, Convey, Con",
-        "type": "Gacha",
-        "url": "x.com/Blue_ArchiveJP/status/2120018693942022633",
-        "start_time": 1794387600,
-        "end_time": 1794970799
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240847,
+  "time": 1797348313,
   "version": "v1.0.0-beta.44"
 }

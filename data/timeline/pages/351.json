@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 2705,
+        "line_type": "JP",
+        "title": "爱用品追加：星野、日奈、千世",
+        "image": "https://static.kivo.wiki/images/timeline/Yxjx36rxTX1i6fAmSS67CIzMOWwfr5p8.jpg",
+        "body_summary": "【新情報 ⑧】 6月26日(水)メンテナンス後、「ホシノ」さん、「ヒナ」さん、そして「チセ」さんの「愛用品」が実装されます！ 「愛用品」の実装に伴い上記生徒さん達の絆ストーリー1話分も追加されますので",
+        "type": "ContentImprovements",
+        "url": "x.com/Blue_ArchiveJP/status/1804844356828123631",
+        "start_time": 1719399600,
+        "end_time": 1719399600
+      },
+      {
+        "id": 2702,
+        "line_type": "JP",
+        "title": "卡池「司令室より監視員、スライダーに急行を」、「監視員、了解。ドーナッツアイス食べたらね」",
+        "image": "https://static.kivo.wiki/images/timeline/FpObh18zUNWfuA9rUwsb0s0CqjcRVl14.jpg",
+        "body_summary": "【ピックアップ募集・予告】 まもなく、ピックアップ募集「司令室より監視員、スライダーに急行を」&「監視員、了解。ドーナッツアイス食べたらね」を開催します！ 詳細については、下記URLよりご確認ください",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/1805475314858131671",
+        "start_time": 1719399600,
+        "end_time": 1720580399
+      },
       {
         "id": 2701,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1804046601654087781",
         "start_time": 1719295208,
         "end_time": 1720490408
-      },
-      {
-        "id": 2723,
-        "line_type": "Globle",
-        "title": "国际服体育训练部社团剧情更新",
-        "image": "https://static.kivo.wiki/images/timeline/6bDvVHW5xvJ3DAKui3VBWIjO4igjiFNE.jpg",
-        "body_summary": "",
-        "type": "ContentImprovements",
-        "url": "twitter.com/EN_BlueArchive/status/1805477627605794950",
-        "start_time": 1719295207,
-        "end_time": 1719295207
-      },
-      {
-        "id": 2721,
-        "line_type": "Globle",
-        "title": "国际服例行维护63",
-        "image": "",
-        "body_summary": "[6/25 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 6/25 (Tue). 🗓️Mainte",
-        "type": "Maintenance",
-        "url": "twitter.com/EN_BlueArchive/status/1804076806678405148",
-        "start_time": 1719280800,
-        "end_time": 1719295200
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241216,
+  "time": 1797348618,
   "version": "v1.0.0-beta.44"
 }

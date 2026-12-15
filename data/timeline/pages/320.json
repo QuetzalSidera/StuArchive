@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3067,
+        "line_type": "CN",
+        "title": "例行维护 #25",
+        "image": "https://static.kivo.wiki/images/timeline/W9aXAkvNq4sdkWc4y7OGFSIi1PWK8Q36.gif",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 09月05日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
+        "type": "Maintenance",
+        "url": "weibo.com/ttarticle/p/show?id=2309405074912183189531",
+        "start_time": 1725516000,
+        "end_time": 1725530400
+      },
+      {
+        "id": 3066,
+        "line_type": "CN",
+        "title": "任务（普通难度）3倍 #7",
+        "image": "https://static.kivo.wiki/images/timeline/vI3lKKqKsXBBQ1hZyu0Vfg9NTUv1kY1F.jpg",
+        "body_summary": "【任务（普通难度）】道具掉落量3倍活动即将开启！请老师不要错过哦！ 以下是阿洛娜为老师整理的活动开启日程表，老师可根据日程表进行工作安排！ 【任务（普通难度）】道具掉落量3倍 ■ 活动时间 09月05",
+        "type": "Double",
+        "url": "weibo.com/6011443154/Oviad9K3T",
+        "start_time": 1725480000,
+        "end_time": 1725825600
+      },
       {
         "id": 3059,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1829421296175980799",
         "start_time": 1725357600,
         "end_time": 1726538400
-      },
-      {
-        "id": 3052,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「Seasonal Cuisine is the best way to bring good luck, Sensei. Let's enjoy a Gourmet Meal together!」",
-        "image": "https://static.kivo.wiki/images/timeline/ocURkFutmFyaOdHHZI1mJovtukc0kDlk.jpg",
-        "body_summary": "[Unique Rerun Pick-Up Recruitment Preview] A Unique Rerun Pick-Up Recruitment will begin on 9/3 (Tue",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/1829417519595041121",
-        "start_time": 1725357600,
-        "end_time": 1726538400
-      },
-      {
-        "id": 3051,
-        "line_type": "Globle",
-        "title": "国际服卡池「A New Year's repast you, and delicious amassed Fine Dining at last.」",
-        "image": "https://static.kivo.wiki/images/timeline/htu1AGpz2yJh53yFJI2nWqYLg7EYGPcl.jpg",
-        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 9/3 (Tue)! 💌Pick-Up Student: 3",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/1829413749561709037",
-        "start_time": 1725357600,
-        "end_time": 1726538400
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241182,
+  "time": 1797348590,
   "version": "v1.0.0-beta.44"
 }

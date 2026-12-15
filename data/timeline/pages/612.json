@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 85,
+        "line_type": "JP",
+        "title": "例行维护 #11",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生方、ご協力のほどよろしくお願いいたします！ ▼実施日時 4/15(木) 12:00 〜 18:00 ▼詳細 https://b",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/1382197112826318854?s=20",
+        "start_time": 1618489539,
+        "end_time": 1618489539
+      },
+      {
+        "id": 84,
+        "line_type": "JP",
+        "title": "任务Normal2倍#2",
+        "image": "https://static.kivo.wiki/images/timeline/KkPuclmPj5diHlYPdZ1dqRR7CKUhcdTa.jpg",
+        "body_summary": "【キャンペーン予告】 「任務(Normal)」のドロップ量が二倍になるキャンペーンがまもなく開催されます！ ▼開催期間 4月15日(木)04:00〜4月19日(月)03:59 せっかくの機会ですのでぜ",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/1381457325190303746?s=20",
+        "start_time": 1618489375,
+        "end_time": 1618834975
+      },
       {
         "id": 83,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1376383657162670086?s=20",
         "start_time": 1617272179,
         "end_time": 1617876979
-      },
-      {
-        "id": 74,
-        "line_type": "JP",
-        "title": "「Clear Morning」发售",
-        "image": "",
-        "body_summary": "【🔷本日発売🔷】 #小倉唯 さんが歌う「ブルーアーカイブ」のテーマソング「Clear Morning」のシングルが本日発売されます！ エレクトロなメロディと小倉唯さんの柔らかいお声がマッチした、とって",
-        "type": "OutsideGames",
-        "url": "x.com/Blue_ArchiveJP/status/1377103973786607625?s=20",
-        "start_time": 1617185931,
-        "end_time": 1617185931
-      },
-      {
-        "id": 79,
-        "line_type": "JP",
-        "title": "咖啡厅招待券更新",
-        "image": "",
-        "body_summary": "【TIPS - カフェ招待システム】 今回のアップデート後から、カフェに「招待」の機能が追加されました！ 「招待券」を使用することで、任意の生徒さん(※募集済み)をカフェに招待することができます！ こ",
-        "type": "ContentImprovements",
-        "url": "x.com/Blue_ArchiveJP/status/1375719271804727299?s=20",
-        "start_time": 1616840919,
-        "end_time": 1616840919
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241501,
+  "time": 1797348852,
   "version": "v1.0.0-beta.44"
 }

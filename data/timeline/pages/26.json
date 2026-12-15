@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6109,
+        "line_type": "CN",
+        "title": "限时复刻活动【-ive aLIVE! 】",
+        "image": "https://static.kivo.wiki/images/timeline/Wpjvf3GXP6bIKRvxnzGdbeA8f4Ha1esz.jpg",
+        "body_summary": "老师，限时复刻活动【-ive aLIVE! 】现已开启！ “来组乐队吧！” 为了传说中美味到去世的甜点女王——芙蕾德丽卡泡芙，甜点部结成了乐队！她们到底能否成功赢得甜点呢？ ​​​",
+        "type": "Event",
+        "url": "weibo.com/6011443154/RlI9HbTmV",
+        "start_time": 1791439200,
+        "end_time": 1792648799
+      },
+      {
+        "id": 6107,
+        "line_type": "CN",
+        "title": "总力战 猫鬼黑影 · 街区战 #3",
+        "image": "https://static.kivo.wiki/images/timeline/czpE9LdGIToc0FbRrkmVNo9xvf0OdXZV.jpg",
+        "body_summary": "百鬼夜行自古流传的怪谈──幻魉百物语──现身了。在所有人尽情欢笑的庆典现场闹事的【猫鬼黑影】是真实存在的吗？还是某人恶意制造的恐怖怪谈？尽管真相尚未明朗，但必须在为时已晚之前，为未完的怪谈画下句点。 ",
+        "type": "Raid",
+        "url": "weibo.com/6011443154/Rlxy8sj7r",
+        "start_time": 1791439200,
+        "end_time": 1792007999
+      },
       {
         "id": 6105,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/2107335141844746482",
         "start_time": 1791363600,
         "end_time": 1792551599
-      },
-      {
-        "id": 6115,
-        "line_type": "JP",
-        "title": "例行维护#152",
-        "image": "https://static.kivo.wiki/images/timeline/jPTDxyvsti6AdFtvK7kaxOMe0Srsum4K.jpg",
-        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 2026年10月7日(水) 11:00 〜 17:00前後 ▼詳細 ht",
-        "type": "Maintenance",
-        "url": "x.com/Blue_ArchiveJP/status/2107350328974922128",
-        "start_time": 1791342000,
-        "end_time": 1791363600
-      },
-      {
-        "id": 6337,
-        "line_type": "JP",
-        "title": "课程表2倍#47 & 学院交流会2倍#47",
-        "image": "https://static.kivo.wiki/images/timeline/RTcKCBJlLJqi7YxTcGRjq5vc7IUx51ne.png",
-        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
-        "type": "Double",
-        "url": "bluearchive.jp/news/newsJump/694",
-        "start_time": 1791316800,
-        "end_time": 1791921599
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240862,
+  "time": 1797348326,
   "version": "v1.0.0-beta.44"
 }

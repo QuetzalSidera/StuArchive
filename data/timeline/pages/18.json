@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6161,
+        "line_type": "CN",
+        "title": "限时活动【我等乃神秘学研究会！】",
+        "image": "https://static.kivo.wiki/images/timeline/DOXDWnGPtATtMAsJEUgRpmCnYiECes9c.png",
+        "body_summary": "艺术之乡——狂猎艺术学院。来到这里的老师，在神秘学研究会成员们的带领下，遭遇了种种离奇的现象…… ■ 活动时间 • 活动持续时间：10月29日 维护结束后 ~ 11月12日 13:59 • 商店和奖励",
+        "type": "Event",
+        "url": "bluearchive-cn.com/news/1993",
+        "start_time": 1793246400,
+        "end_time": 1794463199
+      },
+      {
+        "id": 6179,
+        "line_type": "JP",
+        "title": "制约解除决战：赛特之怒 #17",
+        "image": "https://static.kivo.wiki/images/timeline/1TZGVzzrOzcwI72yQiMwjHERH8hyHEch.jpg",
+        "body_summary": "【新情報⑬】 制約解除決戦「セトの憤怒」が開催されます！ 今回開催される「セトの憤怒」の防御タイプは「特殊装甲」となります！ ▼開催期間 2026年10月29日(木) 11:00 ~ 11月25日(水",
+        "type": "MiniBattle",
+        "url": "x.com/Blue_ArchiveJP/status/2114322422677843977",
+        "start_time": 1793217600,
+        "end_time": 1795550399
+      },
       {
         "id": 6065,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/2114317039229882647",
         "start_time": 1793156400,
         "end_time": 1793156400
-      },
-      {
-        "id": 6173,
-        "line_type": "JP",
-        "title": "Special学生拎起动画追加#6",
-        "image": "https://static.kivo.wiki/images/timeline/pOzqAUbhpdKhYVv0xug47hFDkTswxZvV.jpg",
-        "body_summary": "【新情報⑦】 編成画面で見られるSPECIAL生徒さんのつまみモーションが新たに14人分追加されます！！ 対象となる生徒さんはこちらの画像をご参照ください。 #ブルアカ #ブルアカらいぶ秋の夜長SP",
-        "type": "ContentImprovements",
-        "url": "x.com/Blue_ArchiveJP/status/2114316582264696954",
-        "start_time": 1793156400,
-        "end_time": 1793156400
-      },
-      {
-        "id": 6166,
-        "line_type": "JP",
-        "title": "家具系列追加：「オデュッセイアクルーズ」 & 日富美（赛车）、梓（赛车）、兰娜家具互动更新",
-        "image": "https://static.kivo.wiki/images/timeline/Ub75Kzhn2T14mXQgoEqtqSujTnetbgoK.jpg",
-        "body_summary": "【新情報③】 家具に新シリーズ「オデュッセイアクルーズ」と、新規家具モーションが追加されます！ 今回の対象生徒さんと対象家具、実装時期などの詳細情報はこちらの画像にてご確認ください！ #ブルアカ #ブ",
-        "type": "ContentImprovements",
-        "url": "x.com/Blue_ArchiveJP/status/2114314368813039733",
-        "start_time": 1793156400,
-        "end_time": 1793156400
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240854,
+  "time": 1797348319,
   "version": "v1.0.0-beta.44"
 }

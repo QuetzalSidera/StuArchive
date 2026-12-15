@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1564,
+        "line_type": "Globle",
+        "title": "国际服两周年直播「2nd Anniversary Kivotos Live」",
+        "image": "https://static.kivo.wiki/images/timeline/m4A53FQUsWTov9PorDnXWf3WkcsQ2ukw.jpg",
+        "body_summary": "[2nd Anniversary Kivotos Live Notice] Sensei, Blue Archive's 2nd Anniversary Live is coming real soo",
+        "type": "Live",
+        "url": "twitter.com/EN_BlueArchive/status/1716680919606571187",
+        "start_time": 1698480058,
+        "end_time": 1698480058
+      },
+      {
+        "id": 825,
+        "line_type": "JP",
+        "title": "老师经验2倍集中通知#3",
+        "image": "https://static.kivo.wiki/images/timeline/hHL1H2yO2LXGsbUAbzjrvLLCAS6IiEH4.jpg",
+        "body_summary": "【キャンペーン予告】 本日10/28(土)から11/20(月)までの間、「先生レベル経験値2倍キャンペーン」が全4回の日程で開催されます！ スケジュールをご確認の上、効率良く先生のレベルを上げれるこの",
+        "type": "Double",
+        "url": "twitter.com/Blue_ArchiveJP/status/1718191027872514277",
+        "start_time": 1698436800,
+        "end_time": 1700423999
+      },
       {
         "id": 1952,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "www.bilibili.com/opus/855150339647602736",
         "start_time": 1698314400,
         "end_time": 1698868799
-      },
-      {
-        "id": 1660,
-        "line_type": "CN",
-        "title": "例行维护6",
-        "image": "https://static.kivo.wiki/images/timeline/gbtOjPmwMxzgKR0AqO7pGSnxctdOTpPR.jpg",
-        "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 10月26日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
-        "type": "Maintenance",
-        "url": "www.bilibili.com/read/cv27279351",
-        "start_time": 1698300000,
-        "end_time": 1698314400
-      },
-      {
-        "id": 824,
-        "line_type": "JP",
-        "title": "提示：咖啡厅2号店升级材料来源",
-        "image": "https://static.kivo.wiki/images/timeline/OotawUxeP1ShxIDvPqaQy317GFcxJVNA.jpg",
-        "body_summary": "【TIPS】 先生、先日追加されたカフェ2号店はいかがでしょうか...？ カフェ2号店のランクアップに必要な材料「カフェ2号設備」は、実績ミッションから入手できます！ 該当ミッションの掃討も達成できま",
-        "type": "Other",
-        "url": "twitter.com/Blue_ArchiveJP/status/1717392215641858167",
-        "start_time": 1698296760,
-        "end_time": 1698296760
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241319,
+  "time": 1797348704,
   "version": "v1.0.0-beta.44"
 }

@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 369,
+        "line_type": "JP",
+        "title": "特殊作战3",
+        "image": "https://static.kivo.wiki/images/timeline/bpZEZjMR5OJxPfHBAl3O9pLjwstFxJSK.jpg",
+        "body_summary": "【イベント紹介】 7/6(水)メンテナンス後、不定期開催コンテンツ「特殊作戦」が開始されます！ 無事「ビナー」のデータを回収することができた「特異現象捜査部」が次に目指すのはミレニアム近郊の「廃墟」。",
+        "type": "Event",
+        "url": "twitter.com/Blue_ArchiveJP/status/1541979865301168128",
+        "start_time": 1657105200,
+        "end_time": 1658285999
+      },
+      {
+        "id": 378,
+        "line_type": "JP",
+        "title": "联合火力演习5",
+        "image": "https://static.kivo.wiki/images/timeline/WhapGgXWHjzF84t3K396S9rxE5HRmiXJ.jpg",
+        "body_summary": "【合同火力演習・予告】 7月6日(水)メンテナンス終了後、合同火力演習「防御演習」が開始されます！ 今回の特殊ルールには「敵にCC効果を作用するたびに、追加ダメージを与える。」などがあるみたいです。他",
+        "type": "MiniBattle",
+        "url": "twitter.com/Blue_ArchiveJP/status/1543791741832073217",
+        "start_time": 1657098000,
+        "end_time": 1657655999
+      },
       {
         "id": 2803,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1541982285632745473",
         "start_time": 1656442854,
         "end_time": 1657479594
-      },
-      {
-        "id": 1128,
-        "line_type": "Globle",
-        "title": "国际服卡池「I promise you a perfect day in which not even a minute is wasted.」",
-        "image": "https://static.kivo.wiki/images/timeline/OV5oWT5qX16WhZxpaoxkK478sALSkDR4.jpg",
-        "body_summary": "[Pick Up Recruitment Preview] A new Pick Up Recruitment will begin on 6/28 (Tue)! Target Pick Up Stu",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1540620830052212737",
-        "start_time": 1656403249,
-        "end_time": 1657594849
-      },
-      {
-        "id": 1126,
-        "line_type": "Globle",
-        "title": "国际服总力战 Binah (Field) 2",
-        "image": "https://static.kivo.wiki/images/timeline/8lCXAgTSjf7edMmq9VrKhYIihK2Smf7a.jpg",
-        "body_summary": "[Total Assault Preview] Binah(Field Warfare) will be held on 6/28 (Tue)! Do you have your strategy a",
-        "type": "Raid",
-        "url": "twitter.com/EN_BlueArchive/status/1539533657068564480",
-        "start_time": 1656403214,
-        "end_time": 1688482754
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241439,
+  "time": 1797348802,
   "version": "v1.0.0-beta.44"
 }

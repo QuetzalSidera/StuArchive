@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 2454,
+        "line_type": "Globle",
+        "title": "国际服卡池「Let's drink a toast... To the winter days we've letf behind!」",
+        "image": "https://static.kivo.wiki/images/timeline/8QF0qacmcghlIcUUv5HoZykbF8O7obbj.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 4/16 (Tue)! Pick-Up Student: 3",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1778664348111806919",
+        "start_time": 1713258011,
+        "end_time": 1713837611
+      },
+      {
+        "id": 2489,
+        "line_type": "Globle",
+        "title": "国际服联合火力演习20",
+        "image": "https://static.kivo.wiki/images/timeline/HkHJKoVIu9vnkKUNXTr1nlp6rtFSuTSK.jpg",
+        "body_summary": "[Joint Firing Drill Open Notice] The Joint Firing Drill (Defense Drill) has opened 4/16 (Tue) after ",
+        "type": "MiniBattle",
+        "url": "twitter.com/EN_BlueArchive/status/1780103476493930796",
+        "start_time": 1713244935,
+        "end_time": 1713812415
+      },
       {
         "id": 2488,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "bluearchive-cn.com/news/692",
         "start_time": 1713095772,
         "end_time": 1713095772
-      },
-      {
-        "id": 2446,
-        "line_type": "CN",
-        "title": "勇美枫",
-        "image": "https://static.kivo.wiki/images/timeline/sW2vEpmlWTeE7ZBNW2mXzkyWxGdocFTl.jpg",
-        "body_summary": "//////////档案启封////////// ■ 勇美枫 百鬼夜行修行部的干劲十足的成员。 原本是村里有名的调皮鬼，但偶然认识了椿和三森后，便萌生了成为像她们一样的绝世佳人的念头，怀着这个梦想加入",
-        "type": "Other",
-        "url": "weibo.com/6011443154/O9HtPxtWb",
-        "start_time": 1713088815,
-        "end_time": 1713088815
-      },
-      {
-        "id": 2444,
-        "line_type": "CN",
-        "title": "大野月咏",
-        "image": "https://static.kivo.wiki/images/timeline/pOTh0rkQ81sILlFQaVqWO8xXwjI16bEI.jpg",
-        "body_summary": "//////////档案启封////////// ■ 大野月咏 百鬼夜行忍术研究部的少女。 从小就因为高大的体型遭到嘲笑，所以如今只要有机会，就会想隐藏起自己。 月咏虽然是个说话支支吾吾，不擅长和人交",
-        "type": "Other",
-        "url": "weibo.com/6011443154/O9y3gESzd",
-        "start_time": 1713002456,
-        "end_time": 1713002456
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241246,
+  "time": 1797348643,
   "version": "v1.0.0-beta.44"
 }

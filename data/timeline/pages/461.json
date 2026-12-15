@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 777,
+        "line_type": "JP",
+        "title": "例行维护78",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 9/15(金) 11:00 〜 17:00前後 ▼詳細 https://",
+        "type": "Maintenance",
+        "url": "twitter.com/Blue_ArchiveJP/status/1702200635704348778",
+        "start_time": 1694746800,
+        "end_time": 1694768400
+      },
+      {
+        "id": 1682,
+        "line_type": "CN",
+        "title": "【“革命之伊万库帕拉”活动奖励兑换所】bug修复",
+        "image": "https://static.kivo.wiki/images/timeline/SjkTNBSNDl9H58C4chA0u6qpxiePnZJ0.jpg",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 此前我们收到部分玩家反馈【“革命之伊万库帕拉”活动奖励兑换所】中，抽取到装备箱时会出现显示的内容与实际获取的内容不符合的问题。在得知该情况后我们已紧急开展修复计划。 ",
+        "type": "Other",
+        "url": "www.bilibili.com/opus/841256116179435523?spm_id_from=333.999.0.0",
+        "start_time": 1694706600,
+        "end_time": 1694706601
+      },
       {
         "id": 1681,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "bluearchive-cn.com/news/234",
         "start_time": 1694623390,
         "end_time": 1727455390
-      },
-      {
-        "id": 766,
-        "line_type": "JP",
-        "title": "大决战：屋内戦・シロ＆クロ1",
-        "image": "https://static.kivo.wiki/images/timeline/eUNUJy9ZpJy8KBO8Wbn1qgjYzhtKZW5X.jpg",
-        "body_summary": "【大決戦・予告】 9月13日(水)11:00より、大決戦「屋内戦・シロ＆クロ」を開催します！ 今回難易度「Torment」に挑戦できる防御タイプは「重装甲」になります。 普段の防御タイプとは異なるシロ",
-        "type": "BigRaid",
-        "url": "twitter.com/Blue_ArchiveJP/status/1701068368617607187",
-        "start_time": 1694574000,
-        "end_time": 1695153599
-      },
-      {
-        "id": 769,
-        "line_type": "JP",
-        "title": "任务Normal2倍#28",
-        "image": "https://static.kivo.wiki/images/timeline/3xp7DIPfjWzi8QFMZ2dxYIsUxAuzKcsB.jpg",
-        "body_summary": "【キャンペーン予告】 「任務(Normal)」での報酬ドロップ量が2倍になるキャンペーンが、9/13(水)より開催します！ ▼開催期間 9/13(水)4:00 〜 9/17(日)3:59 生徒さんの成",
-        "type": "Double",
-        "url": "twitter.com/Blue_ArchiveJP/status/1701430721058107901",
-        "start_time": 1694548800,
-        "end_time": 1694894399
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241334,
+  "time": 1797348717,
   "version": "v1.0.0-beta.44"
 }

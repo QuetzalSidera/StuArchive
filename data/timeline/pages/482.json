@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1469,
+        "line_type": "Globle",
+        "title": "国际服主线Final. 第一章主页公开",
+        "image": "https://static.kivo.wiki/images/timeline/QNU5bm41svKyR39kZdR4THa3p9QUfYRn.jpg",
+        "body_summary": "Sensei, the special webpage for Part 1 Final Episode of the Main Story is available now! Follow the ",
+        "type": "WebEvent",
+        "url": "twitter.com/EN_BlueArchive/status/1679387091472613381",
+        "start_time": 1689232020,
+        "end_time": 1689232020
+      },
+      {
+        "id": 1907,
+        "line_type": "Globle",
+        "title": "国际服Arcie小编第一期",
+        "image": "https://static.kivo.wiki/images/timeline/obZZ6hUWesKDegWL6Qyo9Ak8QSTkyBRr.png",
+        "body_summary": "www.youtube.com/watch?v=PnqVozs72ag",
+        "type": "Live",
+        "url": "www.youtube.com/watch?v=PnqVozs72ag",
+        "start_time": 1689177600,
+        "end_time": 1689177600
+      },
       {
         "id": 721,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1677607202646028289",
         "start_time": 1689040857,
         "end_time": 1690250397
-      },
-      {
-        "id": 1463,
-        "line_type": "Globle",
-        "title": "国际服卡池「Go forth with faith and honor in your heart! Medicine knows no borders!」",
-        "image": "https://static.kivo.wiki/images/timeline/owjVKHYAqOcjlMldbJIGC7tZTJzvILWV.jpg",
-        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 7/11 (Tue)! Pick-Up Student: 3",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1677603428543987712",
-        "start_time": 1689040857,
-        "end_time": 1690250397
-      },
-      {
-        "id": 1461,
-        "line_type": "Globle",
-        "title": "国际服例行维护42",
-        "image": "",
-        "body_summary": "[7/11 Scheduled Maintenance Notice] Sensei, we will be undergoing a scheduled maintenance on 7/11 (T",
-        "type": "Maintenance",
-        "url": "twitter.com/EN_BlueArchive/status/1677243556535173123",
-        "start_time": 1689040820,
-        "end_time": 1689062420
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241357,
+  "time": 1797348736,
   "version": "v1.0.0-beta.44"
 }

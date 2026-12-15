@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 2554,
+        "line_type": "Globle",
+        "title": "国际服卡池「Sensei! I, Yukari, shall show you the strength of my resolve!」",
+        "image": "https://static.kivo.wiki/images/timeline/HIHGGa6JDZe6fTTL7HOfyUCIuQtBIsX6.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 5/14 (Tue)! Pick-Up Student: 3",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1788811209736925429",
+        "start_time": 1715652016,
+        "end_time": 1716256816
+      },
+      {
+        "id": 6025,
+        "line_type": "Globle",
+        "title": "国际服阴阳部社团剧情更新",
+        "image": "https://static.kivo.wiki/images/timeline/J4UVhUqTRe7A8aXUyRbMaCoMuuf2BrCX.jpg",
+        "body_summary": "",
+        "type": "OtherStory",
+        "url": "x.com/EN_BlueArchive/status/1790274853389693124",
+        "start_time": 1715652000,
+        "end_time": 1715652000
+      },
       {
         "id": 2558,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/OdO1a6Gsy",
         "start_time": 1715421653,
         "end_time": 1715421653
-      },
-      {
-        "id": 2538,
-        "line_type": "JP",
-        "title": "TV动画 角色PV：亚子",
-        "image": "https://static.kivo.wiki/images/timeline/0Wob2ZD6OMKIIlaOormwcEdlAhcoL2iH.jpg",
-        "body_summary": "🔹💠 #ブルアカTVアニメ 生徒紹介PV💠🔹 「私たちとしても、必要な対処とあらばやむを得ません」 ゲヘナ学園　風紀委員会　3年生 #天雨アコ #ブルアカ https://youtu.be/lLSe0",
-        "type": "OutsideGames",
-        "url": "twitter.com/BlueArchive_TV/status/1789204042905718925",
-        "start_time": 1715418060,
-        "end_time": 1715418060
-      },
-      {
-        "id": 2556,
-        "line_type": "Globle",
-        "title": "国际服老师经验2倍7",
-        "image": "https://static.kivo.wiki/images/timeline/dm7UOpYJIzzjcLXuzFXvRAFRlWhhsags.jpg",
-        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 5/10 (Fri)! Don't m",
-        "type": "Double",
-        "url": "twitter.com/EN_BlueArchive/status/1788828820197564456",
-        "start_time": 1715367624,
-        "end_time": 1715540424
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241234,
+  "time": 1797348633,
   "version": "v1.0.0-beta.44"
 }

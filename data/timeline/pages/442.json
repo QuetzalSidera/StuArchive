@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1622,
+        "line_type": "CN",
+        "title": "百日纪念",
+        "image": "https://static.kivo.wiki/images/timeline/UwN2YNHqgZWJ6525w5V6fMQ2nkdqMc6y.jpg",
+        "body_summary": "老师！不知不觉中，您来到基沃托斯已经100天啦。感谢老师这段时间的陪伴！接下来，一定还有更多令人难忘的故事在等着老师！嘿嘿，阿洛娜当然也会一直陪着您哦~ 为庆祝与老师相遇的100日纪念，阿洛娜特地准备",
+        "type": "Other",
+        "url": "b23.tv/ibtixto",
+        "start_time": 1699585200,
+        "end_time": 1700164799
+      },
+      {
+        "id": 1621,
+        "line_type": "CN",
+        "title": "战术对抗赛BUG修复",
+        "image": "https://static.kivo.wiki/images/timeline/iqYP0DCjxMIa3jUcaqTIVB2VDxQSoLdq.jpg",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 此前我们收到部分玩家反馈战术对抗赛中出现“部分成员释放技能时位移方向异常”、“胜负结果显示不一致”的问题，在得知该情况后我们已紧急开展核实、修复计划。 经核实，“胜负",
+        "type": "Maintenance",
+        "url": "b23.tv/RvjLq21",
+        "start_time": 1699546200,
+        "end_time": 1699549800
+      },
       {
         "id": 1939,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/NrMrZlhq8",
         "start_time": 1699498800,
         "end_time": 1699498800
-      },
-      {
-        "id": 930,
-        "line_type": "JP",
-        "title": "主线剧情Vol.5「百花繚乱」篇第1章「いつかの芽吹きを待ち侘びて」前篇更新",
-        "image": "https://static.kivo.wiki/images/timeline/TvSlq2QXjRTgnJpzUcUPUxdHR24XBMT8.png",
-        "body_summary": "【メインストーリー追加・予告】 20年ぶりに開催される百鬼夜行燈籠祭。しかし、そこには不穏な影が…。 少女の願いと祭りに潜む影。それぞれの思惑が交錯する―― Vol.5「百花繚乱」編 第1章「いつかの",
-        "type": "MainStory",
-        "url": "twitter.com/Blue_ArchiveJP/status/1720682331542085774",
-        "start_time": 1699448934,
-        "end_time": 1699448934
-      },
-      {
-        "id": 929,
-        "line_type": "JP",
-        "title": "例行维护 #82",
-        "image": "",
-        "body_summary": "【定期メンテナンス】 ただいま、メンテナンスが終了しました! お礼として下記特別手当をメールにて配布いたします。 メンテ協力のお礼 ・青輝石 × 720 ▼詳細 https://bluearchive",
-        "type": "Maintenance",
-        "url": "twitter.com/Blue_ArchiveJP/status/1722162078700679398",
-        "start_time": 1699448843,
-        "end_time": 1699448843
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241314,
+  "time": 1797348699,
   "version": "v1.0.0-beta.44"
 }

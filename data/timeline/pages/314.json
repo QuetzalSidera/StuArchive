@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3153,
+        "line_type": "Globle",
+        "title": "国际服Arcie小编普拉娜换装回 #16",
+        "image": "https://static.kivo.wiki/images/timeline/OEdACAe5PprOFMe2TinA73O4hIuQgRxi.jpg",
+        "body_summary": "[Blue Archive Live Stream #16] It’s that time of the month already, Sensei! CM A.R.C.I.E is returnin",
+        "type": "Live",
+        "url": "x.com/EN_BlueArchive/status/1838745238187446449",
+        "start_time": 1727308800,
+        "end_time": 1727308800
+      },
+      {
+        "id": 5011,
+        "line_type": "JP",
+        "title": "制约解除决战：赛特之怒 #7",
+        "image": "",
+        "body_summary": "【制約解除決戦・開催】 先生、制約解除決戦「セトの憤怒(特殊装甲)」が開催中です！ 降り注ぐ稲妻と、絶え間なく襲ってくる雷球に注意です……！ 「セトの憤怒」は各区間ごとにステータスやスキルが変化してい",
+        "type": "MiniBattle",
+        "url": "x.com/i/status/1839123029739319649",
+        "start_time": 1727294400,
+        "end_time": 1729627199
+      },
       {
         "id": 3131,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1838760334754222307",
         "start_time": 1727229600,
         "end_time": 1727229600
-      },
-      {
-        "id": 3124,
-        "line_type": "JP",
-        "title": "例行维护 #103",
-        "image": "",
-        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 9/25(水) 11:00 〜 19:00前後 ▼詳細 https://",
-        "type": "Maintenance",
-        "url": "x.com/Blue_ArchiveJP/status/1838458630762565897",
-        "start_time": 1727229600,
-        "end_time": 1727258400
-      },
-      {
-        "id": 3122,
-        "line_type": "JP",
-        "title": "指名手配2倍#40",
-        "image": "https://static.kivo.wiki/images/timeline/epqX8sWGqLY3r5EKXnVjbnWYtzy8xJkW.jpg",
-        "body_summary": "【キャンペーン予告】 9月25日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます！ 🔷開催期間 9月25日(水)4:00 ～ 10月2日(水)3:59 ぜひご活",
-        "type": "Double",
-        "url": "x.com/Blue_ArchiveJP/status/1838141562506899841",
-        "start_time": 1727204400,
-        "end_time": 1727809199
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241174,
+  "time": 1797348585,
   "version": "v1.0.0-beta.44"
 }

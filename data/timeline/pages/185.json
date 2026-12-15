@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 4409,
+        "line_type": "Globle",
+        "title": "活动「PRAY-BALL! Swing for the Grand Slam!」",
+        "image": "https://static.kivo.wiki/images/timeline/6b4xxUwuRbgnuPDs6dDYfhes6uzhwYDn.jpg",
+        "body_summary": "[Event Preview] Rei, Sumire, and Sensei are at a baseball stadium, cheering for the game. However, t",
+        "type": "Event",
+        "url": "x.com/EN_BlueArchive/status/1958786215693754524",
+        "start_time": 1756184400,
+        "end_time": 1757383199
+      },
+      {
+        "id": 4412,
+        "line_type": "Globle",
+        "title": "国际服例行维护 #92",
+        "image": "https://static.kivo.wiki/images/timeline/eJvcwrlQFGBzUK7x7aIyL35MgvXsA5gO.jpg",
+        "body_summary": "[8/26 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 8/26 (Tue). 🗓️Mainte",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/1958816419124322740",
+        "start_time": 1756173600,
+        "end_time": 1756184400
+      },
       {
         "id": 4413,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "www.bilibili.com/opus/1103452691963576409?spm_id_from=333.1387.0.0",
         "start_time": 1755708137,
         "end_time": 1755708137
-      },
-      {
-        "id": 4418,
-        "line_type": "CN",
-        "title": "阿洛娜的日程笔记（第21期）",
-        "image": "https://static.kivo.wiki/images/timeline/ohBNv1DjgZMNwidWsLuPlcHaR9gCxzoP.png",
-        "body_summary": "“欢迎连接什亭之箱，老师。” 老师~歌赫娜的宴会好热闹啊，大家都换上了和平时不一样的衣服，看上去闪闪发光呢！不过阿洛娜听说，这次宴会似乎没有表面上看起来这么简单！在不为人知的地方，便利屋68的成员们接",
-        "type": "Other",
-        "url": "www.bilibili.com/opus/1103529750132948992?spm_id_from=333.1365.0.0",
-        "start_time": 1755707547,
-        "end_time": 1755707547
-      },
-      {
-        "id": 4417,
-        "line_type": "CN",
-        "title": "大决战 霍德·街区战",
-        "image": "https://static.kivo.wiki/images/timeline/tVS2ZyWQFwTI0bAT9fSEsrLRKd4ENFj7.jpg",
-        "body_summary": "#蔚蓝档案 霍德原本是千禧年自管区通讯网的AI处理器，收到不明AI攻击后，开始宣称自己是神名十文字的第8个先知。 如果这个集结千禧年技术精华的运算系统持续失控，千禧年自管区的安全将失去保障。 ■ 活动",
-        "type": "BigRaid",
-        "url": "www.bilibili.com/opus/1103035221141356585?spm_id_from=333.1387.0.0",
-        "start_time": 1755707126,
-        "end_time": 1756311926
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241034,
+  "time": 1797348469,
   "version": "v1.0.0-beta.44"
 }

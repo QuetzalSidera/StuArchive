@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6115,
+        "line_type": "JP",
+        "title": "例行维护#152",
+        "image": "https://static.kivo.wiki/images/timeline/jPTDxyvsti6AdFtvK7kaxOMe0Srsum4K.jpg",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 2026年10月7日(水) 11:00 〜 17:00前後 ▼詳細 ht",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2107350328974922128",
+        "start_time": 1791342000,
+        "end_time": 1791363600
+      },
+      {
+        "id": 6337,
+        "line_type": "JP",
+        "title": "课程表2倍#47 & 学院交流会2倍#47",
+        "image": "https://static.kivo.wiki/images/timeline/RTcKCBJlLJqi7YxTcGRjq5vc7IUx51ne.png",
+        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "type": "Double",
+        "url": "bluearchive.jp/news/newsJump/694",
+        "start_time": 1791316800,
+        "end_time": 1791921599
+      },
       {
         "id": 6121,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/RkVQ9jZ9T",
         "start_time": 1790996400,
         "end_time": 1790996400
-      },
-      {
-        "id": 6090,
-        "line_type": "CN",
-        "title": "《蔚蓝档案》比起烤肉我更喜欢......",
-        "image": "https://static.kivo.wiki/images/timeline/SKYVUMkQdArDPPbx9ImdgfyySNFzHump.jpg",
-        "body_summary": "潮声作序，海风入席。 等待美味慢慢烤好的时间，也请老师好好惦记着我哦。",
-        "type": "OutsideGames",
-        "url": "www.bilibili.com/video/BV11wht6eEKF/",
-        "start_time": 1790935200,
-        "end_time": 1790935200
-      },
-      {
-        "id": 6088,
-        "line_type": "CN",
-        "title": "大决战：回转 FX Mk.0 • 野外战",
-        "image": "https://static.kivo.wiki/images/timeline/pTTjgQUJZBxkPtjzzqbDi80iuMd45zxK.jpg",
-        "body_summary": "回转者的秘密武器神秘登场，阻断了通往基地的路线。 回转者投入了至今为止掠夺到手的资金和技术，正在这里制造巨型合体机器人【回转 FX Mk.0】。 虽然这个机器人看起来很酷，但考虑到回转者一直以来的恶行",
-        "type": "BigRaid",
-        "url": "weibo.com/6011443154/RktyF757M",
-        "start_time": 1790920800,
-        "end_time": 1791230399
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240863,
+  "time": 1797348327,
   "version": "v1.0.0-beta.44"
 }

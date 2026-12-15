@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3898,
+        "line_type": "CN",
+        "title": "签到活动【海滨晴夏 踏浪游】",
+        "image": "https://static.kivo.wiki/images/timeline/CTW0RKxtjfmx16ajjoMPOLiL06kGXWvH.png",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 海滨晴夏踏浪游签到活动即将开始，活动期间累计登录游戏，即可获得青辉石及互动家具奖励！可千万不要错过啦！ ■ 活动时间 04月24日 维护结束后 ~ 05月22日 13",
+        "type": "Event",
+        "url": "bluearchive-cn.com/news/1391",
+        "start_time": 1745488800,
+        "end_time": 1747893600
+      },
+      {
+        "id": 3897,
+        "line_type": "CN",
+        "title": "等级上限提升至87级",
+        "image": "https://static.kivo.wiki/images/timeline/6SzmjRdB0RUTBK0F1xRensTEqRSzUTQG.png",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 等级上限将于04月24日维护结束后扩张！ 因为老师的等级上限提升了，所以相应的成员们的等级上限也会提升，趁此机会和成员们一起成长，挑战强敌吧！ ■ 更新时间 04月2",
+        "type": "ContentImprovements",
+        "url": "bluearchive-cn.com/news/1394",
+        "start_time": 1745488800,
+        "end_time": 1745133013
+      },
       {
         "id": 3896,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1914949033774465057",
         "start_time": 1745378386,
         "end_time": 1745378386
-      },
-      {
-        "id": 3918,
-        "line_type": "JP",
-        "title": "制约解除决战：Tiphareth #1",
-        "image": "https://static.kivo.wiki/images/timeline/XpXCuYlG8LVVGV4BWjWQWlZIwVU7TA97.jpg",
-        "body_summary": "【新情報 ⑨】 次の新情報はこちら！ 4月23日(水)11:00より、「制約解除決戦」にて新規ボス「ティファレト」が登場します！ #ブルアカ #ブルアカらいぶすぷりんぐSP",
-        "type": "MiniBattle",
-        "url": "x.com/Blue_ArchiveJP/status/1913924628181049519",
-        "start_time": 1745377200,
-        "end_time": 1747771199
-      },
-      {
-        "id": 3922,
-        "line_type": "JP",
-        "title": "指名手配可获得报酬追加",
-        "image": "https://static.kivo.wiki/images/timeline/0mk7BnqqfzLDwjyloUMmwanVMiEE6RXp.jpg",
-        "body_summary": "【新情報 ⑥】 4月22日(火)メンテナンス後、指名手配「ハイウェイ」の獲得期待報酬の学園に ハイランダー鉄道学園が追加されます！ 詳細については後日公開のお知らせにてご確認ください。 #ブルアカ #",
-        "type": "ContentImprovements",
-        "url": "x.com/Blue_ArchiveJP/status/1913922177730286053",
-        "start_time": 1745316000,
-        "end_time": 1745316000
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241086,
+  "time": 1797348513,
   "version": "v1.0.0-beta.44"
 }

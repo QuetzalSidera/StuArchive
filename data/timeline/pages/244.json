@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 3863,
+        "line_type": "Globle",
+        "title": "国际服联合火力演习 #32",
+        "image": "https://static.kivo.wiki/images/timeline/lCBN8acj3WEFBBUCy2ZgE47mpDWXfqZp.jpg",
+        "body_summary": "[Joint Firing Drill Open Notice] The Joint Firing Drill (Defense Drill) has opened 4/1 (Tue) after m",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/1906964749624947122",
+        "start_time": 1743490800,
+        "end_time": 1744052340
+      },
+      {
+        "id": 3862,
+        "line_type": "Globle",
+        "title": "国际服活动「Balancing Schale's Books with the General Student Council」#9",
+        "image": "https://static.kivo.wiki/images/timeline/66TJe9sC6cfP9jRgZRWSETQ6vNjZs2Bl.jpg",
+        "body_summary": "[Mini Event Notice] Hello. This is Blue Archive Team. Wait... It's not this.... sorry. let me try ag",
+        "type": "Event",
+        "url": "x.com/EN_BlueArchive/status/1906938324284997649",
+        "start_time": 1743490800,
+        "end_time": 1744682340
+      },
       {
         "id": 3855,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1906874387363758470",
         "start_time": 1743472800,
         "end_time": 1743472800
-      },
-      {
-        "id": 3857,
-        "line_type": "Globle",
-        "title": "国际服任务Hard2倍 #33",
-        "image": "https://static.kivo.wiki/images/timeline/0JVd8zBD64WZgQ9iRXB700rXts68UkHB.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be doubled. Don",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/1905877585109852253",
-        "start_time": 1743447600,
-        "end_time": 1744052340
-      },
-      {
-        "id": 3814,
-        "line_type": "JP",
-        "title": "学生生日日历 - 2025年4月",
-        "image": "https://static.kivo.wiki/images/timeline/AFe2mh9sb2O49LRgBCiFlZQKC5vMp2iv.jpg",
-        "body_summary": "【カレンダー】 先生、2025年4月の誕生日カレンダーをご用意しました！ すっかり暖かい春の陽気となりました🌸 明日からは新年度がスタートしますね♪ 新たな環境への適用や新しい仲間との出会いなど、色々",
-        "type": "OutsideGames",
-        "url": "x.com/Blue_ArchiveJP/status/1906542970192765023",
-        "start_time": 1743393840,
-        "end_time": 1743393840
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241097,
+  "time": 1797348522,
   "version": "v1.0.0-beta.44"
 }

@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 983,
+        "line_type": "JP",
+        "title": "联合火力演习18",
+        "image": "https://static.kivo.wiki/images/timeline/w8tBq6VgBkW0Y0v0GyFkwIK0cSHDNH5S.jpg",
+        "body_summary": "【合同火力演習・予告】 8月9日(水)11:00より、合同火力演習「突破演習」が開幕します！ 今回の特殊ルールでは「かかし」を回復した際に、回復した数値に比例して敵にダメージを与えることができるみたい",
+        "type": "MiniBattle",
+        "url": "twitter.com/Blue_ArchiveJP/status/1687025916554498048",
+        "start_time": 1691550000,
+        "end_time": 1692129600
+      },
+      {
+        "id": 1490,
+        "line_type": "Globle",
+        "title": "国际服例行维护44",
+        "image": "",
+        "body_summary": "[8/8 Scheduled Maintenance Notice] Sensei, we will be undergoing a scheduled maintenance on 8/8 (Tue",
+        "type": "Maintenance",
+        "url": "twitter.com/EN_BlueArchive/status/1687387902823780352",
+        "start_time": 1691460055,
+        "end_time": 1691481655
+      },
       {
         "id": 1492,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "www.bilibili.com/opus/825510280714780756",
         "start_time": 1691042400,
         "end_time": 1692215940
-      },
-      {
-        "id": 1789,
-        "line_type": "CN",
-        "title": "蔚蓝档案公测正式开服",
-        "image": "https://static.kivo.wiki/images/timeline/WcblUVC2jhQukXwVVYSEjNX8kH94cH7Q.jpg",
-        "body_summary": "《蔚蓝档案》公测正式开服！[阿洛娜][蔚蓝档案] 老师，终于见面了！属于我们的故事，将在今天开始！ 游戏下载地址：网页链接 ​​​",
-        "type": "Other",
-        "url": "weibo.com/6011443154/NcQd57sAa",
-        "start_time": 1691031632,
-        "end_time": 1691031632
-      },
-      {
-        "id": 1715,
-        "line_type": "CN",
-        "title": "蔚蓝档案公测PV【与你的日常，就是奇迹！】",
-        "image": "",
-        "body_summary": "【蔚蓝档案】公测PV：与你的日常，就是奇迹！ 就是这一天！ 属于我们的奇迹，已经悄悄拉开了序幕哦~[阿洛娜][蔚蓝档案] 《蔚蓝档案》国服主题曲《Blue Canvas》 将于8月4日00：00同步上",
-        "type": "OutsideGames",
-        "url": "t.bilibili.com/825448046653341705",
-        "start_time": 1691028000,
-        "end_time": 1691076658
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241348,
+  "time": 1797348729,
   "version": "v1.0.0-beta.44"
 }

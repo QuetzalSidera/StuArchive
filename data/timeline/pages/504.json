@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 619,
+        "line_type": "JP",
+        "title": "屋外戦・ビナー4",
+        "image": "https://static.kivo.wiki/images/timeline/zbBV0rAFT66Sonsg4zXx1xtTx2VY2L7e.jpg",
+        "body_summary": "【総力戦・予告】 3月29日(水)11:00より、総力戦「屋外戦・ビナー」が開幕します！ 今回より「ビナー」にも「Torment」が追加されステータスの他に、スキルも強化されています…！ 挑戦する際は",
+        "type": "Raid",
+        "url": "x.com/Blue_ArchiveJP/status/1639824813261987840?s=20",
+        "start_time": 1680095360,
+        "end_time": 1680700160
+      },
+      {
+        "id": 5388,
+        "line_type": "JP",
+        "title": "主线剧情Final.「あまねく奇跡の始発点」篇后日谈1更新",
+        "image": "",
+        "body_summary": "【メインストーリー・エピローグ追加】 先生！先ほど11時に、Final.「あまねく奇跡の始発点」編 第4章「PHT決戦」の後日談を1話追加しました！ 短いお話ですが、ぜひ体験してくださいね♪ … ……",
+        "type": "MainStory",
+        "url": "x.com/Blue_ArchiveJP/status/1640897143413297152",
+        "start_time": 1680058800,
+        "end_time": 1680058800
+      },
       {
         "id": 1366,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1641002266105892865",
         "start_time": 1679990405,
         "end_time": 1679990405
-      },
-      {
-        "id": 1365,
-        "line_type": "Globle",
-        "title": "国际服例行维护35",
-        "image": "",
-        "body_summary": "[3/28 Scheduled Maintenance Notice] Sensei, we will be undergoing a scheduled maintenance on 3/28 (T",
-        "type": "Maintenance",
-        "url": "twitter.com/EN_BlueArchive/status/1639250714294915074",
-        "start_time": 1679968824,
-        "end_time": 1679990424
-      },
-      {
-        "id": 1904,
-        "line_type": "Globle",
-        "title": "国际服彩奈小编热狗换装回",
-        "image": "https://static.kivo.wiki/images/timeline/RpHFuVjjBhYwcXDta6XffWEFQtZNbQSO.png",
-        "body_summary": "▎彩奈小編的晄輪大祭PV - Reaction ​ 佩洛洛在裡面加了一些東西 害我一早就被問話 怎麼回事? 窩也不知道( ¯•ω•¯ )つ))´;ω;`) https://www.youtube.co",
-        "type": "OutsideGames",
-        "url": "www.facebook.com/TW.BlueArchive/posts/pfbid02NjnuRFg7SsJvPtezA47qJpAKZFwo4BdHUxZJUpxedZqAtX2MnbZiC6LPGjJ5WdqLl",
-        "start_time": 1679911229,
-        "end_time": 1679911229
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241380,
+  "time": 1797348756,
   "version": "v1.0.0-beta.44"
 }

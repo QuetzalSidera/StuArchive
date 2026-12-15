@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 5718,
+        "line_type": "CN",
+        "title": "悬赏通缉2倍 #31 & 日程2倍 #31",
+        "image": "https://static.kivo.wiki/images/timeline/RAwpVeoMA6zx92Ql8eCw6pPDRcPyeFRu.jpg",
+        "body_summary": "【道具掉落量2倍活动】更新预告 【悬赏通缉、日程】道具掉落量2倍 开启时间：08月28日 04:00 ~ 09月04日 03:59 【学院交流会】道具掉落量2倍 开启时间：09月04日 04:00 ~",
+        "type": "Double",
+        "url": "www.bilibili.com/opus/1103529750132948992",
+        "start_time": 1757534400,
+        "end_time": 1758139199
+      },
+      {
+        "id": 4482,
+        "line_type": "Globle",
+        "title": "国际服违规账号封禁 #46",
+        "image": "https://static.kivo.wiki/images/timeline/QjgM6j8x4ptdPJlzLP9H6s7xoHBqf4jF.jpg",
+        "body_summary": "[9/10 (Wed) Ban Notice] We have taken disciplinary actions against the players who were found to be ",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/1965609432123084885",
+        "start_time": 1757508821,
+        "end_time": 1757508821
+      },
       {
         "id": 4905,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1963844549849039069",
         "start_time": 1757394000,
         "end_time": 1757987999
-      },
-      {
-        "id": 4464,
-        "line_type": "Globle",
-        "title": "国际服例行维护 #93",
-        "image": "https://static.kivo.wiki/images/timeline/d19H2HtkXwIa3zZe4pICOOTkcfbXHks0.jpg",
-        "body_summary": "[9/9 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 9/9 (Tue). 🗓️Maintena",
-        "type": "Maintenance",
-        "url": "x.com/EN_BlueArchive/status/1963889853826740380",
-        "start_time": 1757383200,
-        "end_time": 1757394000
-      },
-      {
-        "id": 4460,
-        "line_type": "Globle",
-        "title": "国际服联合火力演习 #38",
-        "image": "https://static.kivo.wiki/images/timeline/8uJqXns7AOurTTwsvTYf3lkzQF2PhYUk.jpg",
-        "body_summary": "[Joint Firing Drill Preview] The Joint Firing Drill (Breakthrough Drill) will start on 9/9 (Tue)! ➡️",
-        "type": "MiniBattle",
-        "url": "x.com/EN_BlueArchive/status/1963134871124992411",
-        "start_time": 1757383200,
-        "end_time": 1757962799
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241028,
+  "time": 1797348464,
   "version": "v1.0.0-beta.44"
 }

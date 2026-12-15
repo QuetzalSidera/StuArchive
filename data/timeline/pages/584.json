@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 902,
+        "line_type": "Globle",
+        "title": "国际服卡池「UNFORGIVABLE! YOU WILL BE PURGED!」",
+        "image": "https://static.kivo.wiki/images/timeline/oFzNJs4VufMnn0Sqrzt0NiN1ZAn28iGp.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A new Pick-Up Recruitment will begin on 1/11 (Tue)! Target Pick-Up Stu",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1479739905358114819",
+        "start_time": 1641891600,
+        "end_time": 1643079600
+      },
+      {
+        "id": 901,
+        "line_type": "Globle",
+        "title": "国际服卡池「Starting today... you're my master, Sensei.」",
+        "image": "https://static.kivo.wiki/images/timeline/yJtE5FSV5R3xJuM6MmdZIMhJgNR6de5x.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A new Pick-Up Recruitment will begin on 1/11 (Tue)! Target Pick-Up Stu",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1479739657185341444",
+        "start_time": 1641891600,
+        "end_time": 1643079600
+      },
       {
         "id": 900,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/blue_archivejp/status/1478303996217802760?s=46&t=JCAusYy30IlDEGpeUVCB0g",
         "start_time": 1641263531,
         "end_time": 1641263531
-      },
-      {
-        "id": 896,
-        "line_type": "Globle",
-        "title": "国际服任务normal2倍2 hard2倍2",
-        "image": "https://static.kivo.wiki/images/timeline/R201T6qBIcMbcV62tZWYN1oDYEgw8lh1.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions will be doubled. Don't miss",
-        "type": "Double",
-        "url": "twitter.com/EN_BlueArchive/status/1477565332311068674",
-        "start_time": 1641236400,
-        "end_time": 1641841199
-      },
-      {
-        "id": 242,
-        "line_type": "JP",
-        "title": "新年问候（阿罗娜、白子、日富美）",
-        "image": "",
-        "body_summary": "【新年のご挨拶】 あけましておめでとうございます！先生♪ 私から新年のご挨拶をさせてください！ ▼高画質版はこちら youtu.be/l-DMFqSCbnY #ブルアカ 【新年のご挨拶】 シロコさんか",
-        "type": "OutsideGames",
-        "url": "x.com/blue_archivejp/status/1477097243593175040?s=46&t=JCAusYy30IlDEGpeUVCB0g",
-        "start_time": 1641003968,
-        "end_time": 1641176768
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241470,
+  "time": 1797348827,
   "version": "v1.0.0-beta.44"
 }

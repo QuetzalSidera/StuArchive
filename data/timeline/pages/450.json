@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1562,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「Sensei, it's time to duel. You need to learn the cards!」",
+        "image": "https://static.kivo.wiki/images/timeline/kW6gN97szCxdnfr4GS7M82OgU3Wx5cOz.jpg",
+        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 10/24 (Tue)! Pick-Up S",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1715661703755530592",
+        "start_time": 1698112803,
+        "end_time": 1698717543
+      },
+      {
+        "id": 1561,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「Tsk... How bothersome should we play hooky, sensei?」",
+        "image": "https://static.kivo.wiki/images/timeline/AZrwhyqoZh3gDufF8n9Qx1xdCENujkVQ.jpg",
+        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 10/24 (Tue)! Pick-Up S",
+        "type": "Gacha",
+        "url": "twitter.com/EN_BlueArchive/status/1715657928760537194",
+        "start_time": 1698112803,
+        "end_time": 1698717543
+      },
       {
         "id": 1560,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1713752042056114320",
         "start_time": 1697803200,
         "end_time": 1697813010
-      },
-      {
-        "id": 1000,
-        "line_type": "JP",
-        "title": "话题趣闻 - 双刀死神小桃meme的扩散 [二创]",
-        "image": "",
-        "body_summary": "详情见才羽桃井角色页面的相关资料：https://kivo.wiki/data/character/2",
-        "type": "Trivia",
-        "url": "kivo.wiki/data/character/2",
-        "start_time": 1697785350,
-        "end_time": 1698649350
-      },
-      {
-        "id": 1558,
-        "line_type": "Globle",
-        "title": "国际服Galaxy Store预约礼物",
-        "image": "https://static.kivo.wiki/images/timeline/aa0o30zpzIcOnAOkN8GzYRY03uv3sRxG.jpg",
-        "body_summary": "[Galaxy Store Launch Pre-Event] Great news, Sensei - Blue Archive is coming to the Galaxy Store! Joi",
-        "type": "Other",
-        "url": "twitter.com/EN_BlueArchive/status/1715233297880821864",
-        "start_time": 1697778472,
-        "end_time": 1697778472
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241322,
+  "time": 1797348707,
   "version": "v1.0.0-beta.44"
 }

@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 2551,
+        "line_type": "Globle",
+        "title": "国际服总力战 Chesed (Field) 5",
+        "image": "https://static.kivo.wiki/images/timeline/q2Hxc5xXun9A8arVIdFEYZ69TS42NrZ4.jpg",
+        "body_summary": "[Total Assault Open Notice] The Total Assault - Chesed (Field Warfare) has opened 5/7 (Tue) 2:00 AM ",
+        "type": "Raid",
+        "url": "twitter.com/EN_BlueArchive/status/1787739144300662898",
+        "start_time": 1715047250,
+        "end_time": 1715626850
+      },
+      {
+        "id": 2550,
+        "line_type": "Globle",
+        "title": "国际服课程表2倍18 学院交流会2倍17",
+        "image": "https://static.kivo.wiki/images/timeline/4RGSUV0MEqJKxEyt951A4vZYWHfLESMa.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 5/6 (Mon), Lesson & Scrimmage reward will be doubled! Don't ",
+        "type": "Double",
+        "url": "twitter.com/EN_BlueArchive/status/1786651981840581101",
+        "start_time": 1715022514,
+        "end_time": 1715627314
+      },
       {
         "id": 2566,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "weibo.com/6011443154/ObPsEyajP",
         "start_time": 1714644008,
         "end_time": 1715194808
-      },
-      {
-        "id": 2564,
-        "line_type": "CN",
-        "title": "限时活动【初音未来的特别演出in基沃托斯~彩排篇~】",
-        "image": "https://static.kivo.wiki/images/timeline/7dyjElGzlVfJU8RwL9hOQoXb2JGQrq8P.jpg",
-        "body_summary": "老师！维护更新已经结束，限时活动【初音未来的特别演出in基沃托斯~彩排篇~】现已开启！ 为纪念本次限时活动开启，阿洛娜为老师特地准备了【青辉石×1200】和【初音未来的拍立得】作为活动纪念礼物，同时还",
-        "type": "Event",
-        "url": "weibo.com/6011443154/OcqMlegQh",
-        "start_time": 1714640455,
-        "end_time": 1714640455
-      },
-      {
-        "id": 2546,
-        "line_type": "Globle",
-        "title": "国际服 超电磁炮T联动特别PV 食蜂操祈",
-        "image": "",
-        "body_summary": "Student from another world, special video ep.2! Shokuhou Misaki's trademark is Mental Out, which inf",
-        "type": "OutsideGames",
-        "url": "twitter.com/EN_BlueArchive/status/1785912110712574431",
-        "start_time": 1714629619,
-        "end_time": 1714629619
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241237,
+  "time": 1797348636,
   "version": "v1.0.0-beta.44"
 }

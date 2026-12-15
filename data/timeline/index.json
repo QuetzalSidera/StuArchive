@@ -7,12 +7,12 @@
     "api_path": "/timeline/",
     "upstream_url": "https://api.kivo.wiki/api/v1/timeline/"
   },
-  "generated_at": "2026-12-14T07:22:35Z",
+  "generated_at": "2026-12-15T13:42:02Z",
   "list_key": "timeline",
   "id_key": "id",
-  "max_page": 620,
-  "synced_pages": 620,
-  "total_items": 6200,
+  "max_page": 621,
+  "synced_pages": 621,
+  "total_items": 6202,
   "details_synced": 0,
   "details_enabled": false,
   "items": [
@@ -26,6 +26,17 @@
       "url": "x.com/Blue_ArchiveJP/status/2123621928674242854",
       "start_time": 1798511400,
       "end_time": 1798704000
+    },
+    {
+      "id": 6373,
+      "line_type": "JP",
+      "title": "直播「ブルアカらいぶ！先生、よいお年を♪SP」",
+      "image": "https://static.kivo.wiki/images/timeline/RbFJmf9E5Qgr7rYWXEncPj4sfRZ5n9Ke.jpg",
+      "body_summary": "【生放送】 12/19(土)19時～ 「ブルアカらいぶ！先生、よいお年を♪SP」配信決定！ ▼出演者 #坂巻学 #佐倉薫 #春花らん #白砂沙帆 #高塚智人 #市来光弘 ※公式Xでの配信は番組開始時の",
+      "type": "Live",
+      "url": "x.com/Blue_ArchiveJP/status/2132415306467533070",
+      "start_time": 1797678000,
+      "end_time": 1797685200
     },
     {
       "id": 6347,
@@ -92,6 +103,17 @@
       "url": "weibo.com/6011443154/RpOH6ExSX",
       "start_time": 1797256641,
       "end_time": 1797515841
+    },
+    {
+      "id": 6372,
+      "line_type": "JP",
+      "title": "周一小剧场 第12季 #12",
+      "image": "https://static.kivo.wiki/images/timeline/J4wHnq1zrkthEHfpJvnI8nld6Zavp9Q8.jpg",
+      "body_summary": "【#ちょっとお時間もらいます】 先生、おはようございます♪ 朝からなにやら元気な気配を感じます！ 元気なのはとってもいいことですが、少し声量を抑えていただいた方がいいかもしれませんね…！ #ブルアカ",
+      "type": "OutsideGames",
+      "url": "x.com/Blue_ArchiveJP/status/2132252013597769934",
+      "start_time": 1797206400,
+      "end_time": 1797206400
     },
     {
       "id": 6355,
@@ -3209,7 +3231,7 @@
     {
       "id": 6101,
       "line_type": "JP",
-      "title": "莉音小剧场 #1",
+      "title": "周一小剧场 第12季 #1",
       "image": "https://static.kivo.wiki/images/timeline/Bjxl4a0CfgEl3ZjpXFJvWdPMdkTeO6al.jpg",
       "body_summary": "【#少しお時間頂くわね】 先生、おはようございます♪ 今日のシャーレからは…むむ、なんだかいつもと違う雰囲気を感じます。 誰がいらっしゃってるんでしょう？ #ブルアカ",
       "type": "OutsideGames",
@@ -72557,14 +72579,21 @@
       "path": "timeline/pages/620.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/pages/620.json",
       "item_count": 10
+    },
+    {
+      "page": 621,
+      "upstream_url": "https://api.kivo.wiki/api/v1/timeline/?page=621",
+      "path": "timeline/pages/621.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/pages/621.json",
+      "item_count": 2
     }
   ],
   "details": [],
   "lookup": {
     "path": "timeline/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/lookup.json",
-    "alias_count": 6189,
-    "normalized_alias_count": 6178,
-    "total_items": 6200
+    "alias_count": 6191,
+    "normalized_alias_count": 6180,
+    "total_items": 6202
   }
 }

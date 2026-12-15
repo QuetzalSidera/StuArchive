@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 5008,
+        "line_type": "JP",
+        "title": "指名手配3倍 #17 学院交流会3倍 #14",
+        "image": "https://static.kivo.wiki/images/timeline/ieDiUoYFMDVVWP109RyLrr2wnWt5O2VI.png",
+        "body_summary": "【キャンペーン予告】 8月6日(水)4:00より、「指名手配」、「学園交流会」での報酬ドロップ量が3倍になるキャンペーンが開催されます！ 🔷開催期間 8月6日(水)4:00 ～ 8月13日(水)3:5",
+        "type": "Double",
+        "url": "x.com/i/status/1952293945406546385",
+        "start_time": 1754424000,
+        "end_time": 1755028799
+      },
+      {
+        "id": 4307,
+        "line_type": "JP",
+        "title": "联合火力演习 #42",
+        "image": "https://static.kivo.wiki/images/timeline/6wZSnGOUmXuUyLNBaIu9PngCvZ3IxZzx.jpg",
+        "body_summary": "【合同火力演習・予告】 8月6日(水)メンテナンス後、合同火力演習「突破演習」が開幕します！ 今回の演習では、かかしを回復させた際に回復量に比例して敵にダメージを与える他、敵に弱体状態を与えると敵シー",
+        "type": "MiniBattle",
+        "url": "x.com/Blue_ArchiveJP/status/1951840992556167413?s=19",
+        "start_time": 1754412012,
+        "end_time": 1755016812
+      },
       {
         "id": 4333,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/1951540972434681876",
         "start_time": 1754334000,
         "end_time": 1754938799
-      },
-      {
-        "id": 4320,
-        "line_type": "Globle",
-        "title": "国际服任务normal2倍 #39",
-        "image": "https://static.kivo.wiki/images/timeline/YzEH8j2MwEqYXqQXJWQ3TPfVyGQi4TwL.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be doubled. D",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/1951538459610587239",
-        "start_time": 1754334000,
-        "end_time": 1754938799
-      },
-      {
-        "id": 4338,
-        "line_type": "JP",
-        "title": "4.5周年当日",
-        "image": "https://static.kivo.wiki/images/timeline/OROpZSrLwbNzr4DSKS4w7SaiQQa9ib5y.png",
-        "body_summary": "【4.5th ANNIVERSARY】 先生！おかげ様で、本日で『ブルーアーカイブ』は4.5周年を迎えることができました🎉 今後とも #ブルアカ をよろしくお願いします♪",
-        "type": "Other",
-        "url": "x.com/Blue_ArchiveJP/status/1952202845027221972",
-        "start_time": 1754288078,
-        "end_time": 1754288078
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241042,
+  "time": 1797348476,
   "version": "v1.0.0-beta.44"
 }

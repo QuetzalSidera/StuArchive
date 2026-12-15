@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6053,
+        "line_type": "JP",
+        "title": "卡池「グラファイトの輝き！ブレーンバスター！」&「化学の力だ！ダイヤモンドカッター！」",
+        "image": "https://static.kivo.wiki/images/timeline/WzZtb9UGGtDLPRZW3bsRE931Ovkx7moQ.jpg",
+        "body_summary": "【ピックアップ募集・予告】 まもなく、ピックアップ募集「グラファイトの輝き！ブレーンバスター！」＆「化学の力だ！ダイヤモンドカッター！」を開催します！ 詳細については下記URLをご確認ください！ 🔹詳",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/2102261701114728785",
+        "start_time": 1790161200,
+        "end_time": 1791342000
+      },
+      {
+        "id": 6026,
+        "line_type": "JP",
+        "title": "活动「It’s our Engine! ～183号を脱出せよ！～」",
+        "image": "https://static.kivo.wiki/images/timeline/j30X2e1Tzx5C10mbuf2mMKYUjrkm8WTA.jpg",
+        "body_summary": "【新イベント予告】 先生！エマージェンシーです！！ レッドウィンターの生徒さんが助けを求めていらっしゃったので、すぐに向かいましょう！ 目的地は「183号特別クラス」です！！ 新イベント「It’s o",
+        "type": "Event",
+        "url": "x.com/Blue_ArchiveJP/status/2101219999906205899",
+        "start_time": 1790154000,
+        "end_time": 1791341999
+      },
       {
         "id": 6014,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "bluearchive.jp/news/newsJump/694",
         "start_time": 1790107200,
         "end_time": 1790711999
-      },
-      {
-        "id": 6036,
-        "line_type": "Globle",
-        "title": "国际服总力战 Drumbarka (Urban) #1",
-        "image": "https://static.kivo.wiki/images/timeline/FeSTyZB7ovUxPZQzrudpJ6sFP22re24l.png",
-        "body_summary": "[Total Assault Preview] The Total Assault - Drumbarka (Urban Warfare) will start on 9/22 (Tue)! ➡️Of",
-        "type": "Raid",
-        "url": "x.com/EN_BlueArchive/status/2100121255085257088",
-        "start_time": 1790042400,
-        "end_time": 1790621999
-      },
-      {
-        "id": 6038,
-        "line_type": "Globle",
-        "title": "国际服特别依赖2倍#54",
-        "image": "https://static.kivo.wiki/images/timeline/yA7VZ2kn642Rc5kbBz779uJw7Dn9EyH0.png",
-        "body_summary": "[Double Drop Campaign Preview] Starting 9/21 (Mon), Commissions rewards will be doubled! Don't miss ",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2101204649873428769",
-        "start_time": 1790017200,
-        "end_time": 1790621999
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240870,
+  "time": 1797348332,
   "version": "v1.0.0-beta.44"
 }

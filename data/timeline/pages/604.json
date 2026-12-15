@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 970,
+        "line_type": "JP",
+        "title": "等级上限提升至73",
+        "image": "https://static.kivo.wiki/images/timeline/izHawn5mbOTjoNKGoSUtCBa4rk8KXoVD.jpg",
+        "body_summary": "【新情報 ⑫】 先生のレベル上限開放が決定しました！ 7月29日メンテナンス後より現状レベル上限が70から73までに引き上がります！ 先生のレベル上限開放で生徒さんもより強くなりますので、ぜひこの機会",
+        "type": "ContentImprovements",
+        "url": "twitter.com/Blue_ArchiveJP/status/1418914141859893250",
+        "start_time": 1627560027,
+        "end_time": 1627560027
+      },
+      {
+        "id": 1033,
+        "line_type": "JP",
+        "title": "限定卡池「海統べる寄り添いの月光」&「夏乱す容赦なき太陽」、限定卡池公告",
+        "image": "https://static.kivo.wiki/images/timeline/OsrHQAxxySeiEVYFRMFLZ7b8W06X0qk3.jpg",
+        "body_summary": "【ピックアップ募集・予告】 イベント限定UP募集「海統べる寄り添いの月光」&「夏乱す容赦なき太陽」がまもなく開催です！ 🔷PU生徒 ★3ヒナ(水着) (CV:#広橋涼) ★3イオリ(水着) (CV:#",
+        "type": "Gacha",
+        "url": "twitter.com/Blue_ArchiveJP/status/1420311070099443713",
+        "start_time": 1627560000,
+        "end_time": 1628740800
+      },
       {
         "id": 969,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/Blue_ArchiveJP/status/1418913199810826253",
         "start_time": 1627549207,
         "end_time": 1628017207
-      },
-      {
-        "id": 149,
-        "line_type": "JP",
-        "title": "例行维护20",
-        "image": "",
-        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 7/29(木) 12:00 〜 20:00前後 ▼詳細 https://",
-        "type": "Maintenance",
-        "url": "twitter.com/Blue_ArchiveJP/status/1420296102255894534",
-        "start_time": 1627531200,
-        "end_time": 1627560000
-      },
-      {
-        "id": 966,
-        "line_type": "JP",
-        "title": "LINE表情包 Vol.1",
-        "image": "https://static.kivo.wiki/images/timeline/LFJ9GG8KcixPyl01kaBJTflW0J24NeCH.jpg",
-        "body_summary": "【新情報 ②】 「ブルーアーカイブ LINEスタンプ VOL.1」および「対策委員会 テーマのライン着せ替え」が販売決定です！ おなじみの生徒さんたちがかわいいスタンプや着せ替えになって登場しますので",
-        "type": "OutsideGames",
-        "url": "twitter.com/Blue_ArchiveJP/status/1418902236906786821",
-        "start_time": 1627315200,
-        "end_time": 1627315200
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241492,
+  "time": 1797348845,
   "version": "v1.0.0-beta.44"
 }

@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 1583,
+        "line_type": "Globle",
+        "title": "国际服联合火力演习15",
+        "image": "https://static.kivo.wiki/images/timeline/rPPHbjrE35H0zHsJc52MXBgXKWd8ETsV.jpg",
+        "body_summary": "[Joint Firing Drill Open Notice] The Joint Firing Drill (Breakthrough Drill) has opened 11/7 (Tue) 2",
+        "type": "MiniBattle",
+        "url": "twitter.com/EN_BlueArchive/status/1721784550416859254",
+        "start_time": 1699322424,
+        "end_time": 1699902024
+      },
+      {
+        "id": 1581,
+        "line_type": "Globle",
+        "title": "国际服特别依赖2倍20",
+        "image": "https://static.kivo.wiki/images/timeline/ubjBXnOVkOAQE8eAAIXGERBOQPcqnaAh.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 11/6 (Mon), Commissions rewards will be doubled! Don't miss ",
+        "type": "Double",
+        "url": "twitter.com/EN_BlueArchive/status/1720697387432427841",
+        "start_time": 1699297221,
+        "end_time": 1699901961
+      },
       {
         "id": 1619,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1718871035490246674",
         "start_time": 1698969629,
         "end_time": 1698969629
-      },
-      {
-        "id": 1579,
-        "line_type": "Globle",
-        "title": "国际服4.5th PV公开",
-        "image": "",
-        "body_summary": "[Kivotos Live Video Replay] The 4.5th PV released during the 2nd anniversary Kivotos Live on 10/28 (",
-        "type": "OutsideGames",
-        "url": "twitter.com/EN_BlueArchive/status/1719995759154917808",
-        "start_time": 1698913883,
-        "end_time": 1698913883
-      },
-      {
-        "id": 1577,
-        "line_type": "Globle",
-        "title": "国际服炸服16",
-        "image": "",
-        "body_summary": "[11/2 Temporary Maintenance Notice] There is temporary maintenance scheduled today on 11/2 (Thu). Pl",
-        "type": "Maintenance",
-        "url": "twitter.com/EN_BlueArchive/status/1719907161764221201",
-        "start_time": 1698901234,
-        "end_time": 1698904834
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241316,
+  "time": 1797348701,
   "version": "v1.0.0-beta.44"
 }

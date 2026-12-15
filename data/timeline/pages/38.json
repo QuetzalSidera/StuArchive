@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 6013,
+        "line_type": "JP",
+        "title": "例行维护#150",
+        "image": "https://static.kivo.wiki/images/timeline/6nlnrujBtROnGGIEe49yQ9JpZ4bkh81Z.png",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 2026年9月9日(水) 11:00 〜 17:00前後 ▼詳細 htt",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2097203422160376062",
+        "start_time": 1788922800,
+        "end_time": 1788944400
+      },
+      {
+        "id": 6011,
+        "line_type": "JP",
+        "title": "指名手配2倍#59",
+        "image": "https://static.kivo.wiki/images/timeline/0aNU5He6vGFjLfJLAab69K3rOUM2e37z.png",
+        "body_summary": "【キャンペーン予告】 2026年9月9日(水)4:00より、「指名手配」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年9月9日(水)4:00 ～ 2026年9月16",
+        "type": "Double",
+        "url": "x.com/Blue_ArchiveJP/status/2096796019434684474",
+        "start_time": 1788897600,
+        "end_time": 1789502399
+      },
       {
         "id": 6017,
         "line_type": "Globle",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2095799028231332321",
         "start_time": 1788832800,
         "end_time": 1788847200
-      },
-      {
-        "id": 5991,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「Lip balm, Check! Hair rollers, Check!」&「If there's somewhere you want to go, let me know anytime... If it's in Hyakkiyako, I can guide you there.」#2",
-        "image": "https://static.kivo.wiki/images/timeline/om0aMIJhge4Ep137yj0DM7QGQENW3gc7.jpg",
-        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 9/8 (Tue)! 💌Pick-Up St",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/2095772600563798245",
-        "start_time": 1788832800,
-        "end_time": 1789437599
-      },
-      {
-        "id": 5990,
-        "line_type": "Globle",
-        "title": "国际服卡池 「Ya-ho, Sensei, I was actually looking for you.」",
-        "image": "https://static.kivo.wiki/images/timeline/IemmzqA0rvilp2UpxXY7fySQlZWwZOqx.jpg",
-        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 9/8 (Tue)! 💌Pick-Up Student: 3",
-        "type": "Gacha",
-        "url": "x.com/EN_BlueArchive/status/2095768826617180460",
-        "start_time": 1788832800,
-        "end_time": 1789437599
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797240876,
+  "time": 1797348337,
   "version": "v1.0.0-beta.44"
 }

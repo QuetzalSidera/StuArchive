@@ -2,7 +2,7 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 620,
+    "max_page": 621,
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
@@ -10,18 +10,40 @@
       "Double": 1039,
       "Event": 559,
       "Gacha": 886,
-      "Live": 93,
+      "Live": 94,
       "MainStory": 138,
       "Maintenance": 472,
       "MiniBattle": 231,
       "Other": 759,
       "OtherStory": 77,
-      "OutsideGames": 942,
+      "OutsideGames": 943,
       "Raid": 266,
       "Trivia": 29,
       "WebEvent": 137
     },
     "timeline": [
+      {
+        "id": 5072,
+        "line_type": "JP",
+        "title": "100次免费招募#5",
+        "image": "https://static.kivo.wiki/images/timeline/JexWJ554yHWbShe7TwCeYsdkN7QjfxWg.png",
+        "body_summary": "【新情報⑦】 排出率アップキャンペーンが終わったら次はこちら！ 7月29日11:00から「1日1回無料10回募集キャンペーン」が開催されます！ 最大で100回の募集が無料で行える豪華キャンペーンをお見",
+        "type": "Other",
+        "url": "x.com/i/status/1814996212644446373",
+        "start_time": 1722222000,
+        "end_time": 1722999599
+      },
+      {
+        "id": 2854,
+        "line_type": "JP",
+        "title": "限定卡池「花曇りに白波を映して」＆「片時雨を白日が覆って」",
+        "image": "https://static.kivo.wiki/images/timeline/zEPkRwANSKUTiI8OUGORcOojgxhcXjel.jpg",
+        "body_summary": "【新情報⑥】 続きましてはこちら！ 新イベント「Sheside outside」の開催に伴い限定ピックアップ募集「花曇りに白波を映して」＆「片時雨を白日が覆って」が開催されます！ 🔷開催期間 7/29",
+        "type": "Gacha",
+        "url": "x.com/Blue_ArchiveJP/status/1814994840452833772",
+        "start_time": 1722222000,
+        "end_time": 1722999540
+      },
       {
         "id": 2920,
         "line_type": "CN",
@@ -109,33 +131,11 @@
         "url": "x.com/Blue_ArchiveJP/status/1816760978106880407",
         "start_time": 1722024000,
         "end_time": 1724011199
-      },
-      {
-        "id": 2894,
-        "line_type": "Globle",
-        "title": "国际服老师经验2倍10",
-        "image": "https://static.kivo.wiki/images/timeline/HZUWNEv7ZkoefytGYVgRSrREeVyf5Ofw.jpg",
-        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 7/26 (Fri)! Don't m",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/1816730172579594372",
-        "start_time": 1722020430,
-        "end_time": 1722193230
-      },
-      {
-        "id": 2866,
-        "line_type": "Other",
-        "title": "剧情总监isakusan发表离职相关推文",
-        "image": "https://static.kivo.wiki/images/timeline/V7wQL7osY61tP5YpidFClndxIDOQhG89.png",
-        "body_summary": "推文地址：https://twitter.com/isakusan1/status/1816814067962823008 ------------------------------------ 翻",
-        "type": "Trivia",
-        "url": "twitter.com/isakusan1/status/1816814067962823008",
-        "start_time": 1721999814,
-        "end_time": 1721999814
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797241200,
+  "time": 1797348604,
   "version": "v1.0.0-beta.44"
 }
