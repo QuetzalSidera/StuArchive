@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "name": "students",
   "description": "Student list and per-student profiles.",
-  "generated_at": "2026-12-16T08:22:22Z",
+  "generated_at": "2026-12-16T23:45:42Z",
   "id_key": "id",
   "source_index": {
     "path": "students/index.json",
@@ -10,8 +10,8 @@
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
   "total_items": 518,
-  "alias_count": 5858,
-  "normalized_alias_count": 4021,
+  "alias_count": 5863,
+  "normalized_alias_count": 4024,
   "by_id": {
     "76": {
       "id": 76,
@@ -10863,31 +10863,6 @@
       "profile_path": "students/profiles/526.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/526.json"
     },
-    "527": {
-      "id": 527,
-      "source_path": "students/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
-      "item": {
-        "id": 527,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "",
-        "given_name": "暴走族老大",
-        "family_name_jp": "",
-        "given_name_jp": "",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%20%E6%9A%B4%E8%B5%B0%E6%97%8F%E8%80%81%E5%A4%A7/original/NP0246.png",
-        "school": 17,
-        "main_relation": 138
-      },
-      "detail_path": "students/527.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/527.json",
-      "profile_path": "students/profiles/527.json",
-      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/527.json"
-    },
     "225": {
       "id": 225,
       "source_path": "students/index.json",
@@ -10937,6 +10912,31 @@
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/224.json",
       "profile_path": "students/profiles/224.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/224.json"
+    },
+    "527": {
+      "id": 527,
+      "source_path": "students/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
+      "item": {
+        "id": 527,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "武藤",
+        "given_name": "飒",
+        "family_name_jp": "武藤",
+        "given_name_jp": "ハヤテ",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%20%E6%9A%B4%E8%B5%B0%E6%97%8F%E8%80%81%E5%A4%A7/original/NP0246.png",
+        "school": 17,
+        "main_relation": 138
+      },
+      "detail_path": "students/527.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/527.json",
+      "profile_path": "students/profiles/527.json",
+      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/527.json"
     },
     "310": {
       "id": 310,
@@ -12756,7 +12756,7 @@
         "given_name_cn": "笛卡尔",
         "avatar": "https://static.kivo.wiki/images/students/%E7%AC%9B%E5%8D%A1%E5%B0%94/avatar.png",
         "school": 25,
-        "main_relation": 0
+        "main_relation": 107
       },
       "detail_path": "students/249.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/249.json",
@@ -30929,9 +30929,6 @@
     "暴走族A": [
       "526"
     ],
-    "暴走族老大": [
-      "527"
-    ],
     "钢盔团成员A": [
       "225"
     ],
@@ -30943,6 +30940,24 @@
     ],
     "helmetdan_black1": [
       "224"
+    ],
+    "武藤飒": [
+      "527"
+    ],
+    "武藤 飒": [
+      "527"
+    ],
+    "飒": [
+      "527"
+    ],
+    "武藤ハヤテ": [
+      "527"
+    ],
+    "武藤 ハヤテ": [
+      "527"
+    ],
+    "ハヤテ": [
+      "527"
     ],
     "黑市组织成员A": [
       "310"
@@ -43701,9 +43716,6 @@
     "暴走族a": [
       "526"
     ],
-    "暴走族老大": [
-      "527"
-    ],
     "钢盔团成员a": [
       "225"
     ],
@@ -43715,6 +43727,18 @@
     ],
     "helmetdan_black1": [
       "224"
+    ],
+    "武藤飒": [
+      "527"
+    ],
+    "飒": [
+      "527"
+    ],
+    "武藤ハヤテ": [
+      "527"
+    ],
+    "ハヤテ": [
+      "527"
     ],
     "黑市组织成员a": [
       "310"

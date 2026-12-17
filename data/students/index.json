@@ -7,7 +7,7 @@
     "api_path": "/data/students/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/students/"
   },
-  "generated_at": "2026-12-16T08:22:22Z",
+  "generated_at": "2026-12-16T23:45:42Z",
   "list_key": "students",
   "id_key": "id",
   "max_page": 52,
@@ -6961,22 +6961,6 @@
       "main_relation": 138
     },
     {
-      "id": 527,
-      "skin": "",
-      "skin_jp": "",
-      "skin_cn": "",
-      "skin_zh_tw": "",
-      "family_name": "",
-      "given_name": "暴走族老大",
-      "family_name_jp": "",
-      "given_name_jp": "",
-      "family_name_cn": "",
-      "given_name_cn": "",
-      "avatar": "https://static.kivo.wiki/images/students/%20%E6%9A%B4%E8%B5%B0%E6%97%8F%E8%80%81%E5%A4%A7/original/NP0246.png",
-      "school": 17,
-      "main_relation": 138
-    },
-    {
       "id": 225,
       "skin": "",
       "skin_jp": "",
@@ -7007,6 +6991,22 @@
       "avatar": "https://static.kivo.wiki/images/students/%E5%A4%B4%E7%9B%94%E5%9B%A2%E5%AD%A6%E7%94%9F-%E9%BB%91/avatar.png",
       "school": 17,
       "main_relation": 74
+    },
+    {
+      "id": 527,
+      "skin": "",
+      "skin_jp": "",
+      "skin_cn": "",
+      "skin_zh_tw": "",
+      "family_name": "武藤",
+      "given_name": "飒",
+      "family_name_jp": "武藤",
+      "given_name_jp": "ハヤテ",
+      "family_name_cn": "",
+      "given_name_cn": "",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E6%9A%B4%E8%B5%B0%E6%97%8F%E8%80%81%E5%A4%A7/original/NP0246.png",
+      "school": 17,
+      "main_relation": 138
     },
     {
       "id": 310,
@@ -8174,7 +8174,7 @@
       "given_name_cn": "笛卡尔",
       "avatar": "https://static.kivo.wiki/images/students/%E7%AC%9B%E5%8D%A1%E5%B0%94/avatar.png",
       "school": 25,
-      "main_relation": 0
+      "main_relation": 107
     },
     {
       "id": 339,
@@ -11277,12 +11277,6 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/526.json"
     },
     {
-      "id": 527,
-      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/527",
-      "path": "students/527.json",
-      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/527.json"
-    },
-    {
       "id": 225,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/225",
       "path": "students/225.json",
@@ -11293,6 +11287,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/224",
       "path": "students/224.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/224.json"
+    },
+    {
+      "id": 527,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/527",
+      "path": "students/527.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/527.json"
     },
     {
       "id": 310,
@@ -11784,8 +11784,8 @@
   "lookup": {
     "path": "students/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/lookup.json",
-    "alias_count": 5858,
-    "normalized_alias_count": 4021,
+    "alias_count": 5863,
+    "normalized_alias_count": 4024,
     "total_items": 518
   },
   "profiles": [

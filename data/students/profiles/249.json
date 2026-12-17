@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "profile_type": "student",
-  "generated_at": "2026-12-16T08:22:22Z",
+  "generated_at": "2026-12-16T23:45:42Z",
   "id": 249,
   "display_name": "笛卡尔",
   "names": {
@@ -68,7 +68,13 @@
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/schools/25.json"
     },
     "main_relation": {
-      "id": 0
+      "id": 107,
+      "name": "所确幸",
+      "name_cn": "无确幸",
+      "image": "https://static.kivo.wiki/images/relation/bn03xxpB9LJ3CSZBj1ZcYvUjASab5ehF.png",
+      "description": "",
+      "detail_path": "relations/107.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/107.json"
     },
     "relations": []
   },
@@ -201,8 +207,8 @@
   "source": {
     "detail_path": "students/249.json",
     "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/249.json",
-    "upstream_time": 1797410153,
-    "updated_at": 1783753605,
+    "upstream_time": 1797465235,
+    "updated_at": 1797410236,
     "created_at": 1685802384
   }
 }
