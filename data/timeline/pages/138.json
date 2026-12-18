@@ -6,9 +6,9 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
-      "ContentImprovements": 453,
+      "ContentImprovements": 454,
       "Double": 1039,
-      "Event": 559,
+      "Event": 560,
       "Gacha": 886,
       "Live": 94,
       "MainStory": 138,
@@ -17,11 +17,33 @@
       "Other": 759,
       "OtherStory": 77,
       "OutsideGames": 943,
-      "Raid": 266,
+      "Raid": 265,
       "Trivia": 29,
-      "WebEvent": 137
+      "WebEvent": 138
     },
     "timeline": [
+      {
+        "id": 4927,
+        "line_type": "JP",
+        "title": "例行维护 #133",
+        "image": "",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 1/7(水) 11:00 〜 17:00前後 ▼詳細 https://b",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2008418312720679072",
+        "start_time": 1767754800,
+        "end_time": 1768122000
+      },
+      {
+        "id": 4840,
+        "line_type": "JP",
+        "title": "主线关卡开放：Area30",
+        "image": "https://static.kivo.wiki/images/timeline/SLS7h3X7sPWu6HzGf7Ls7pGffTqHWuLB.jpg",
+        "body_summary": "【新情報⑬】 そして少し先の情報になりますが、1/7(水)メンテナンス後、任務に新しく「Area30」が追加されます！ #ブルアカ #ブルアカらいぶくりぱSP",
+        "type": "ContentImprovements",
+        "url": "x.com/Blue_ArchiveJP/status/2002342912932393440",
+        "start_time": 1767754800,
+        "end_time": 1767754800
+      },
       {
         "id": 4836,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "x.com/EN_BlueArchive/status/2007346188794962422",
         "start_time": 1767639600,
         "end_time": 1768244399
-      },
-      {
-        "id": 4916,
-        "line_type": "CN",
-        "title": "吹雪（泳装）",
-        "image": "https://static.kivo.wiki/images/timeline/uME7I9J0xEcTg96KAHmdZCs2hpWk4TAy.jpg",
-        "body_summary": "//////////档案启封////////// ■ 吹雪（泳装） 因执行救生员任务被派遣的生活安全局的懒散警员学员。 炎炎夏日，听说能去水上乐园就轻快地跟着来了。在水上乐园也一直琢磨着怎么才能少受点",
-        "type": "Other",
-        "url": "www.bilibili.com/opus/1154291360808828951?spm_id_from=333.1387.0.0",
-        "start_time": 1767600000,
-        "end_time": 1767600000
-      },
-      {
-        "id": 4913,
-        "line_type": "CN",
-        "title": "桐乃（泳装）",
-        "image": "https://static.kivo.wiki/images/timeline/Ys46XNQd12dy1kxYo51KmUNpQFIIKMzd.jpg",
-        "body_summary": "//////////档案启封////////// ■ 桐乃（泳装） 瓦尔基丽警员学院生活安全局的热血警员学员。 这次是救生员模式。对任务充满干劲但实力尚有不足。尽管如此仍认真对待工作，为履行救生员职责",
-        "type": "Other",
-        "url": "www.bilibili.com/opus/1153920275641794561?spm_id_from=333.1387.0.0",
-        "start_time": 1767600000,
-        "end_time": 1767600000
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797550448,
+  "time": 1797637050,
   "version": "v1.0.0-beta.44"
 }

@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-17T21:47:36Z",
+  "generated_at": "2026-12-18T21:36:54Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6202,
-  "alias_count": 6191,
-  "normalized_alias_count": 6180,
+  "total_items": 6204,
+  "alias_count": 6193,
+  "normalized_alias_count": 6183,
   "by_id": {
     "6270": {
       "id": 6270,
@@ -236,7 +236,7 @@
       "item": {
         "id": 6369,
         "line_type": "Globle",
-        "title": "国际服老师经验2倍#62",
+        "title": "国际服老师经验2倍#63",
         "image": "https://static.kivo.wiki/images/timeline/ic1tk22V3E3N0mNncw3DtLm1NgMjASuy.jpg",
         "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 12/11 (Fri)! Don't ",
         "type": "Double",
@@ -524,7 +524,7 @@
       "item": {
         "id": 6325,
         "line_type": "Globle",
-        "title": " 国际服卡池「II'll...tell you lots of stories from beneath the surface」",
+        "title": " 国际服卡池「I'll...tell you lots of stories from beneath the surface」",
         "image": "https://static.kivo.wiki/images/timeline/liGxf1rgkomudWue5Ynzu667wsT77bWz.jpg",
         "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 12/8 (Tue)! 💌Pick-Up Student: ",
         "type": "Gacha",
@@ -650,7 +650,7 @@
       "item": {
         "id": 6327,
         "line_type": "Globle",
-        "title": "国际服老师经验2倍#61",
+        "title": "国际服老师经验2倍#62",
         "image": "https://static.kivo.wiki/images/timeline/drdjten920aFrv04kwCKUI1tErV1UCcj.jpg",
         "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 12/4 (Fri)! Don't m",
         "type": "Double",
@@ -686,7 +686,7 @@
       "item": {
         "id": 6322,
         "line_type": "Globle",
-        "title": "国际服主线第2部Vol 2.更新",
+        "title": "国际服主线第2部Vol 2. 第一章 更新",
         "image": "https://static.kivo.wiki/images/timeline/1VgKg9MyJfWaHqKySG3qez02ruVOVie2.jpg",
         "body_summary": "Main Story Act 2, Vol. 2: Odyssey Chapter 1 「The Horizon in Your Eyes」 1st Half is coming soon, Sens",
         "type": "MainStory",
@@ -805,6 +805,42 @@
       "detail_path": "timeline/6330.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6330.json"
     },
+    "6309": {
+      "id": 6309,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6309,
+        "line_type": "Globle",
+        "title": " 国际服任务normal3倍 #20",
+        "image": "https://static.kivo.wiki/images/timeline/LJxpIU519ZO7Vh3bJRnfSZ9Cdz1DTA64.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be tripled. D",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2126575569508966855",
+        "start_time": 1796138864,
+        "end_time": 1796484464
+      },
+      "detail_path": "timeline/6309.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6309.json"
+    },
+    "6308": {
+      "id": 6308,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6308,
+        "line_type": "Globle",
+        "title": "国际服特别依赖3倍 #19",
+        "image": "https://static.kivo.wiki/images/timeline/pUBTMNkiosvxr6SrByUXDBGL5A44cClg.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] Starting 11/30 (Mon), Commissions rewards will be tripled! Don't miss",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2126571796275024043",
+        "start_time": 1796138798,
+        "end_time": 1796743598
+      },
+      "detail_path": "timeline/6308.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6308.json"
+    },
     "6306": {
       "id": 6306,
       "source_path": "timeline/index.json",
@@ -840,42 +876,6 @@
       },
       "detail_path": "timeline/6329.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6329.json"
-    },
-    "6309": {
-      "id": 6309,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6309,
-        "line_type": "Globle",
-        "title": " 国际服任务normal3倍 #20",
-        "image": "https://static.kivo.wiki/images/timeline/LJxpIU519ZO7Vh3bJRnfSZ9Cdz1DTA64.jpg",
-        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be tripled. D",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2126575569508966855",
-        "start_time": 1796052464,
-        "end_time": 1796398064
-      },
-      "detail_path": "timeline/6309.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6309.json"
-    },
-    "6308": {
-      "id": 6308,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6308,
-        "line_type": "Globle",
-        "title": "国际服特别依赖3倍 #19",
-        "image": "https://static.kivo.wiki/images/timeline/pUBTMNkiosvxr6SrByUXDBGL5A44cClg.jpg",
-        "body_summary": "[Triple Drop Campaign Preview] Starting 11/30 (Mon), Commissions rewards will be tripled! Don't miss",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2126571796275024043",
-        "start_time": 1796052398,
-        "end_time": 1796657198
-      },
-      "detail_path": "timeline/6308.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6308.json"
     },
     "6314": {
       "id": 6314,
@@ -1327,6 +1327,24 @@
       "detail_path": "timeline/6310.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6310.json"
     },
+    "6376": {
+      "id": 6376,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6376,
+        "line_type": "Globle",
+        "title": "国际服抽卡机制更改",
+        "image": "https://static.kivo.wiki/images/timeline/NLF3L5nLQn8Q95SBJSwBbF07Tfg4N8iQ.png",
+        "body_summary": "Note: Recruitment ChargeIn Pick-Up Recruitment, you will earn 1 Recruitment Charge for each recruitm",
+        "type": "ContentImprovements",
+        "url": "forum.nexon.com/bluearchive-en/board_view?board=3218&thread=3585587",
+        "start_time": 1795514400,
+        "end_time": 1795514400
+      },
+      "detail_path": "timeline/6376.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6376.json"
+    },
     "6303": {
       "id": 6303,
       "source_path": "timeline/index.json",
@@ -1669,6 +1687,42 @@
       "detail_path": "timeline/6172.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6172.json"
     },
+    "6252": {
+      "id": 6252,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6252,
+        "line_type": "Globle",
+        "title": "国际服任务normal3倍 #18",
+        "image": "https://static.kivo.wiki/images/timeline/nOces3wOs6CU8LH9jeBQieteHL3oVgMg.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be tripled. D",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2121498370045022684?a=V_DFXesGPmSjdLXW_Rc&s=19",
+        "start_time": 1794918228,
+        "end_time": 1795263828
+      },
+      "detail_path": "timeline/6252.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6252.json"
+    },
+    "6251": {
+      "id": 6251,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6251,
+        "line_type": "Globle",
+        "title": "国际服特别依赖3倍 #17",
+        "image": "https://static.kivo.wiki/images/timeline/JJ564FLQcKbO810ftOjGeQqRHrEizt7h.jpg",
+        "body_summary": "[Triple Drop Campaign Preview] Starting 6/15 (Mon), Commissions rewards will be tripled! Don't miss ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2121498370045022684?a=V_DFXesGPmSjdLXW_Rc&s=19",
+        "start_time": 1794918124,
+        "end_time": 1795522924
+      },
+      "detail_path": "timeline/6251.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6251.json"
+    },
     "6249": {
       "id": 6249,
       "source_path": "timeline/index.json",
@@ -1676,7 +1730,7 @@
       "item": {
         "id": 6249,
         "line_type": "Globle",
-        "title": "国际服卡池「Regardless of what I'm wearing, I'm me.」&「I'll provide you with the most rational approach to every issue.」",
+        "title": "国际服卡池复刻「Regardless of what I'm wearing, I'm me.」&「I'll provide you with the most rational approach to every issue.」",
         "image": "https://static.kivo.wiki/images/timeline/a4Tx7BoPmeigdjzZQeIiAxIomhHuYRyW.jpg",
         "body_summary": "[Unique Rerun Pick-Up Recruitment Preview] A Unique Rerun Pick-Up Recruitment will begin on 11/17 (T",
         "type": "Gacha",
@@ -1748,7 +1802,7 @@
       "item": {
         "id": 6246,
         "line_type": "Globle",
-        "title": "国际服总力战 Hieronymus (Urban) #7",
+        "title": "国际服总力战 Hieronymus (Urban) #5",
         "image": "https://static.kivo.wiki/images/timeline/BwDPl6TBuu2FpJWRZuO0rrn5ycdGttM6.jpg",
         "body_summary": "[Total Assault Preview] The Total Assault - Hieronymus (Urban Warfare) will start on 11/17 (Tue)! Of",
         "type": "Raid",
@@ -1794,24 +1848,6 @@
       },
       "detail_path": "timeline/6361.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6361.json"
-    },
-    "6301": {
-      "id": 6301,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6301,
-        "line_type": "Globle",
-        "title": "国际服总力战 Hieronymus (Urban) #8",
-        "image": "https://static.kivo.wiki/images/timeline/5wzyqfESfGh4v4fz1N4VfVzf5O51cJGb.jpg",
-        "body_summary": "[Total Assault Open Notice] The Total Assault - Hieronymus (Urban Warfare) has opened 11/17 (Tue) 2:",
-        "type": "Raid",
-        "url": "x.com/EN_BlueArchive/status/2122585535772590525",
-        "start_time": 1794880800,
-        "end_time": 1795460399
-      },
-      "detail_path": "timeline/6301.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6301.json"
     },
     "6292": {
       "id": 6292,
@@ -1885,42 +1921,6 @@
       "detail_path": "timeline/6289.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6289.json"
     },
-    "6252": {
-      "id": 6252,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6252,
-        "line_type": "Globle",
-        "title": "国际服任务normal3倍 #18",
-        "image": "https://static.kivo.wiki/images/timeline/nOces3wOs6CU8LH9jeBQieteHL3oVgMg.jpg",
-        "body_summary": "[Triple Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be tripled. D",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2121498370045022684?a=V_DFXesGPmSjdLXW_Rc&s=19",
-        "start_time": 1794831828,
-        "end_time": 1795177428
-      },
-      "detail_path": "timeline/6252.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6252.json"
-    },
-    "6251": {
-      "id": 6251,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6251,
-        "line_type": "Globle",
-        "title": "国际服特别依赖3倍 #17",
-        "image": "https://static.kivo.wiki/images/timeline/JJ564FLQcKbO810ftOjGeQqRHrEizt7h.jpg",
-        "body_summary": "[Triple Drop Campaign Preview] Starting 6/15 (Mon), Commissions rewards will be tripled! Don't miss ",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2121498370045022684?a=V_DFXesGPmSjdLXW_Rc&s=19",
-        "start_time": 1794831724,
-        "end_time": 1795436524
-      },
-      "detail_path": "timeline/6251.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6251.json"
-    },
     "6250": {
       "id": 6250,
       "source_path": "timeline/index.json",
@@ -1956,6 +1956,24 @@
       },
       "detail_path": "timeline/6221.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6221.json"
+    },
+    "6375": {
+      "id": 6375,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6375,
+        "line_type": "Globle",
+        "title": "国际服网页活动「Special Mission Event!」S2",
+        "image": "https://static.kivo.wiki/images/timeline/6x7T1fi22uRip26XxLzWD9q7RNY6NoEa.png",
+        "body_summary": "Webview Event: Arona's Special Mission Event! Season 2Event Period: 11/12 (Thu), 6:00 AM – 12/10 (Th",
+        "type": "WebEvent",
+        "url": "forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3574749",
+        "start_time": 1794463200,
+        "end_time": 1796914799
+      },
+      "detail_path": "timeline/6375.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6375.json"
     },
     "6263": {
       "id": 6263,
@@ -2443,24 +2461,6 @@
       "detail_path": "timeline/6244.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6244.json"
     },
-    "6242": {
-      "id": 6242,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6242,
-        "line_type": "Globle",
-        "title": "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」事前登录奖励",
-        "image": "https://static.kivo.wiki/images/timeline/MOshwbDmqqA2j5i2U7DKHisblrOlFqcS.jpg",
-        "body_summary": "Sensei, please see below for details regarding the 5-Year Anniversary Pre-Registration Event Gift! L",
-        "type": "Other",
-        "url": "x.com/EN_BlueArchive/status/2120086563300266378/photo/1?s=19",
-        "start_time": 1794310358,
-        "end_time": 1794310358
-      },
-      "detail_path": "timeline/6242.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6242.json"
-    },
     "6241": {
       "id": 6241,
       "source_path": "timeline/index.json",
@@ -2478,6 +2478,24 @@
       },
       "detail_path": "timeline/6241.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6241.json"
+    },
+    "6374": {
+      "id": 6374,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6374,
+        "line_type": "Globle",
+        "title": "国际服诗乃的战斗通行证 S3",
+        "image": "https://static.kivo.wiki/images/timeline/nTwXacwaQbA9ypPgUpd7D3nIMhrSKHeu.png",
+        "body_summary": "Shinon's Battle Pass! 🔹 Event Period Battle Pass Task Period 11/10 (Tue) After Maintenance – 12/24 (",
+        "type": "Event",
+        "url": "forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3574749",
+        "start_time": 1794304800,
+        "end_time": 1798077599
+      },
+      "detail_path": "timeline/6374.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6374.json"
     },
     "6363": {
       "id": 6363,
@@ -2532,6 +2550,24 @@
       },
       "detail_path": "timeline/6358.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6358.json"
+    },
+    "6242": {
+      "id": 6242,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6242,
+        "line_type": "Globle",
+        "title": "国际服5周年纪念预注册活动礼物",
+        "image": "https://static.kivo.wiki/images/timeline/MOshwbDmqqA2j5i2U7DKHisblrOlFqcS.jpg",
+        "body_summary": "Sensei, please see below for details regarding the 5-Year Anniversary Pre-Registration Event Gift! L",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2120086563300266378",
+        "start_time": 1794303000,
+        "end_time": 1794927599
+      },
+      "detail_path": "timeline/6242.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6242.json"
     },
     "6235": {
       "id": 6235,
@@ -2785,6 +2821,42 @@
       "detail_path": "timeline/6169.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6169.json"
     },
+    "6213": {
+      "id": 6213,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6213,
+        "line_type": "Globle",
+        "title": " 国际服任务Hard2倍 #51",
+        "image": "https://static.kivo.wiki/images/timeline/nwafeFqnXEY9cPhiwq8ZPpYGTrzJWbTI.jpg",
+        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be doubled. Don",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2116428708844372057",
+        "start_time": 1793713993,
+        "end_time": 1794318793
+      },
+      "detail_path": "timeline/6213.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6213.json"
+    },
+    "6212": {
+      "id": 6212,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6212,
+        "line_type": "Globle",
+        "title": "国际服任务Normal2倍 #53",
+        "image": "https://static.kivo.wiki/images/timeline/GWztfRJzfqHj6zA0EEEapNgo3CEU0sZe.jpg",
+        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be doubled. D",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2116424933974638912",
+        "start_time": 1793713889,
+        "end_time": 1794318689
+      },
+      "detail_path": "timeline/6212.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6212.json"
+    },
     "6211": {
       "id": 6211,
       "source_path": "timeline/index.json",
@@ -2910,42 +2982,6 @@
       },
       "detail_path": "timeline/6230.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6230.json"
-    },
-    "6213": {
-      "id": 6213,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6213,
-        "line_type": "Globle",
-        "title": " 国际服任务Hard2倍 #51",
-        "image": "https://static.kivo.wiki/images/timeline/nwafeFqnXEY9cPhiwq8ZPpYGTrzJWbTI.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be doubled. Don",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2116428708844372057",
-        "start_time": 1793627593,
-        "end_time": 1794232393
-      },
-      "detail_path": "timeline/6213.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6213.json"
-    },
-    "6212": {
-      "id": 6212,
-      "source_path": "timeline/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
-      "item": {
-        "id": 6212,
-        "line_type": "Globle",
-        "title": "国际服任务Normal2倍 #53",
-        "image": "https://static.kivo.wiki/images/timeline/GWztfRJzfqHj6zA0EEEapNgo3CEU0sZe.jpg",
-        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Normal) will be doubled. D",
-        "type": "Double",
-        "url": "x.com/EN_BlueArchive/status/2116424933974638912",
-        "start_time": 1793627489,
-        "end_time": 1794232289
-      },
-      "detail_path": "timeline/6212.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6212.json"
     },
     "6216": {
       "id": 6216,
@@ -3392,7 +3428,7 @@
         "type": "MiniBattle",
         "url": "x.com/EN_BlueArchive/status/2112801057365807344",
         "start_time": 1793084400,
-        "end_time": 1793602800
+        "end_time": 1793689200
       },
       "detail_path": "timeline/6150.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6150.json"
@@ -7244,7 +7280,7 @@
         "type": "Event",
         "url": "x.com/EN_BlueArchive/status/2093217011107070300",
         "start_time": 1788228000,
-        "end_time": 1788832799
+        "end_time": 1789437599
       },
       "detail_path": "timeline/5951.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5951.json"
@@ -7634,7 +7670,7 @@
       "item": {
         "id": 5967,
         "line_type": "Globle",
-        "title": "国际服Arcie小编阿罗娜FOX小队作战服换装回 #38",
+        "title": "国际服Arcie小编阿罗娜FOX小队作战服换装回 & Akugaki Koa 联动回 #38",
         "image": "https://static.kivo.wiki/images/timeline/ofXawgJxKPvrfzpyg6RMU88z1ZZp9Tk1.jpg",
         "body_summary": "A little mischief is coming to the Blue Archive Live Stream! 😈 Akugaki Koa joins CM Arcie as our spe",
         "type": "Live",
@@ -40412,7 +40448,7 @@
       "item": {
         "id": 4005,
         "line_type": "Globle",
-        "title": "国际服总力战 Hieronymus (Urban Warfare) #6",
+        "title": "国际服总力战 Hieronymus (Urban Warfare) #4",
         "image": "https://static.kivo.wiki/images/timeline/SdLnQ19Pq5TeoxAVegVarcgFghuVNArb.jpg",
         "body_summary": "[Total Assault Preview] The Total Assault - Hieronymus (Urban Warfare) will start on 5/20 (Tue)! ➡️O",
         "type": "Raid",
@@ -111687,7 +111723,7 @@
     "国际服活动OST<Bon Voyage>MV发布": [
       "6370"
     ],
-    "国际服老师经验2倍#62": [
+    "国际服老师经验2倍#63": [
       "6369"
     ],
     "限时活动【魔法少女Heavy Caliber~埃拉的野心与正义的资格~】介绍PV": [
@@ -111735,7 +111771,7 @@
     "国际服学院交流会2倍 #45": [
       "6328"
     ],
-    "国际服卡池「II'll...tell you lots of stories from beneath the surface」": [
+    "国际服卡池「I'll...tell you lots of stories from beneath the surface」": [
       "6325"
     ],
     "国际服卡池「Sensei,do you enjoy the Sea? I...like it.」": [
@@ -111756,13 +111792,13 @@
     "国际服Arcie小编阿罗娜冬装换装回 #43": [
       "6323"
     ],
-    "国际服老师经验2倍#61": [
+    "国际服老师经验2倍#62": [
       "6327"
     ],
     "国际服任务hard3倍#13": [
       "6321"
     ],
-    "国际服主线第2部Vol 2.更新": [
+    "国际服主线第2部Vol 2. 第一章 更新": [
       "6322"
     ],
     "特别委托2倍 #25 & 学院交流会2倍 #34": [
@@ -111783,17 +111819,17 @@
     "「踊らされし芸術~象牙の塔と招かれざる客~」活动贺图": [
       "6330"
     ],
-    "国际服大决战 Binah (Field) #2": [
-      "6306"
-    ],
-    "学生生日日历-2026年12月": [
-      "6329"
-    ],
     "国际服任务normal3倍 #20": [
       "6309"
     ],
     "国际服特别依赖3倍 #19": [
       "6308"
+    ],
+    "国际服大决战 Binah (Field) #2": [
+      "6306"
+    ],
+    "学生生日日历-2026年12月": [
+      "6329"
     ],
     "老师经验2倍集中通知#33": [
       "6314"
@@ -111870,6 +111906,9 @@
     "国际服违规账号封禁 #76": [
       "6310"
     ],
+    "国际服抽卡机制更改": [
+      "6376"
+    ],
     "国际服活动复刻「Pandemic Hazard: Miraculous Pancake」": [
       "6303"
     ],
@@ -111927,7 +111966,13 @@
     "特別依頼2倍#72": [
       "6172"
     ],
-    "国际服卡池「Regardless of what I'm wearing, I'm me.」&「I'll provide you with the most rational approach to every issue.」": [
+    "国际服任务normal3倍 #18": [
+      "6252"
+    ],
+    "国际服特别依赖3倍 #17": [
+      "6251"
+    ],
+    "国际服卡池复刻「Regardless of what I'm wearing, I'm me.」&「I'll provide you with the most rational approach to every issue.」": [
       "6249"
     ],
     "国际服卡池「Ibuki's setting sail,Sensei!」": [
@@ -111939,7 +111984,7 @@
     "组合月卡内容焕新": [
       "6304"
     ],
-    "国际服总力战 Hieronymus (Urban) #7": [
+    "国际服总力战 Hieronymus (Urban) #5": [
       "6246"
     ],
     "国际服Arcie小编阿罗娜海盗装换装回 #42": [
@@ -111947,9 +111992,6 @@
     ],
     "国际服迷你剧情更新「Ibuki Runaway Incident」": [
       "6361"
-    ],
-    "国际服总力战 Hieronymus (Urban) #8": [
-      "6301"
     ],
     "国际服网页活动「Pandemonium upon the Waves」": [
       "6292"
@@ -111963,17 +112005,14 @@
     "国际服特别依赖3倍 #18": [
       "6289"
     ],
-    "国际服任务normal3倍 #18": [
-      "6252"
-    ],
-    "国际服特别依赖3倍 #17": [
-      "6251"
-    ],
     "国际服老师经验2倍#59": [
       "6250"
     ],
     "学院交流会2倍 #33": [
       "6221"
+    ],
+    "国际服网页活动「Special Mission Event!」S2": [
+      "6375"
     ],
     "例行维护 #70": [
       "6263"
@@ -112056,11 +112095,11 @@
     "国际服5周年庆典学生选择券礼物": [
       "6244"
     ],
-    "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」事前登录奖励": [
-      "6242"
-    ],
     "国际服活动「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」": [
       "6241"
+    ],
+    "国际服诗乃的战斗通行证 S3": [
+      "6374"
     ],
     "国际服网页活动「My Office」特别活动任务「Set Sail! Pandemonium Ship: Chair Makoto's Lux Summer Getaway!」": [
       "6363"
@@ -112070,6 +112109,9 @@
     ],
     "国际服5.5fes免费200抽": [
       "6358"
+    ],
+    "国际服5周年纪念预注册活动礼物": [
+      "6242"
     ],
     "国际服主线第2部Vol 1. 第一章&第二章 更新": [
       "6235"
@@ -112113,6 +112155,12 @@
     "任务Normal2倍#62": [
       "6169"
     ],
+    "国际服任务Hard2倍 #51": [
+      "6213"
+    ],
+    "国际服任务Normal2倍 #53": [
+      "6212"
+    ],
     "国际服卡池复刻「Oho...Sensei's going to want to play hooky...」&「Breaking News!」&「I'd like to try and improve... as a life guard.」": [
       "6211"
     ],
@@ -112133,12 +112181,6 @@
     ],
     "国际服活动「Balancing Schale's Books with the General Student Council」#19": [
       "6230"
-    ],
-    "国际服任务Hard2倍 #51": [
-      "6213"
-    ],
-    "国际服任务Normal2倍 #53": [
-      "6212"
     ],
     "学生生日日历-2026年11月": [
       "6216"
@@ -112921,7 +112963,7 @@
     "奥德赛海洋学院登场告知PV公开": [
       "5934"
     ],
-    "国际服Arcie小编阿罗娜FOX小队作战服换装回 #38": [
+    "国际服Arcie小编阿罗娜FOX小队作战服换装回 & Akugaki Koa 联动回 #38": [
       "5967"
     ],
     "【百花缭乱篇】第2章Part1(01~15话)更新": [
@@ -118377,7 +118419,7 @@
     "任务Normal2倍#48": [
       "4033"
     ],
-    "国际服总力战 Hieronymus (Urban Warfare) #6": [
+    "国际服总力战 Hieronymus (Urban Warfare) #4": [
       "4005"
     ],
     "黑馆晴奈(体操服)": [
@@ -130273,7 +130315,7 @@
     "国际服活动ost<bonvoyage>mv发布": [
       "6370"
     ],
-    "国际服老师经验2倍#62": [
+    "国际服老师经验2倍#63": [
       "6369"
     ],
     "限时活动【魔法少女heavycaliber~埃拉的野心与正义的资格~】介绍pv": [
@@ -130321,7 +130363,7 @@
     "国际服学院交流会2倍#45": [
       "6328"
     ],
-    "国际服卡池「ii'll...tellyoulotsofstoriesfrombeneaththesurface」": [
+    "国际服卡池「i'll...tellyoulotsofstoriesfrombeneaththesurface」": [
       "6325"
     ],
     "国际服卡池「sensei,doyouenjoythesea?i...likeit.」": [
@@ -130342,15 +130384,14 @@
     "国际服arcie小编阿罗娜冬装换装回#43": [
       "6323"
     ],
-    "国际服老师经验2倍#61": [
-      "6327",
-      "6307"
+    "国际服老师经验2倍#62": [
+      "6327"
     ],
     "国际服任务hard3倍#13": [
       "6321",
       "4313"
     ],
-    "国际服主线第2部vol2.更新": [
+    "国际服主线第2部vol2.第一章更新": [
       "6322"
     ],
     "特别委托2倍#25&学院交流会2倍#34": [
@@ -130371,20 +130412,23 @@
     "「踊らされし芸術~象牙の塔と招かれざる客~」活动贺图": [
       "6330"
     ],
-    "国际服大决战binah(field)#2": [
-      "6306"
-    ],
-    "学生生日日历-2026年12月": [
-      "6329"
-    ],
     "国际服任务normal3倍#20": [
       "6309"
     ],
     "国际服特别依赖3倍#19": [
       "6308"
     ],
+    "国际服大决战binah(field)#2": [
+      "6306"
+    ],
+    "学生生日日历-2026年12月": [
+      "6329"
+    ],
     "老师经验2倍集中通知#33": [
       "6314"
+    ],
+    "国际服老师经验2倍#61": [
+      "6307"
     ],
     "【无限制决战:赛特之怒•特殊装甲】#7": [
       "6282"
@@ -130455,6 +130499,9 @@
     "国际服违规账号封禁#76": [
       "6310"
     ],
+    "国际服抽卡机制更改": [
+      "6376"
+    ],
     "国际服活动复刻「pandemichazard:miraculouspancake」": [
       "6303"
     ],
@@ -130513,7 +130560,13 @@
     "特別依頼2倍#72": [
       "6172"
     ],
-    "国际服卡池「regardlessofwhati'mwearing,i'mme.」&「i'llprovideyouwiththemostrationalapproachtoeveryissue.」": [
+    "国际服任务normal3倍#18": [
+      "6252"
+    ],
+    "国际服特别依赖3倍#17": [
+      "6251"
+    ],
+    "国际服卡池复刻「regardlessofwhati'mwearing,i'mme.」&「i'llprovideyouwiththemostrationalapproachtoeveryissue.」": [
       "6249"
     ],
     "国际服卡池「ibuki'ssettingsail,sensei!」": [
@@ -130525,7 +130578,7 @@
     "组合月卡内容焕新": [
       "6304"
     ],
-    "国际服总力战hieronymus(urban)#7": [
+    "国际服总力战hieronymus(urban)#5": [
       "6246"
     ],
     "国际服arcie小编阿罗娜海盗装换装回#42": [
@@ -130533,9 +130586,6 @@
     ],
     "国际服迷你剧情更新「ibukirunawayincident」": [
       "6361"
-    ],
-    "国际服总力战hieronymus(urban)#8": [
-      "6301"
     ],
     "国际服网页活动「pandemoniumuponthewaves」": [
       "6292"
@@ -130549,17 +130599,14 @@
     "国际服特别依赖3倍#18": [
       "6289"
     ],
-    "国际服任务normal3倍#18": [
-      "6252"
-    ],
-    "国际服特别依赖3倍#17": [
-      "6251"
-    ],
     "国际服老师经验2倍#59": [
       "6250"
     ],
     "学院交流会2倍#33": [
       "6221"
+    ],
+    "国际服网页活动「specialmissionevent!」s2": [
+      "6375"
     ],
     "例行维护#70": [
       "6263"
@@ -130642,11 +130689,11 @@
     "国际服5周年庆典学生选择券礼物": [
       "6244"
     ],
-    "国际服活动「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」事前登录奖励": [
-      "6242"
-    ],
     "国际服活动「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」": [
       "6241"
+    ],
+    "国际服诗乃的战斗通行证s3": [
+      "6374"
     ],
     "国际服网页活动「myoffice」特别活动任务「setsail!pandemoniumship:chairmakoto'sluxsummergetaway!」": [
       "6363"
@@ -130656,6 +130703,9 @@
     ],
     "国际服5.5fes免费200抽": [
       "6358"
+    ],
+    "国际服5周年纪念预注册活动礼物": [
+      "6242"
     ],
     "国际服主线第2部vol1.第一章&第二章更新": [
       "6235"
@@ -130699,6 +130749,12 @@
     "任务normal2倍#62": [
       "6169"
     ],
+    "国际服任务hard2倍#51": [
+      "6213"
+    ],
+    "国际服任务normal2倍#53": [
+      "6212"
+    ],
     "国际服卡池复刻「oho...sensei'sgoingtowanttoplayhooky...」&「breakingnews!」&「i'dliketotryandimprove...asalifeguard.」": [
       "6211"
     ],
@@ -130720,12 +130776,6 @@
     ],
     "国际服活动「balancingschale'sbookswiththegeneralstudentcouncil」#19": [
       "6230"
-    ],
-    "国际服任务hard2倍#51": [
-      "6213"
-    ],
-    "国际服任务normal2倍#53": [
-      "6212"
     ],
     "学生生日日历-2026年11月": [
       "6216"
@@ -131508,7 +131558,7 @@
     "奥德赛海洋学院登场告知pv公开": [
       "5934"
     ],
-    "国际服arcie小编阿罗娜fox小队作战服换装回#38": [
+    "国际服arcie小编阿罗娜fox小队作战服换装回&akugakikoa联动回#38": [
       "5967"
     ],
     "【百花缭乱篇】第2章part1(01~15话)更新": [
@@ -136958,7 +137008,7 @@
     "任务normal2倍#48": [
       "4033"
     ],
-    "国际服总力战hieronymus(urbanwarfare)#6": [
+    "国际服总力战hieronymus(urbanwarfare)#4": [
       "4005"
     ],
     "黑馆晴奈(体操服)": [

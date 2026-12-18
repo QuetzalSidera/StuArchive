@@ -6,9 +6,9 @@
     "type_num": {
       "AlliedOperation": 14,
       "BigRaid": 105,
-      "ContentImprovements": 453,
+      "ContentImprovements": 454,
       "Double": 1039,
-      "Event": 559,
+      "Event": 560,
       "Gacha": 886,
       "Live": 94,
       "MainStory": 138,
@@ -17,11 +17,33 @@
       "Other": 759,
       "OtherStory": 77,
       "OutsideGames": 943,
-      "Raid": 266,
+      "Raid": 265,
       "Trivia": 29,
-      "WebEvent": 137
+      "WebEvent": 138
     },
     "timeline": [
+      {
+        "id": 782,
+        "line_type": "JP",
+        "title": "停止关联推特账号",
+        "image": "https://static.kivo.wiki/images/timeline/PYqk5EVxnB0wyzD1kmu5EpT0jxJCrtuV.gif",
+        "body_summary": "【重要なお知らせ】 9/27(水)メンテナンス後、「ブルーアーカイブ」アカウントと「Twitter」アカウントとの新規連携を終了させていただきます。 当分の間は連携済み「Twitter」アカウントでの",
+        "type": "Other",
+        "url": "twitter.com/Blue_ArchiveJP/status/1703968377709195621",
+        "start_time": 1695812400,
+        "end_time": 1695812400
+      },
+      {
+        "id": 1539,
+        "line_type": "Globle",
+        "title": "国际服炸服15",
+        "image": "",
+        "body_summary": "[9/27 Temporary Maintenance Notice] There is temporary maintenance scheduled today on 9/27 (Wed). Pl",
+        "type": "Maintenance",
+        "url": "twitter.com/EN_BlueArchive/status/1706937516325273935",
+        "start_time": 1695801635,
+        "end_time": 1695808835
+      },
       {
         "id": 790,
         "line_type": "JP",
@@ -109,33 +131,11 @@
         "url": "twitter.com/EN_BlueArchive/status/1705503518600188095",
         "start_time": 1695718845,
         "end_time": 1696903185
-      },
-      {
-        "id": 1533,
-        "line_type": "Globle",
-        "title": "国际服卡池复刻「Now, I'll be escorting you, Sensei」",
-        "image": "https://static.kivo.wiki/images/timeline/7pPKyAhdeTxRHUIGg6kzyoh0NoGG8Ru1.jpg",
-        "body_summary": "[Unique Rerun Pick-Up Recruitment Preview] A Unique Rerun Pick-Up Recruitment will begin on 9/26 (Tu",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1705499745098027466",
-        "start_time": 1695718845,
-        "end_time": 1696903185
-      },
-      {
-        "id": 1532,
-        "line_type": "Globle",
-        "title": "国际服卡池「I—I'm sorry. Someone like me... shouldn't be wearing something so pretty...」",
-        "image": "https://static.kivo.wiki/images/timeline/gjEEl9TNYRkMRJ8dOSlgC0HGtj8BRa7d.jpg",
-        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 9/26 (Tue)! Pick-Up Student: 3",
-        "type": "Gacha",
-        "url": "twitter.com/EN_BlueArchive/status/1705495969469747204",
-        "start_time": 1695718845,
-        "end_time": 1696903185
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797550741,
+  "time": 1797637384,
   "version": "v1.0.0-beta.44"
 }
