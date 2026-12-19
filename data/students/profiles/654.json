@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0.0",
+  "profile_type": "student",
+  "generated_at": "2026-12-19T20:53:53Z",
+  "id": 654,
+  "display_name": "真壁 麻美",
+  "names": {
+    "default": "真壁 麻美",
+    "cn": null,
+    "jp": "真壁 マミ",
+    "en": "Makabe Mami",
+    "kr": null,
+    "zh_tw": null,
+    "family_name": "真壁",
+    "given_name": "麻美",
+    "family_name_cn": "",
+    "given_name_cn": "",
+    "family_name_jp": "真壁",
+    "given_name_jp": "マミ",
+    "family_name_en": "Makabe",
+    "given_name_en": "Mami",
+    "family_name_kr": "",
+    "given_name_kr": "",
+    "family_name_zh_tw": "",
+    "given_name_zh_tw": ""
+  },
+  "skin": {
+    "default": "",
+    "cn": "",
+    "jp": "",
+    "zh_tw": "",
+    "skins": [
+      {
+        "id": 654,
+        "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+        "skin": "",
+        "skin_cn": ""
+      }
+    ]
+  },
+  "intro": {
+    "default": "",
+    "cn": "",
+    "momo_talk_signature": "",
+    "more": ""
+  },
+  "profile": {
+    "age": 1,
+    "grade": "",
+    "height": 1,
+    "birthday": null,
+    "hobby": "",
+    "designer": "",
+    "illustrator": "",
+    "character_voice": "宮松芽叶",
+    "character_voice_cn": "",
+    "nick_name": "",
+    "body_shape": "Medium"
+  },
+  "affiliation": {
+    "school": {
+      "id": 2,
+      "name": "圣三一综合学园",
+      "name_cn": "崔尼蒂综合学院",
+      "logo": "https://static.kivo.wiki/images/school/logo/%E5%9C%A3%E4%B8%89%E4%B8%80%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD_logo.png",
+      "preview_image": "https://static.kivo.wiki/images/school/preview/%E5%9C%A3%E4%B8%89%E4%B8%80%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD_preview.png",
+      "detail_path": "schools/2.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/schools/2.json"
+    },
+    "main_relation": {
+      "id": 0
+    },
+    "relations": []
+  },
+  "implementation": {
+    "jp": {
+      "installed": true,
+      "release_date": "2026-12-23"
+    },
+    "global": {
+      "installed": false,
+      "release_date": null
+    },
+    "cn": {
+      "installed": false,
+      "release_date": null
+    },
+    "is_npc": false,
+    "show_list": true,
+    "special_appearance": true
+  },
+  "assets": {
+    "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+    "sd_model_image": "",
+    "recollection_lobby_image": "",
+    "voice_play_icon": "",
+    "voice_pause_icon": "",
+    "spine_ids": [],
+    "model_ids": []
+  },
+  "combat": {
+    "character_id": 0,
+    "dev_name": "",
+    "weapon_type": "MG",
+    "role": "Dealer",
+    "combat_style": "default",
+    "battlefield_position": "SPECIAL",
+    "team_position": "BACK",
+    "attack_attribute": "Vibration",
+    "defensive_attributes": "Heavy",
+    "rarity": 3,
+    "limited": false,
+    "is_groupc_control": false,
+    "adaptability": {
+      "outdoor": "",
+      "indoor": "",
+      "street": ""
+    },
+    "basic": [
+      {
+        "max_hp": 0,
+        "attack": 0,
+        "defense": 0,
+        "healing": 0,
+        "accuracy": 0,
+        "evasion": 0,
+        "crit": 0,
+        "crit_res": 0,
+        "crit_dmg": 0,
+        "crit_dmg_res": 0,
+        "stability": 0,
+        "range": 0,
+        "cc_power": 0,
+        "cc_res": 0,
+        "recovery_boost": 0,
+        "mag_count": 0
+      }
+    ],
+    "skills": {
+      "ex_skill": [
+        {
+          "icon": "https://static.kivo.wiki/images/students/%20%E9%BA%BB%E7%BE%8E/original/skill_icon/EOGG8mUHxhExnyYIm4gkxT2SMVD9l3Av.png",
+          "title": "哈？要干架吗？",
+          "title_cn": "",
+          "preview": "https://static.kivo.wiki/videos/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/skill_preview/4ph0Fn0CHG88fmO3DBY9rnQIMnq1e2L4.mp4",
+          "max_level": 5,
+          "link_student_id": 0,
+          "is_passive_skill": false,
+          "derived_skills": [],
+          "info": [
+            {
+              "cost": 6,
+              "describe": "对1名敌人造成攻击力X的伤害"
+            }
+          ]
+        }
+      ],
+      "passive_skill": [
+        {
+          "icon": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/skill_icon/OSSFdgZdZblW9ESeFtncVLUzXngRJ4y4.png",
+          "title": "要好好打扫啊",
+          "title_cn": "",
+          "preview": "",
+          "max_level": 10,
+          "link_student_id": 0,
+          "is_passive_skill": true,
+          "derived_skills": [],
+          "info": [
+            {
+              "cost": 0,
+              "describe": "每X秒，<br>使我方SPECIAL（支援）学生的攻击力增加（持续X秒）"
+            }
+          ]
+        },
+        {
+          "icon": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/skill_icon/Hph7GmbAxpMwbeCTcXn1s8CCWmsc6Kqq.png",
+          "title": "真壁麻美流",
+          "title_cn": "",
+          "preview": "",
+          "max_level": 10,
+          "link_student_id": 0,
+          "is_passive_skill": true,
+          "derived_skills": [],
+          "info": [
+            {
+              "cost": 0,
+              "describe": "攻击力增加"
+            }
+          ]
+        },
+        {
+          "icon": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/skill_icon/un5z9ns4pvtyiP09Ub8hEgEX7OMHGIpx.png",
+          "title": "严禁浪费",
+          "title_cn": "",
+          "preview": "",
+          "max_level": 10,
+          "link_student_id": 0,
+          "is_passive_skill": true,
+          "derived_skills": [],
+          "info": [
+            {
+              "cost": 0,
+              "describe": "使我方的暴击伤害增加"
+            }
+          ]
+        }
+      ]
+    },
+    "weapon": {
+      "icon": "",
+      "name": "",
+      "name_cn": "",
+      "description": "",
+      "description_cn": "",
+      "info": [],
+      "skill": []
+    },
+    "equipment": [],
+    "favorite_equipment": {
+      "id": 0
+    },
+    "cultivate_materials": []
+  },
+  "preferences": {
+    "gifts": [],
+    "furniture": []
+  },
+  "media": {
+    "gallery": [
+      {
+        "title": "",
+        "images": []
+      }
+    ],
+    "voice": [],
+    "voice_cn": [],
+    "voice_kr": []
+  },
+  "source": {
+    "detail_path": "students/654.json",
+    "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json",
+    "upstream_time": 1797713472,
+    "updated_at": 1797685596,
+    "created_at": 1797677770
+  }
+}

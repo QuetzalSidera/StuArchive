@@ -1,0 +1,204 @@
+{
+  "code": 2000,
+  "codename": "Koyuki",
+  "data": {
+    "id": 653,
+    "skin": "",
+    "skin_jp": "",
+    "skin_cn": "",
+    "skin_zh_tw": "",
+    "skin_list": [
+      {
+        "id": 653,
+        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+        "skin": "",
+        "skin_cn": ""
+      }
+    ],
+    "family_name": "肥田",
+    "given_name": "育美",
+    "family_name_jp": "肥田",
+    "given_name_jp": "イクミ",
+    "family_name_kr": "",
+    "given_name_kr": "",
+    "family_name_en": "Hida",
+    "given_name_en": "Ikumi",
+    "family_name_zh_tw": "",
+    "given_name_zh_tw": "",
+    "family_name_cn": "",
+    "given_name_cn": "",
+    "nick_name": "",
+    "introduction": "",
+    "introduction_cn": "",
+    "momo_talk_signature": "",
+    "main_relation": 0,
+    "relation": null,
+    "age": 1,
+    "grade": "",
+    "height": 1,
+    "birthday": null,
+    "hobby": "",
+    "designer": "",
+    "illustrator": "",
+    "character_voice": "山根綺",
+    "character_voice_cn": "",
+    "release_date": "2026-12-23",
+    "release_date_cn": null,
+    "release_date_global": null,
+    "sd_model_image": "",
+    "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+    "school": 2,
+    "weapon_type": "",
+    "is_install": true,
+    "is_install_cn": false,
+    "is_install_global": false,
+    "is_npc": false,
+    "show_list": true,
+    "body_shape": "Large",
+    "special_appearance": true,
+    "more": "",
+    "recollection_lobby_image": "",
+    "spine": [],
+    "model": [],
+    "voice_play_icon": "",
+    "voice_pause_icon": "",
+    "voice": [],
+    "voice_cn": [],
+    "voice_kr": [],
+    "gallery": [],
+    "gift_data": null,
+    "furniture": null,
+    "character_datas": [
+      {
+        "character_id": 0,
+        "dev_name": "",
+        "combat_style": "default",
+        "type": "Tank",
+        "attack_attribute": "Vibration",
+        "defensive_attributes": "Special",
+        "is_groupc_control": false,
+        "team_position": "FRONT",
+        "battlefield_position": "STRIKER",
+        "rarity": 3,
+        "limited": false,
+        "outdoor_adaptability": "",
+        "indoor_adaptability": "",
+        "street_adaptability": "",
+        "equipment": null,
+        "cultivate_material": [],
+        "favorite_equipment": 0,
+        "skill": {
+          "ex_skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/skill_icon/MRrVgmGNrtFfLXNebY7Uz3D189xIk8YF.png",
+              "title": "您觉得如何呢？",
+              "title_cn": "",
+              "preview": "https://static.kivo.wiki/videos/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/skill_preview/yKsL7v0i8LhyjmX4yE6IV6UWaF56GLIJ.mp4",
+              "max_level": 5,
+              "link_student_id": 0,
+              "is_passive_skill": false,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 4,
+                  "describe": "防御贯穿值增加X， <br>基础熟练度增加X，<br>攻击速度增加（持续X秒）"
+                }
+              ]
+            }
+          ],
+          "passive_skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/skill_icon/ikpNGa7vkH0bRkulpEaAMvLHL3bYvmLu.png",
+              "title": "Mr.尼柯莱，拜托您了♪",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续X秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加X（持续X秒）"
+                }
+              ]
+            },
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/skill_icon/9kIoCijrEzBUpNlc6UZU1d4UMNfHYAmw.png",
+              "title": "茁壮成长",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 1,
+                  "describe": "防御力增加X"
+                }
+              ]
+            },
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/skill_icon/3DAmIdKvlBXjx3M7ZGkkVOPI7hFzT4GT.png",
+              "title": "子弹，可是暴力的种子哦",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 1,
+                  "describe": "攻击时，一定概率令敌人防御力减少X<br>（持续X秒）（冷却时间X秒）<br> 若目标为超大型，则使其防御力进一步减少X"
+                }
+              ]
+            }
+          ]
+        },
+        "basic": [
+          {
+            "max_hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "healing": 0,
+            "accuracy": 0,
+            "evasion": 0,
+            "crit": 0,
+            "crit_res": 0,
+            "crit_dmg": 0,
+            "crit_dmg_res": 0,
+            "stability": 0,
+            "range": 0,
+            "cc_power": 0,
+            "cc_res": 0,
+            "recovery_boost": 0,
+            "mag_count": 0
+          }
+        ],
+        "weapons": {
+          "icon": "",
+          "name": "",
+          "name_cn": "",
+          "description": "",
+          "description_cn": "",
+          "info": [],
+          "skill": []
+        }
+      }
+    ],
+    "source": [],
+    "contributor": [],
+    "info_declare_uuid": "9c77f84a-ed3e-46f2-935b-49c9356fea2a",
+    "skill_declare_uuid": "821b2352-8039-441f-af17-a1a9055407ee",
+    "supplementary_uuid": "cc604fac-b98e-47bb-bb09-15a56082d44f",
+    "supplementary_declare_uuid": "b31bc515-8dc8-4b8a-8bb7-3fdd51e8ef15",
+    "created_at": 1797677185,
+    "updated_at": 1797686830
+  },
+  "message": "OK",
+  "success": true,
+  "time": 1797713470,
+  "version": "v1.0.0-beta.44"
+}

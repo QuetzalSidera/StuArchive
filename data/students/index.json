@@ -7,13 +7,13 @@
     "api_path": "/data/students/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/students/"
   },
-  "generated_at": "2026-12-18T21:36:54Z",
+  "generated_at": "2026-12-19T20:53:53Z",
   "list_key": "students",
   "id_key": "id",
   "max_page": 52,
   "synced_pages": 52,
-  "total_items": 518,
-  "details_synced": 518,
+  "total_items": 520,
+  "details_synced": 520,
   "details_enabled": true,
   "items": [
     {
@@ -961,6 +961,22 @@
       "main_relation": 10
     },
     {
+      "id": 653,
+      "skin": "",
+      "skin_jp": "",
+      "skin_cn": "",
+      "skin_zh_tw": "",
+      "family_name": "肥田",
+      "given_name": "育美",
+      "family_name_jp": "肥田",
+      "given_name_jp": "イクミ",
+      "family_name_cn": "",
+      "given_name_cn": "",
+      "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+      "school": 2,
+      "main_relation": 0
+    },
+    {
       "id": 92,
       "skin": "",
       "skin_jp": "",
@@ -1167,6 +1183,22 @@
       "avatar": "https://static.kivo.wiki/images/students/%E5%89%91%E5%85%88%20%E9%B9%A4%E5%9F%8E/%E6%B3%B3%E8%A3%85/avatar.png",
       "school": 2,
       "main_relation": 8
+    },
+    {
+      "id": 654,
+      "skin": "",
+      "skin_jp": "",
+      "skin_cn": "",
+      "skin_zh_tw": "",
+      "family_name": "真壁",
+      "given_name": "麻美",
+      "family_name_jp": "真壁",
+      "given_name_jp": "マミ",
+      "family_name_cn": "",
+      "given_name_cn": "",
+      "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+      "school": 2,
+      "main_relation": 0
     },
     {
       "id": 39,
@@ -5180,7 +5212,7 @@
       "given_name_jp": "レナ",
       "family_name_cn": "",
       "given_name_cn": "",
-      "avatar": "https://static.kivo.wiki/images/students/%E8%A1%A3%E6%96%90%20%E8%8E%B1%E5%A8%9C/original/rena.png",
+      "avatar": "https://static.kivo.wiki/images/students/%E8%A1%A3%E6%96%90%20%E8%8E%B1%E5%A8%9C/original/Student_Portrait_CH0305_Collection.png",
       "school": 14,
       "main_relation": 140
     },
@@ -8668,7 +8700,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/?page=52",
       "path": "students/pages/52.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/pages/52.json",
-      "item_count": 8
+      "item_count": 10
     }
   ],
   "details": [
@@ -9027,6 +9059,12 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/500.json"
     },
     {
+      "id": 653,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/653",
+      "path": "students/653.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/653.json"
+    },
+    {
       "id": 92,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/92",
       "path": "students/92.json",
@@ -9103,6 +9141,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/269",
       "path": "students/269.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/269.json"
+    },
+    {
+      "id": 654,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/654",
+      "path": "students/654.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json"
     },
     {
       "id": 39,
@@ -11784,9 +11828,9 @@
   "lookup": {
     "path": "students/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/lookup.json",
-    "alias_count": 5863,
-    "normalized_alias_count": 4024,
-    "total_items": 518
+    "alias_count": 5875,
+    "normalized_alias_count": 4032,
+    "total_items": 520
   },
   "profiles": [
     {
@@ -14235,6 +14279,16 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/652.json"
     },
     {
+      "id": 653,
+      "path": "students/profiles/653.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/653.json"
+    },
+    {
+      "id": 654,
+      "path": "students/profiles/654.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/654.json"
+    },
+    {
       "id": 66,
       "path": "students/profiles/66.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/66.json"
@@ -14423,6 +14477,6 @@
   "profile_index": {
     "path": "students/profiles/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/index.json",
-    "total_items": 526
+    "total_items": 528
   }
 }
