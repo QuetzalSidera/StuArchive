@@ -5,6 +5,232 @@
     "max_page": 12,
     "walkthrough": [
       {
+        "id": 27,
+        "user": {
+          "id": 9427,
+          "user_name": "hoshinotyannkawai",
+          "introduction": "国际服摆烂sensei之一，鸡窝的学生们我都一样的爱口牙",
+          "avatar": "https://static.kivo.wiki/images/avatar/7p0tbqunl0XcnkCaWxz8tdo5HgrjeGZK.png"
+        },
+        "title": "EX格里高利摆烂打法",
+        "server": "Global",
+        "game_mode": "Raid",
+        "enemy_defensive_attributes": "Light",
+        "level_terrain": "Indoor",
+        "introduce_summary": "中高练度角色摆烂打法，由春遥香和水泉奈施加debuff，小春回血，水叔增伤，阿鲁补伤，以及最重要的，💥💥💥工头爆炸💥💥💥工头练度够高，基本上七费EX能炸三四十管血（按攻略来的话），暴击能炸50多管，E",
+        "team": [
+          {
+            "student": [
+              {
+                "student_id": 157,
+                "level": 85,
+                "star_level": 5,
+                "weapon_level": 30,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  4,
+                  4
+                ],
+                "equipment_level": [
+                  4,
+                  4,
+                  4
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 42,
+                "level": 85,
+                "star_level": 5,
+                "weapon_level": 30,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  4,
+                  4,
+                  10
+                ],
+                "equipment_level": [
+                  4,
+                  4,
+                  4
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 112,
+                "level": 85,
+                "star_level": 5,
+                "weapon_level": 30,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  5,
+                  5,
+                  5
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 46,
+                "level": 85,
+                "star_level": 3,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  3,
+                  4,
+                  4,
+                  4
+                ],
+                "equipment_level": [
+                  4,
+                  4,
+                  4
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 124,
+                "level": 85,
+                "star_level": 3,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  3,
+                  4,
+                  4,
+                  10
+                ],
+                "equipment_level": [
+                  4,
+                  4,
+                  4
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 166,
+                "level": 85,
+                "star_level": 5,
+                "weapon_level": 30,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  5,
+                  5,
+                  4
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [
+              42,
+              46,
+              124
+            ],
+            "timeline": [
+              {
+                "timing": "开局第一个5费",
+                "operate": "水叔开大",
+                "remark": "水叔开大不仅仅是增加攻击力，还能增加cost回复速率"
+              },
+              {
+                "timing": "格里高利状态条为1，6费",
+                "operate": "水泉奈，春遥香开大（注意丢格里高利身上）",
+                "remark": "有时候格里高利状态条可能会上下波动。Don worry，他状态条一定会波动到一，在那个时候丢技能就行嘞"
+              },
+              {
+                "timing": "格里高利状态条4/5 7费",
+                "operate": "工头出击!（注意七费时再释放）",
+                "remark": "労働者の権益のために、芸術は爆発である!"
+              },
+              {
+                "timing": "4费",
+                "operate": "阿鲁补伤",
+                "remark": "千万别拖，前一个步骤放完之后马上放这个步骤"
+              },
+              {
+                "timing": "小春血量低于70％",
+                "operate": "小春丢技能自奶",
+                "remark": "相信我，如果不奶，你的小春挺不过唱诗班几口口水"
+              },
+              {
+                "timing": "格里高利进入二阶段一回合 水叔技能消失",
+                "operate": "再一次释放水大叔技能",
+                "remark": "保证续航"
+              },
+              {
+                "timing": "格里高利状态条低于四，费用结余较多",
+                "operate": "重复二轴，但不需要完全重复二轴，使用技能保证格里高利技能状态条高于四低于六即可（保持绿色）",
+                "remark": ""
+              },
+              {
+                "timing": "格里高利状态条上方小图标不闪烁 七费",
+                "operate": "工头启动!（EX范围笼罩唱诗班）",
+                "remark": "労働者の権益のために、芸術は爆発である!"
+              },
+              {
+                "timing": "格里高利上方状态条小图标不闪烁 4费",
+                "operate": "阿露开大",
+                "remark": "阿露补伤害，所以可以的话尽量挑在工头技能释放后一起释放，这样可以保证伤害完全吃满"
+              },
+              {
+                "timing": "小春残血（一般不会）或水叔技能消失",
+                "operate": "补血或是续水叔技能",
+                "remark": "小春残血证明工头技能没完全罩住，下次记得罩住"
+              },
+              {
+                "timing": "进入二阶段第二回合",
+                "operate": "重复二阶段一回合打法",
+                "remark": "认真打的话到这里的最后阶段（剩余一分钟）就结束了"
+              },
+              {
+                "timing": "进入三阶段",
+                "operate": "把速度调调成一倍速，保证水叔技能存在，格里高利状态条4/5后，阿鲁工头EX轮流放（能炸多少炸多少），期间使用低费技能过牌",
+                "remark": "结束"
+              }
+            ]
+          }
+        ],
+        "reference_score": 151578291,
+        "is_favorite": false,
+        "state": 0,
+        "favorite_num": 1,
+        "created_at": 1704805748,
+        "updated_at": 1747906681
+      },
+      {
         "id": 26,
         "user": {
           "id": 9438,
@@ -3240,176 +3466,11 @@
         "favorite_num": 0,
         "created_at": 1704492665,
         "updated_at": 1747906681
-      },
-      {
-        "id": 14,
-        "user": {
-          "id": 23,
-          "user_name": "Yukikumo",
-          "introduction": "真不是猪蹄别拳了",
-          "avatar": "https://static.kivo.wiki/images/avatar/LiazR5WPiziqqpnlxhHKERkxCpF1eTig.png"
-        },
-        "title": "格里高利（葛利果）INS阿露团长高练摆烂一刀",
-        "server": "Global",
-        "game_mode": "Raid",
-        "enemy_defensive_attributes": "Light",
-        "level_terrain": "Indoor",
-        "introduce_summary": "",
-        "team": [
-          {
-            "student": [
-              {
-                "student_id": 42,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 40,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 112,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 50,
-                "favorability": 20,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 157,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 40,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 129,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 40,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 39,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 40,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 62,
-                "level": 85,
-                "star_level": 5,
-                "weapon_level": 40,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  8,
-                  8,
-                  8
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              }
-            ],
-            "initial_skills": [
-              42,
-              157,
-              129
-            ],
-            "timeline": []
-          }
-        ],
-        "reference_score": 27515391,
-        "is_favorite": false,
-        "state": 0,
-        "favorite_num": 1,
-        "created_at": 1704468840,
-        "updated_at": 1747906681
       }
     ]
   },
   "message": "请求成功",
   "success": true,
-  "time": 1797721617,
+  "time": 1797809578,
   "version": "v1.0.0-beta.44"
 }

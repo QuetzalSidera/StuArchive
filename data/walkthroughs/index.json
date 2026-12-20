@@ -7,15 +7,176 @@
     "api_path": "/walkthroughs/",
     "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/"
   },
-  "generated_at": "2026-12-19T20:53:53Z",
+  "generated_at": "2026-12-20T21:07:04Z",
   "list_key": "walkthrough",
   "id_key": "id",
   "max_page": 12,
   "synced_pages": 12,
-  "total_items": 112,
-  "details_synced": 112,
+  "total_items": 113,
+  "details_synced": 113,
   "details_enabled": true,
   "items": [
+    {
+      "id": 150,
+      "user": {
+        "id": 29664,
+        "user_name": "520mikahina",
+        "introduction": "与你的日常，便是奇迹",
+        "avatar": "https://static.kivo.wiki/images/avatar/29664/X8iesQ2pAmWtBe1WIabDef4qlOe4perX.png"
+      },
+      "title": "耶索德平民配队",
+      "server": "China",
+      "game_mode": "Raid",
+      "enemy_defensive_attributes": "Elastic",
+      "level_terrain": "Street",
+      "introduce_summary": "一阶段（打柱子） 莉音给水花（正），打蓝→红两个柱子，水未开大，水圣娅水渚（反），蓝→红→蓝三个柱子。 正常打。 重复第一步。 二阶段（打手） 莉音给水花（正），打右两柱（水花需开大两次） 水圣娅，水",
+      "team": [
+        {
+          "student": [
+            {
+              "student_id": 300,
+              "level": 90,
+              "star_level": 4,
+              "weapon_level": 0,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                7,
+                7,
+                7
+              ],
+              "equipment_level": [
+                6,
+                6,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 545,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 3,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                10,
+                10,
+                10
+              ],
+              "equipment_level": [
+                10,
+                10,
+                9
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 157,
+              "level": 90,
+              "star_level": 4,
+              "weapon_level": 0,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                7,
+                7,
+                7
+              ],
+              "equipment_level": [
+                6,
+                6,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 543,
+              "level": 90,
+              "star_level": 4,
+              "weapon_level": 0,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                7,
+                7,
+                7
+              ],
+              "equipment_level": [
+                6,
+                6,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 133,
+              "level": 90,
+              "star_level": 4,
+              "weapon_level": 0,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                7,
+                7,
+                7
+              ],
+              "equipment_level": [
+                6,
+                6,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            },
+            {
+              "student_id": 544,
+              "level": 90,
+              "star_level": 4,
+              "weapon_level": 0,
+              "favorability": 15,
+              "skill_level": [
+                5,
+                7,
+                7,
+                7
+              ],
+              "equipment_level": [
+                6,
+                6,
+                6
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            }
+          ],
+          "initial_skills": [],
+          "timeline": []
+        }
+      ],
+      "reference_score": 15500000,
+      "is_favorite": false,
+      "state": 1,
+      "favorite_num": 0,
+      "created_at": 1797757747,
+      "updated_at": 1797758423
+    },
     {
       "id": 149,
       "user": {
@@ -29259,10 +29420,16 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/?page=12",
       "path": "walkthroughs/pages/12.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/pages/12.json",
-      "item_count": 2
+      "item_count": 3
     }
   ],
   "details": [
+    {
+      "id": 150,
+      "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/150",
+      "path": "walkthroughs/150.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/150.json"
+    },
     {
       "id": 149,
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/149",
@@ -29939,8 +30106,8 @@
   "lookup": {
     "path": "walkthroughs/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/lookup.json",
-    "alias_count": 112,
-    "normalized_alias_count": 112,
-    "total_items": 112
+    "alias_count": 113,
+    "normalized_alias_count": 113,
+    "total_items": 113
   }
 }

@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "relations",
   "description": "Character relation and faction records.",
-  "generated_at": "2026-12-19T20:53:53Z",
+  "generated_at": "2026-12-20T21:07:04Z",
   "id_key": "id",
   "source_index": {
     "path": "relations/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 157,
-  "alias_count": 209,
-  "normalized_alias_count": 209,
+  "total_items": 158,
+  "alias_count": 210,
+  "normalized_alias_count": 210,
   "by_id": {
     "1": {
       "id": 1,
@@ -2210,6 +2210,20 @@
       },
       "detail_path": "relations/159.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/159.json"
+    },
+    "161": {
+      "id": 161,
+      "source_path": "relations/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/index.json",
+      "item": {
+        "id": 161,
+        "name": "园艺部",
+        "name_cn": "",
+        "image": "https://static.kivo.wiki/images/relation/lonBIh06PsvhR20WvZfj1H44EANdm9PC.png",
+        "description": ""
+      },
+      "detail_path": "relations/161.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/161.json"
     }
   },
   "by_alias": {
@@ -2840,6 +2854,9 @@
     ],
     "183号特别班": [
       "159"
+    ],
+    "园艺部": [
+      "161"
     ]
   },
   "by_normalized_alias": {
@@ -3470,6 +3487,9 @@
     ],
     "183号特别班": [
       "159"
+    ],
+    "园艺部": [
+      "161"
     ]
   }
 }

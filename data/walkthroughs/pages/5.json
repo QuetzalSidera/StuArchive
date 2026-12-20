@@ -5,6 +5,101 @@
     "max_page": 12,
     "walkthrough": [
       {
+        "id": 93,
+        "user": {
+          "id": 17913,
+          "user_name": "Nod6EPDB",
+          "introduction": "In the name of Kane!（走错片场）",
+          "avatar": "https://static.kivo.wiki/images/avatar/17913/JIKCxYWXRl3GuVF4frrNyEM2C67pzhqs.png"
+        },
+        "title": "棒球活动 挑战3 逃课打法",
+        "server": "Global",
+        "game_mode": "Event",
+        "enemy_defensive_attributes": "Light",
+        "level_terrain": "Street",
+        "introduce_summary": "说明一下这个队形： 首先突击人员 只能 有一名 并且在二号位（从左往右） 而且射程必须是450 这里放未花是因为在所有射程450的生徒中她是闪避率最高的（练度不够闪避帮忙） 然后后排必须有一个 COS",
+        "team": [
+          {
+            "student": [
+              {
+                "student_id": 1,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 91,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              },
+              {
+                "student_id": 56,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 10,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [],
+            "timeline": []
+          }
+        ],
+        "reference_score": 73,
+        "is_favorite": false,
+        "state": 0,
+        "favorite_num": 1,
+        "created_at": 1756369164,
+        "updated_at": 1756372650
+      },
+      {
         "id": 92,
         "user": {
           "id": 17913,
@@ -2702,173 +2797,11 @@
         "favorite_num": 0,
         "created_at": 1743783953,
         "updated_at": 1747906681
-      },
-      {
-        "id": 80,
-        "user": {
-          "id": 15136,
-          "user_name": "Prime2",
-          "introduction": "这个人很神秘，什么也没写",
-          "avatar": "https://static.kivo.wiki/images/avatar/15136/TgPW4cVmiXrWuWaEZMpLtNpw0EgLn5Th.png"
-        },
-        "title": "3-24主教低配",
-        "server": "China",
-        "game_mode": "Missions",
-        "enemy_defensive_attributes": "Rainbow",
-        "level_terrain": "Indoor",
-        "introduce_summary": "低配过主教 神秘输出可以把满换成其他，前排要带奶妈，千世不建议换，要打群伤",
-        "team": [
-          {
-            "student": [
-              {
-                "student_id": 52,
-                "level": 45,
-                "star_level": 3,
-                "weapon_level": 0,
-                "favorability": 8,
-                "skill_level": [
-                  1,
-                  5,
-                  5,
-                  5
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3,
-                  0
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 84,
-                "level": 45,
-                "star_level": 2,
-                "weapon_level": 0,
-                "favorability": 5,
-                "skill_level": [
-                  2,
-                  2,
-                  2,
-                  2
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 214,
-                "level": 45,
-                "star_level": 3,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  2,
-                  3,
-                  3,
-                  3
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 109,
-                "level": 45,
-                "star_level": 3,
-                "weapon_level": 0,
-                "favorability": 6,
-                "skill_level": [
-                  2,
-                  2,
-                  2,
-                  2
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 91,
-                "level": 45,
-                "star_level": 2,
-                "weapon_level": 0,
-                "favorability": 5,
-                "skill_level": [
-                  2,
-                  2,
-                  2,
-                  2
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 98,
-                "level": 45,
-                "star_level": 2,
-                "weapon_level": 0,
-                "favorability": 5,
-                "skill_level": [
-                  2,
-                  3,
-                  3,
-                  3
-                ],
-                "equipment_level": [
-                  3,
-                  3,
-                  3
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              }
-            ],
-            "initial_skills": [],
-            "timeline": []
-          }
-        ],
-        "reference_score": 0,
-        "is_favorite": false,
-        "state": 0,
-        "favorite_num": 2,
-        "created_at": 1743320777,
-        "updated_at": 1747906681
       }
     ]
   },
   "message": "请求成功",
   "success": true,
-  "time": 1797721608,
+  "time": 1797809570,
   "version": "v1.0.0-beta.44"
 }

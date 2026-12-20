@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-19T20:53:53Z",
+  "generated_at": "2026-12-20T21:07:04Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6222,
-  "alias_count": 6211,
-  "normalized_alias_count": 6201,
+  "total_items": 6238,
+  "alias_count": 6227,
+  "normalized_alias_count": 6216,
   "by_id": {
     "6394": {
       "id": 6394,
@@ -355,6 +355,204 @@
       "detail_path": "timeline/6381.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6381.json"
     },
+    "6406": {
+      "id": 6406,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6406,
+        "line_type": "Globle",
+        "title": "国际服卡池「This is how the world ends.with a loud boom！」",
+        "image": "https://static.kivo.wiki/images/timeline/hGzDvDHqRwV9CLs6ifEQjcL4JFbut4q4.jpg",
+        "body_summary": "[Pick-Up Recruitment Preview] A New Pick-Up Recruitment will begin on 12/22 (Tue)! 💌Pick-Up Student:",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2133819553251762240",
+        "start_time": 1797918546,
+        "end_time": 1799128146
+      },
+      "detail_path": "timeline/6406.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6406.json"
+    },
+    "6405": {
+      "id": 6405,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6405,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「The main character appears at crucial times.」&「Hanekawa Hasumi,reporting in.」",
+        "image": "https://static.kivo.wiki/images/timeline/IYHrXEGCMifmH0w3IfYMgELLVczolAK4.jpg",
+        "body_summary": "[Unique Rerun Pick-Up Recruitment Preview] A Unique Rerun Pick-Up Recruitment will begin on 12/22 (T",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2133823327395258659",
+        "start_time": 1797918366,
+        "end_time": 1799127966
+      },
+      "detail_path": "timeline/6405.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6405.json"
+    },
+    "6404": {
+      "id": 6404,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6404,
+        "line_type": "Globle",
+        "title": "国际服卡池复刻「Target confirmed！ Max firepower!」&「Even without any instructions, I was hard at work, taking care of my lifeguard duties!」",
+        "image": "https://static.kivo.wiki/images/timeline/St81Aq82VFqMyVfpcfib3JtwcVbEIT3P.jpg",
+        "body_summary": "[Rerun Pick-Up Recruitment Preview] A Rerun Pick-Up Recruitment will begin on 12/22 (Tue)! 💌Pick-Up ",
+        "type": "Gacha",
+        "url": "x.com/EN_BlueArchive/status/2133827101635571899",
+        "start_time": 1797918236,
+        "end_time": 1799127836
+      },
+      "detail_path": "timeline/6404.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6404.json"
+    },
+    "6401": {
+      "id": 6401,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6401,
+        "line_type": "Globle",
+        "title": "国际服例行维护 #126",
+        "image": "https://static.kivo.wiki/images/timeline/ETGCzbkYzKJ8lIAiSIvEJTBS18pxfR9K.jpg",
+        "body_summary": "[12/22 Scheduled Maintenance Notice] Sensei, there is a scheduled maintenance on 12/22 (Tue). 🗓️Main",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/2133851010313712085",
+        "start_time": 1797917711,
+        "end_time": 1797917711
+      },
+      "detail_path": "timeline/6401.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6401.json"
+    },
+    "6400": {
+      "id": 6400,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6400,
+        "line_type": "Globle",
+        "title": "国际服活动复刻「Summer Sky's Promise」",
+        "image": "https://static.kivo.wiki/images/timeline/Fst78iyCnrB9IGTponLGTx988xnlTpHa.jpg",
+        "body_summary": "[Event Preview] Sensei, 'Summer Sky's Promise' event is coming back soon! If you missed it before, t",
+        "type": "Event",
+        "url": "x.com/EN_BlueArchive/status/2133808228089942211",
+        "start_time": 1797917446,
+        "end_time": 1799127046
+      },
+      "detail_path": "timeline/6400.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6400.json"
+    },
+    "6397": {
+      "id": 6397,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6397,
+        "line_type": "Globle",
+        "title": "国际服联合火力演习 #55",
+        "image": "https://static.kivo.wiki/images/timeline/QWS7Y4r2Y1Eqs4C75FTAg7MdmNFH08l3.jpg",
+        "body_summary": "[Joint Firing Drill Preview] The Joint Firing Drill (Shooting Drill) will start on 12/22 (Tue)! ➡️Of",
+        "type": "MiniBattle",
+        "url": "x.com/EN_BlueArchive/status/2133094786768736512",
+        "start_time": 1797916684,
+        "end_time": 1798521484
+      },
+      "detail_path": "timeline/6397.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6397.json"
+    },
+    "6410": {
+      "id": 6410,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6410,
+        "line_type": "JP",
+        "title": "「絆ダイアローグ vol.31」流媒体发行",
+        "image": "https://static.kivo.wiki/images/timeline/kRQu27tBtwgWyg7ZZrzbx2PHYlxt5Gd3.jpg",
+        "body_summary": "【配信開始】 先生！ 「絆ダイアローグシリーズ」第31弾、配信開始！ 修行部のツバキさん！ 曲名は「まどろみの極意」です。 ツバキさんらしいとてもゆったりとした楽曲で、寝る前に聞くのがピッタリです！ ",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2134306512222756959",
+        "start_time": 1797865583,
+        "end_time": 1797865583
+      },
+      "detail_path": "timeline/6410.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6410.json"
+    },
+    "6402": {
+      "id": 6402,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6402,
+        "line_type": "Globle",
+        "title": "国际服指名手配2倍 #52",
+        "image": "https://static.kivo.wiki/images/timeline/jTxwk16POKDZDQXUtsBDOVBCdjsaCC0v.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 12/21 (Mon), Bounty rewards will be doubled! Don't miss out ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2134181949375717872",
+        "start_time": 1797745114,
+        "end_time": 1797745114
+      },
+      "detail_path": "timeline/6402.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6402.json"
+    },
+    "6409": {
+      "id": 6409,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6409,
+        "line_type": "JP",
+        "title": "「絆ダイアローグ vol.30」流媒体发行",
+        "image": "https://static.kivo.wiki/images/timeline/AoH81aVDxmIbi9vqOfo0VZcwDNalbytp.jpg",
+        "body_summary": "【配信開始】 先生！ 「絆ダイアローグシリーズ」第30弾、配信開始！ ダイビング部のコトネさん！ 曲名は「CQ、きこえる？」です。 コトネさんのように穏やかな感じもありつつ、かっこよさも兼ね備えてる一",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2134305755708707306",
+        "start_time": 1797692711,
+        "end_time": 1797692711
+      },
+      "detail_path": "timeline/6409.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6409.json"
+    },
+    "6408": {
+      "id": 6408,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6408,
+        "line_type": "JP",
+        "title": "「青春あんさんぶる vol.21」流媒体发行",
+        "image": "https://static.kivo.wiki/images/timeline/20rH5jIwWrsFcE9UKbwH5XhzJgcdB4Ej.jpg",
+        "body_summary": "【配信開始】 先生！ 「青春あんさんぶるシリーズ」第21弾、ミレニアムサイエンススクール・セミナーの「未証明のアンサー」が配信開始！ ロックな楽曲ですが、普段のセミナーの皆さんの仲の良さがわかる一曲で",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2134304906001748175",
+        "start_time": 1797692629,
+        "end_time": 1797692629
+      },
+      "detail_path": "timeline/6408.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6408.json"
+    },
+    "6407": {
+      "id": 6407,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6407,
+        "line_type": "JP",
+        "title": "ASMR发售：妮可、名草",
+        "image": "https://static.kivo.wiki/images/timeline/G9rNZecG9BrpYNTGwa1zbNbgX7AWdDgN.jpg",
+        "body_summary": "【#ブルアカASMR】 「ブルーアーカイブ」のASMR作品第11弾がDLsiteにて販売開始されました！ ナグサさんは海で遊ぶ準備！ ニコさんは身の回りのお世話！ 体験版もあるので、是非お聞きください",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2134303864996384824",
+        "start_time": 1797692534,
+        "end_time": 1797692534
+      },
+      "detail_path": "timeline/6407.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6407.json"
+    },
     "6373": {
       "id": 6373,
       "source_path": "timeline/index.json",
@@ -372,6 +570,60 @@
       },
       "detail_path": "timeline/6373.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6373.json"
+    },
+    "6403": {
+      "id": 6403,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6403,
+        "line_type": "Globle",
+        "title": "国际服老师经验2倍 #63",
+        "image": "https://static.kivo.wiki/images/timeline/326qzfIXdrVuDASv0vaM1m3iIhcy0X75.jpg",
+        "body_summary": "[Double Account EXP Campaign Preview] The Double Account EXP event will start on 12/18 (Fri)! Don't ",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2133830877947785564",
+        "start_time": 1797658807,
+        "end_time": 1797831607
+      },
+      "detail_path": "timeline/6403.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6403.json"
+    },
+    "6398": {
+      "id": 6398,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6398,
+        "line_type": "Globle",
+        "title": "国际服任务Hard2倍 #52",
+        "image": "https://static.kivo.wiki/images/timeline/kFSrHERGAE7MEQ0Xs8z3OKCacc6wtnKt.jpg",
+        "body_summary": "[Double Drop Campaign Preview] The amount of rewards dropped in Missions (Hard) will be doubled. Don",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2133098551215284227",
+        "start_time": 1797620400,
+        "end_time": 1797706799
+      },
+      "detail_path": "timeline/6398.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6398.json"
+    },
+    "6399": {
+      "id": 6399,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6399,
+        "line_type": "Globle",
+        "title": "国际服频道10万订阅礼物",
+        "image": "https://static.kivo.wiki/images/timeline/wnGZsiF1ygJZeoV2SBONfVEeRKQekGoW.jpg",
+        "body_summary": "A joyful moment we've built together, Sensei, and now a special thank-you gift has arrived! 🎉 The Yo",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2133366571527459032",
+        "start_time": 1797469200,
+        "end_time": 1798124399
+      },
+      "detail_path": "timeline/6399.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6399.json"
     },
     "6347": {
       "id": 6347,
@@ -416,16 +668,34 @@
       "item": {
         "id": 6342,
         "line_type": "JP",
-        "title": "任务Hard2倍#60",
-        "image": "https://static.kivo.wiki/images/timeline/pfuQRIFk6AvXaEFwpM7DEhm19VzJ7LaX.png",
-        "body_summary": "▼「報酬ドロップ量2倍UPキャンペーン」開催",
+        "title": "任务hard2倍#60",
+        "image": "https://static.kivo.wiki/images/timeline/xSM5OcFjcZUMaqPYrW45aQsEgKhPkMHM.jpg",
+        "body_summary": "【キャンペーン予告】 2026年12月16日(水) 4:00より、「任務(Hard)」での報酬ドロップ量が2倍になるキャンペーンが開催されます。 ▼開催期間 2026年12月16日(水) 4:00 ～",
         "type": "Double",
-        "url": "bluearchive.jp/news/newsJump/717",
+        "url": "x.com/Blue_ArchiveJP/status/2132672798263021917",
         "start_time": 1797364800,
         "end_time": 1797969599
       },
       "detail_path": "timeline/6342.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6342.json"
+    },
+    "6396": {
+      "id": 6396,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6396,
+        "line_type": "Globle",
+        "title": "国际服临时维护 #33",
+        "image": "https://static.kivo.wiki/images/timeline/GdbgOSPkXxfVDOZjKaHL0M9EfeT5JVbb.jpg",
+        "body_summary": "[12/15 Temporary Maintenance Notice] Sensei, a temporary maintenance is currently in progress to imp",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/2132687091788083602",
+        "start_time": 1797314400,
+        "end_time": 1797325200
+      },
+      "detail_path": "timeline/6396.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6396.json"
     },
     "6367": {
       "id": 6367,
@@ -480,6 +750,24 @@
       },
       "detail_path": "timeline/6227.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6227.json"
+    },
+    "6395": {
+      "id": 6395,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6395,
+        "line_type": "Globle",
+        "title": "国际服临时维护 #32",
+        "image": "https://static.kivo.wiki/images/timeline/wt0rnaTlnZDyV4yYljv3S5FVnX4J0H86.jpg",
+        "body_summary": "[12/14 Temporary Maintenance Notice] Sensei, a temporary maintenance is currently in progress to imp",
+        "type": "Maintenance",
+        "url": "x.com/EN_BlueArchive/status/2132317154498302450",
+        "start_time": 1797219000,
+        "end_time": 1797226200
+      },
+      "detail_path": "timeline/6395.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6395.json"
     },
     "6372": {
       "id": 6372,
@@ -94886,7 +95174,7 @@
         "type": "Raid",
         "url": "twitter.com/EN_BlueArchive/status/1602921329702772736",
         "start_time": 1671523210,
-        "end_time": 1703617150
+        "end_time": 1672081150
       },
       "detail_path": "timeline/1270.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/1270.json"
@@ -112068,8 +112356,50 @@
     "指名手配2倍#63": [
       "6381"
     ],
+    "国际服卡池「This is how the world ends.with a loud boom!」": [
+      "6406"
+    ],
+    "国际服卡池复刻「The main character appears at crucial times.」&「Hanekawa Hasumi,reporting in.」": [
+      "6405"
+    ],
+    "国际服卡池复刻「Target confirmed! Max firepower!」&「Even without any instructions, I was hard at work, taking care of my lifeguard duties!」": [
+      "6404"
+    ],
+    "国际服例行维护 #126": [
+      "6401"
+    ],
+    "国际服活动复刻「Summer Sky's Promise」": [
+      "6400"
+    ],
+    "国际服联合火力演习 #55": [
+      "6397"
+    ],
+    "「絆ダイアローグ vol.31」流媒体发行": [
+      "6410"
+    ],
+    "国际服指名手配2倍 #52": [
+      "6402"
+    ],
+    "「絆ダイアローグ vol.30」流媒体发行": [
+      "6409"
+    ],
+    "「青春あんさんぶる vol.21」流媒体发行": [
+      "6408"
+    ],
+    "ASMR发售:妮可、名草": [
+      "6407"
+    ],
     "直播「ブルアカらいぶ!先生、よいお年を♪SP」": [
       "6373"
+    ],
+    "国际服老师经验2倍 #63": [
+      "6403"
+    ],
+    "国际服任务Hard2倍 #52": [
+      "6398"
+    ],
+    "国际服频道10万订阅礼物": [
+      "6399"
     ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
@@ -112077,8 +112407,11 @@
     "大决战:市街地戦・KAITEN FX Mk.0 #3": [
       "6335"
     ],
-    "任务Hard2倍#60": [
+    "任务hard2倍#60": [
       "6342"
+    ],
+    "国际服临时维护 #33": [
+      "6396"
     ],
     "国际服总力战 Perorodzilla (Indoor) #6": [
       "6367"
@@ -112088,6 +112421,9 @@
     ],
     "任务(困难难度)2倍 #30": [
       "6227"
+    ],
+    "国际服临时维护 #32": [
+      "6395"
     ],
     "周一小剧场 第12季 #12": [
       "6372"
@@ -130714,8 +131050,51 @@
     "指名手配2倍#63": [
       "6381"
     ],
+    "国际服卡池「thisishowtheworldends.withaloudboom!」": [
+      "6406"
+    ],
+    "国际服卡池复刻「themaincharacterappearsatcrucialtimes.」&「hanekawahasumi,reportingin.」": [
+      "6405"
+    ],
+    "国际服卡池复刻「targetconfirmed!maxfirepower!」&「evenwithoutanyinstructions,iwashardatwork,takingcareofmylifeguardduties!」": [
+      "6404"
+    ],
+    "国际服例行维护#126": [
+      "6401"
+    ],
+    "国际服活动复刻「summersky'spromise」": [
+      "6400"
+    ],
+    "国际服联合火力演习#55": [
+      "6397"
+    ],
+    "「絆ダイアローグvol.31」流媒体发行": [
+      "6410"
+    ],
+    "国际服指名手配2倍#52": [
+      "6402"
+    ],
+    "「絆ダイアローグvol.30」流媒体发行": [
+      "6409"
+    ],
+    "「青春あんさんぶるvol.21」流媒体发行": [
+      "6408"
+    ],
+    "asmr发售:妮可、名草": [
+      "6407"
+    ],
     "直播「ブルアカらいぶ!先生、よいお年を♪sp」": [
       "6373"
+    ],
+    "国际服老师经验2倍#63": [
+      "6403",
+      "6369"
+    ],
+    "国际服任务hard2倍#52": [
+      "6398"
+    ],
+    "国际服频道10万订阅礼物": [
+      "6399"
     ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
@@ -130726,6 +131105,9 @@
     "任务hard2倍#60": [
       "6342"
     ],
+    "国际服临时维护#33": [
+      "6396"
+    ],
     "国际服总力战perorodzilla(indoor)#6": [
       "6367"
     ],
@@ -130734,6 +131116,9 @@
     ],
     "任务(困难难度)2倍#30": [
       "6227"
+    ],
+    "国际服临时维护#32": [
+      "6395"
     ],
     "周一小剧场第12季#12": [
       "6372"
@@ -130746,9 +131131,6 @@
     ],
     "国际服活动ost<bonvoyage>mv发布": [
       "6370"
-    ],
-    "国际服老师经验2倍#63": [
-      "6369"
     ],
     "限时活动【魔法少女heavycaliber~埃拉的野心与正义的资格~】介绍pv": [
       "6353"

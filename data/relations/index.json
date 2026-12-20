@@ -7,13 +7,13 @@
     "api_path": "/data/relations/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/relations/"
   },
-  "generated_at": "2026-12-19T20:53:53Z",
+  "generated_at": "2026-12-20T21:07:04Z",
   "list_key": "relation",
   "id_key": "id",
   "max_page": 16,
   "synced_pages": 16,
-  "total_items": 157,
-  "details_synced": 157,
+  "total_items": 158,
+  "details_synced": 158,
   "details_enabled": true,
   "items": [
     {
@@ -1114,6 +1114,13 @@
       "name_cn": "",
       "image": "https://static.kivo.wiki/images/relation/je5S7KxY8YNkznwHInOWM6SbwR2u8mOg.png",
       "description": ""
+    },
+    {
+      "id": 161,
+      "name": "园艺部",
+      "name_cn": "",
+      "image": "https://static.kivo.wiki/images/relation/lonBIh06PsvhR20WvZfj1H44EANdm9PC.png",
+      "description": ""
     }
   ],
   "pages": [
@@ -1227,7 +1234,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/relations/?page=16",
       "path": "relations/pages/16.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/pages/16.json",
-      "item_count": 7
+      "item_count": 8
     }
   ],
   "details": [
@@ -2172,13 +2179,19 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/relations/159",
       "path": "relations/159.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/159.json"
+    },
+    {
+      "id": 161,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/relations/161",
+      "path": "relations/161.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/161.json"
     }
   ],
   "lookup": {
     "path": "relations/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/relations/lookup.json",
-    "alias_count": 209,
-    "normalized_alias_count": 209,
-    "total_items": 157
+    "alias_count": 210,
+    "normalized_alias_count": 210,
+    "total_items": 158
   }
 }
