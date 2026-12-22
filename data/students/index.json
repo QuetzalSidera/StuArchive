@@ -7,7 +7,7 @@
     "api_path": "/data/students/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/students/"
   },
-  "generated_at": "2026-12-20T21:07:04Z",
+  "generated_at": "2026-12-22T00:03:49Z",
   "list_key": "students",
   "id_key": "id",
   "max_page": 52,
@@ -929,6 +929,22 @@
       "main_relation": 8
     },
     {
+      "id": 654,
+      "skin": "",
+      "skin_jp": "",
+      "skin_cn": "",
+      "skin_zh_tw": "",
+      "family_name": "真壁",
+      "given_name": "真美",
+      "family_name_jp": "真壁",
+      "given_name_jp": "マミ",
+      "family_name_cn": "",
+      "given_name_cn": "",
+      "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+      "school": 2,
+      "main_relation": 161
+    },
+    {
       "id": 129,
       "skin": "",
       "skin_jp": "",
@@ -1183,22 +1199,6 @@
       "avatar": "https://static.kivo.wiki/images/students/%E5%89%91%E5%85%88%20%E9%B9%A4%E5%9F%8E/%E6%B3%B3%E8%A3%85/avatar.png",
       "school": 2,
       "main_relation": 8
-    },
-    {
-      "id": 654,
-      "skin": "",
-      "skin_jp": "",
-      "skin_cn": "",
-      "skin_zh_tw": "",
-      "family_name": "真壁",
-      "given_name": "麻美",
-      "family_name_jp": "真壁",
-      "given_name_jp": "マミ",
-      "family_name_cn": "",
-      "given_name_cn": "",
-      "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
-      "school": 2,
-      "main_relation": 161
     },
     {
       "id": 39,
@@ -9047,6 +9047,12 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/80.json"
     },
     {
+      "id": 654,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/654",
+      "path": "students/654.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json"
+    },
+    {
       "id": 129,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/129",
       "path": "students/129.json",
@@ -9141,12 +9147,6 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/269",
       "path": "students/269.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/269.json"
-    },
-    {
-      "id": 654,
-      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/654",
-      "path": "students/654.json",
-      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json"
     },
     {
       "id": 39,

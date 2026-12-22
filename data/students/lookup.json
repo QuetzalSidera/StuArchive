@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "name": "students",
   "description": "Student list and per-student profiles.",
-  "generated_at": "2026-12-20T21:07:04Z",
+  "generated_at": "2026-12-22T00:03:49Z",
   "id_key": "id",
   "source_index": {
     "path": "students/index.json",
@@ -1438,6 +1438,31 @@
       "profile_path": "students/profiles/80.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/80.json"
     },
+    "654": {
+      "id": 654,
+      "source_path": "students/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
+      "item": {
+        "id": 654,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "真壁",
+        "given_name": "真美",
+        "family_name_jp": "真壁",
+        "given_name_jp": "マミ",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+        "school": 2,
+        "main_relation": 161
+      },
+      "detail_path": "students/654.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json",
+      "profile_path": "students/profiles/654.json",
+      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/654.json"
+    },
     "129": {
       "id": 129,
       "source_path": "students/index.json",
@@ -1837,31 +1862,6 @@
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/269.json",
       "profile_path": "students/profiles/269.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/269.json"
-    },
-    "654": {
-      "id": 654,
-      "source_path": "students/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
-      "item": {
-        "id": 654,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "真壁",
-        "given_name": "麻美",
-        "family_name_jp": "真壁",
-        "given_name_jp": "マミ",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
-        "school": 2,
-        "main_relation": 161
-      },
-      "detail_path": "students/654.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json",
-      "profile_path": "students/profiles/654.json",
-      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/654.json"
     },
     "39": {
       "id": 39,
@@ -16063,6 +16063,24 @@
     "真白-泳裝": [
       "80"
     ],
+    "真壁真美": [
+      "654"
+    ],
+    "真壁 真美": [
+      "654"
+    ],
+    "真美": [
+      "654"
+    ],
+    "真壁マミ": [
+      "654"
+    ],
+    "真壁 マミ": [
+      "654"
+    ],
+    "マミ": [
+      "654"
+    ],
     "苍森美弥": [
       "129",
       "500"
@@ -16968,24 +16986,6 @@
     ],
     "鹤城-泳裝": [
       "269"
-    ],
-    "真壁麻美": [
-      "654"
-    ],
-    "真壁 麻美": [
-      "654"
-    ],
-    "麻美": [
-      "654"
-    ],
-    "真壁マミ": [
-      "654"
-    ],
-    "真壁 マミ": [
-      "654"
-    ],
-    "マミ": [
-      "654"
     ],
     "天雨亚子": [
       "39",
@@ -33680,6 +33680,18 @@
     "真白-泳裝": [
       "80"
     ],
+    "真壁真美": [
+      "654"
+    ],
+    "真美": [
+      "654"
+    ],
+    "真壁マミ": [
+      "654"
+    ],
+    "マミ": [
+      "654"
+    ],
     "苍森美弥": [
       "129",
       "500"
@@ -34283,18 +34295,6 @@
     ],
     "鹤城-泳裝": [
       "269"
-    ],
-    "真壁麻美": [
-      "654"
-    ],
-    "麻美": [
-      "654"
-    ],
-    "真壁マミ": [
-      "654"
-    ],
-    "マミ": [
-      "654"
     ],
     "天雨亚子": [
       "39",

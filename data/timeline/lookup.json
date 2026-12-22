@@ -2,17 +2,35 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-20T21:07:04Z",
+  "generated_at": "2026-12-22T00:03:49Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6238,
-  "alias_count": 6227,
-  "normalized_alias_count": 6216,
+  "total_items": 6249,
+  "alias_count": 6238,
+  "normalized_alias_count": 6227,
   "by_id": {
+    "6421": {
+      "id": 6421,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6421,
+        "line_type": "CN",
+        "title": "「隐秘音轨・蔚蓝档案纪念演唱会」演出场次追加深圳场",
+        "image": "https://static.kivo.wiki/images/timeline/3mKZiFDtKAjytKRaWh995RZ6WrFarPBA.jpg",
+        "body_summary": "「隐秘音轨・蔚蓝档案纪念演唱会」演出场次追加深圳场！ 【演出时间】 2027年01月16日 17:00 2027年01月17日 17:00 演出预计120分钟，以实际演出时长为准 现场检票预计于15:",
+        "type": "OutsideGames",
+        "url": "weibo.com/6011443154/Rw2qKAxhI",
+        "start_time": 1800090000,
+        "end_time": 1800176400
+      },
+      "detail_path": "timeline/6421.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6421.json"
+    },
     "6394": {
       "id": 6394,
       "source_path": "timeline/index.json",
@@ -84,6 +102,24 @@
       },
       "detail_path": "timeline/6384.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6384.json"
+    },
+    "6416": {
+      "id": 6416,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6416,
+        "line_type": "CN",
+        "title": "任务（普通难度）2倍 #31",
+        "image": "https://static.kivo.wiki/images/timeline/x4jbo8i59ACx1HXMmWCSW2CYU9p4h4wu.jpg",
+        "body_summary": "【掉落量2倍活动】即将开启！请不要错过哦！ 一、【悬赏通缉、日程】道具掉落量2倍 ■ 活动时间 12月17日 04:00 ~ 12月24日 03:59 二、【学院交流会】道具掉落量2倍 ■ 活动时间 ",
+        "type": "Double",
+        "url": "weibo.com/6011443154/RwcDXmf5U",
+        "start_time": 1798660800,
+        "end_time": 1799006399
+      },
+      "detail_path": "timeline/6416.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6416.json"
     },
     "6393": {
       "id": 6393,
@@ -210,6 +246,24 @@
       },
       "detail_path": "timeline/6392.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6392.json"
+    },
+    "6415": {
+      "id": 6415,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6415,
+        "line_type": "CN",
+        "title": "学院交流会2倍 #35",
+        "image": "https://static.kivo.wiki/images/timeline/fdRT5G6iC2yZWmNZRzhbaewNDQ3t6fgZ.jpg",
+        "body_summary": "【掉落量2倍活动】即将开启！请不要错过哦！ 一、【悬赏通缉、日程】道具掉落量2倍 ■ 活动时间 12月17日 04:00 ~ 12月24日 03:59 二、【学院交流会】道具掉落量2倍 ■ 活动时间 ",
+        "type": "Double",
+        "url": "weibo.com/6011443154/RwcDXmf5U",
+        "start_time": 1798056000,
+        "end_time": 1798660799
+      },
+      "detail_path": "timeline/6415.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6415.json"
     },
     "6390": {
       "id": 6390,
@@ -607,6 +661,96 @@
       "detail_path": "timeline/6398.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6398.json"
     },
+    "6420": {
+      "id": 6420,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6420,
+        "line_type": "CN",
+        "title": "炸服 #28（总力战耶索德中存在异常问题）",
+        "image": "https://static.kivo.wiki/images/timeline/nxG8qEx7H6CSVi9n8KrQzD9vN41sC6QM.gif",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 此前我们收到部分老师发来的反馈，在总力战【耶索德 · 街区战】中存在以下异常问题： 1、使用助力成员时，支援无人机无法获得其增益效果。 2、在Torment以上难度中",
+        "type": "Maintenance",
+        "url": "weibo.com/6011443154/RwxquFudq",
+        "start_time": 1797591240,
+        "end_time": 1797591240
+      },
+      "detail_path": "timeline/6420.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6420.json"
+    },
+    "6418": {
+      "id": 6418,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6418,
+        "line_type": "CN",
+        "title": "【无限制决战：提翡瑞 • 特殊装甲】#2",
+        "image": "https://static.kivo.wiki/images/timeline/RCF59vR1zupTN5Av4WLfWV9fXA8xg3JB.jpg",
+        "body_summary": "无限制决战\"提翡瑞\"即将开启，参与活动即可获得礼物选择盒、合成石、辅导手册及其他各类养成素材 ■ 活动时间 • 赛季持续时间：12月18日 14:00 ~ 01月06日 03:59 ■ 首领\"提翡瑞\"",
+        "type": "MiniBattle",
+        "url": "weibo.com/6011443154/RwkTolQyd",
+        "start_time": 1797573600,
+        "end_time": 1799179199
+      },
+      "detail_path": "timeline/6418.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6418.json"
+    },
+    "6419": {
+      "id": 6419,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6419,
+        "line_type": "CN",
+        "title": "炸服 #27（购买“神名文字选择组合包”后出现充值异常）",
+        "image": "https://static.kivo.wiki/images/timeline/6uccd2zXq0Ji1U9ZAFLCcjIlYLHpk4Ci.gif",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 我们收到部分老师发来的反馈：当前游戏内在购买“神名文字选择组合包”后出现充值异常的问题。 收到问题后我们已紧急展开相关问题的核实与修复工作，并将在修复后陆续进行补发，",
+        "type": "Maintenance",
+        "url": "weibo.com/6011443154/RwnLr74jy",
+        "start_time": 1797502680,
+        "end_time": 1797502680
+      },
+      "detail_path": "timeline/6419.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6419.json"
+    },
+    "6417": {
+      "id": 6417,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6417,
+        "line_type": "CN",
+        "title": "例行维护 #72",
+        "image": "https://static.kivo.wiki/images/timeline/z7MCTC333nCVr4VTkoe28OfpIDDqWsMY.gif",
+        "body_summary": "“欢迎连接【什亭之箱】，老师。” 为保证更好的游戏体验，我们计划于 12月17日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。 为确保账",
+        "type": "Maintenance",
+        "url": "weibo.com/6011443154/Rwedr9NjG",
+        "start_time": 1797487200,
+        "end_time": 1797501600
+      },
+      "detail_path": "timeline/6417.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6417.json"
+    },
+    "6413": {
+      "id": 6413,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6413,
+        "line_type": "CN",
+        "title": "总力战 耶索德 • 街区战 #1",
+        "image": "https://static.kivo.wiki/images/timeline/wpmgg7eYfFsXiZbKES0g0yDgjyPsHqy0.jpg",
+        "body_summary": "神名十文字是一个自称为神圣求道者的人工智能系统。追随它的10名先知目前正在基沃托斯各地出没。 耶索德是神名十文字的第9个先知，就从目前掌握的信息而言，它似乎并不存在一个明确的前身。 虽然它的前身与被创",
+        "type": "Raid",
+        "url": "weibo.com/6011443154/RwbsTuNWp",
+        "start_time": 1797480000,
+        "end_time": 1798055999
+      },
+      "detail_path": "timeline/6413.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6413.json"
+    },
     "6399": {
       "id": 6399,
       "source_path": "timeline/index.json",
@@ -624,6 +768,24 @@
       },
       "detail_path": "timeline/6399.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6399.json"
+    },
+    "6414": {
+      "id": 6414,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6414,
+        "line_type": "CN",
+        "title": "悬赏通缉2倍 #45 & 日程2倍 #45",
+        "image": "https://static.kivo.wiki/images/timeline/Ce4hTLgruE9UnegD21yhV5a4Djtw6y6Q.jpg",
+        "body_summary": "【掉落量2倍活动】即将开启！请不要错过哦！ 一、【悬赏通缉、日程】道具掉落量2倍 ■ 活动时间 12月17日 04:00 ~ 12月24日 03:59 二、【学院交流会】道具掉落量2倍 ■ 活动时间 ",
+        "type": "Double",
+        "url": "weibo.com/6011443154/RwcDXmf5U",
+        "start_time": 1797451200,
+        "end_time": 1798055999
+      },
+      "detail_path": "timeline/6414.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6414.json"
     },
     "6347": {
       "id": 6347,
@@ -697,6 +859,24 @@
       "detail_path": "timeline/6396.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6396.json"
     },
+    "6412": {
+      "id": 6412,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6412,
+        "line_type": "CN",
+        "title": "玲纱（魔法）& 铃美（魔法）& 兰舞家具互动更新",
+        "image": "https://static.kivo.wiki/images/timeline/cyvcvqqsnZ4MvBP8A6WSKIHgFrfARmr8.gif",
+        "body_summary": "全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 12月17日 维护结束后 ■ 互动更新 • 玲纱（魔法）、铃美（魔法） & 闲",
+        "type": "ContentImprovements",
+        "url": "weibo.com/6011443154/Rw22oDL4J",
+        "start_time": 1797303600,
+        "end_time": 1797303600
+      },
+      "detail_path": "timeline/6412.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6412.json"
+    },
     "6367": {
       "id": 6367,
       "source_path": "timeline/index.json",
@@ -768,6 +948,24 @@
       },
       "detail_path": "timeline/6395.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6395.json"
+    },
+    "6411": {
+      "id": 6411,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6411,
+        "line_type": "CN",
+        "title": "玲纱（魔法）",
+        "image": "https://static.kivo.wiki/images/timeline/9mVQqbtTima4GOOLWtJU6OYJiH37NuVc.jpg",
+        "body_summary": "//////////档案启封////////// ■ 玲纱（魔法） 作为崔尼蒂自警团活动的一环，为了潜伏而穿上魔法少女服装的玲纱。 据说她从小就是魔法少女动画的狂热粉丝。也正因如此，她现在显得格外兴奋",
+        "type": "Other",
+        "url": "weibo.com/6011443154/RvSBU5EP5",
+        "start_time": 1797217200,
+        "end_time": 1797217200
+      },
+      "detail_path": "timeline/6411.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6411.json"
     },
     "6372": {
       "id": 6372,
@@ -6142,7 +6340,7 @@
         "line_type": "CN",
         "title": "圣娅（泳装）& 莲见（泳装）& 一花（泳装）家具互动更新",
         "image": "https://static.kivo.wiki/images/timeline/FDGBOkWGvDd9ldJgugF3eEtkcuyeQnsq.gif",
-        "body_summary": "#蔚蓝档案‬#蔚蓝档案[超话]#蔚蓝档案超话 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 09月24日 维护结束后 ■ 互",
+        "body_summary": "全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 09月24日 维护结束后 ■ 互动更新 • 圣娅（泳装） & 圣娅的敞篷车 圣",
         "type": "ContentImprovements",
         "url": "weibo.com/6011443154/5345585658860505",
         "start_time": 1790244000,
@@ -112299,6 +112497,9 @@
     }
   },
   "by_alias": {
+    "「隐秘音轨・蔚蓝档案纪念演唱会」演出场次追加深圳场": [
+      "6421"
+    ],
     "大决战:市街地戦・ビナー #5": [
       "6394"
     ],
@@ -112310,6 +112511,9 @@
     ],
     "课程表2倍#50 & 学院交流会2倍#50": [
       "6384"
+    ],
+    "任务(普通难度)2倍 #31": [
+      "6416"
     ],
     "屋内戦・ヒエロニムス#6": [
       "6393"
@@ -112331,6 +112535,9 @@
     ],
     "制约解除决战:Tiphareth #7": [
       "6392"
+    ],
+    "学院交流会2倍 #35": [
+      "6415"
     ],
     "「深層相談」实装": [
       "6390"
@@ -112398,8 +112605,26 @@
     "国际服任务Hard2倍 #52": [
       "6398"
     ],
+    "炸服 #28(总力战耶索德中存在异常问题)": [
+      "6420"
+    ],
+    "【无限制决战:提翡瑞 • 特殊装甲】#2": [
+      "6418"
+    ],
+    "炸服 #27(购买“神名文字选择组合包”后出现充值异常)": [
+      "6419"
+    ],
+    "例行维护 #72": [
+      "6417"
+    ],
+    "总力战 耶索德 • 街区战 #1": [
+      "6413"
+    ],
     "国际服频道10万订阅礼物": [
       "6399"
+    ],
+    "悬赏通缉2倍 #45 & 日程2倍 #45": [
+      "6414"
     ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
@@ -112413,6 +112638,9 @@
     "国际服临时维护 #33": [
       "6396"
     ],
+    "玲纱(魔法)& 铃美(魔法)& 兰舞家具互动更新": [
+      "6412"
+    ],
     "国际服总力战 Perorodzilla (Indoor) #6": [
       "6367"
     ],
@@ -112424,6 +112652,9 @@
     ],
     "国际服临时维护 #32": [
       "6395"
+    ],
+    "玲纱(魔法)": [
+      "6411"
     ],
     "周一小剧场 第12季 #12": [
       "6372"
@@ -130993,6 +131224,9 @@
     ]
   },
   "by_normalized_alias": {
+    "「隐秘音轨・蔚蓝档案纪念演唱会」演出场次追加深圳场": [
+      "6421"
+    ],
     "大决战:市街地戦・ビナー#5": [
       "6394"
     ],
@@ -131004,6 +131238,9 @@
     ],
     "课程表2倍#50&学院交流会2倍#50": [
       "6384"
+    ],
+    "任务(普通难度)2倍#31": [
+      "6416"
     ],
     "屋内戦・ヒエロニムス#6": [
       "6393"
@@ -131025,6 +131262,9 @@
     ],
     "制约解除决战:tiphareth#7": [
       "6392"
+    ],
+    "学院交流会2倍#35": [
+      "6415"
     ],
     "「深層相談」实装": [
       "6390"
@@ -131093,8 +131333,26 @@
     "国际服任务hard2倍#52": [
       "6398"
     ],
+    "炸服#28(总力战耶索德中存在异常问题)": [
+      "6420"
+    ],
+    "【无限制决战:提翡瑞•特殊装甲】#2": [
+      "6418"
+    ],
+    "炸服#27(购买“神名文字选择组合包”后出现充值异常)": [
+      "6419"
+    ],
+    "例行维护#72": [
+      "6417"
+    ],
+    "总力战耶索德•街区战#1": [
+      "6413"
+    ],
     "国际服频道10万订阅礼物": [
       "6399"
+    ],
+    "悬赏通缉2倍#45&日程2倍#45": [
+      "6414"
     ],
     "迷你剧情「怪しい配送業者」追加": [
       "6347"
@@ -131108,6 +131366,9 @@
     "国际服临时维护#33": [
       "6396"
     ],
+    "玲纱(魔法)&铃美(魔法)&兰舞家具互动更新": [
+      "6412"
+    ],
     "国际服总力战perorodzilla(indoor)#6": [
       "6367"
     ],
@@ -131119,6 +131380,9 @@
     ],
     "国际服临时维护#32": [
       "6395"
+    ],
+    "玲纱(魔法)": [
+      "6411"
     ],
     "周一小剧场第12季#12": [
       "6372"
