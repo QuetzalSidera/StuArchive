@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 1090,
+        "name": "普拉娜的普拉娜巧克力",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/nCPm5LJS4NuPgFrO4egAG6d72Afs7tTR.png",
+        "rarity": 1,
+        "description": "普拉娜瞒着阿罗娜做的巧克力。味道很符合老师的口味。"
+      },
+      {
+        "id": 472,
+        "name": "普雷纳帕特斯的大人的卡片",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/YofAVDRohpdHP8B5kss4PZ9nrb4ahzwE.png",
+        "rarity": 4,
+        "description": "普雷纳帕特斯所持有的「大人的卡片」。由于卡片被烧到焦黑变形，处于随时都可能化为灰烬的状态，因此需要小心处理。使用这张卡片可以获取青辉石，但卡片会被破坏。"
+      },
       {
         "id": 1606,
         "name": "普通技术笔记（海兰德）",
@@ -67,27 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/xnMxNjTU1GEj71wI73RyAffOU5bHrK5Z.png",
         "rarity": 1,
         "description": "启动工艺室时所需的楔石。"
-      },
-      {
-        "id": 385,
-        "name": "启动石碎片",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/06YTdOujsH08idUtoaPFmpwT9H636AtS.png",
-        "rarity": 1,
-        "description": "启动工艺室时所需的楔石的碎片。"
-      },
-      {
-        "id": 1902,
-        "name": "千层蜂蜜蛋糕",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/ux0NyTjF3DFXOYHFKeTeQ88Usnprfg37.png",
-        "rarity": 1,
-        "description": "在巧克力蛋糕胚上反复叠加蜂蜜和巧克力奶油的蛋糕。交涉和协议很重要。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980238,
+  "time": 1798066102,
   "version": "v1.0.0-beta.44"
 }

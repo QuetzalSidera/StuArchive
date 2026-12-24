@@ -2,8 +2,32 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 1349,
+        "name": "设备零件",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/3vIFxcCkPPBguIlQ76PGi4taX8GoGsyl.png",
+        "rarity": 1,
+        "description": "修理千禧废墟的设备用的零件。可在废墟各处找到，收集后可使设备重新运转。"
+      },
+      {
+        "id": 1986,
+        "name": "设施入场券",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/6SoZcO0ZULgylDwxRHEP2SIXKYcJwp0T.png",
+        "rarity": 1,
+        "description": "用于进入观光设施的入场券。团购有优惠。"
+      },
+      {
+        "id": 169,
+        "name": "社长的顶级巧克力",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/4ceILaoP2ystb08lMikn6u2Y3MVMfEb8.png",
+        "rarity": 1,
+        "description": "阿露为了感谢老师身为合伙人的功劳，而网购的最顶级巧克力……可是，实际上却是被抛售的廉价商品。不过其中的心意依然动人，没有丝毫减损。"
+      },
       {
         "id": 1581,
         "name": "神轿巧克力",
@@ -59,35 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/Zg52UJY0CwNnU5lMq8XZRh51EJW6fHDU.png",
         "rarity": 1,
         "description": "推进枪械的枪栓时使用的弹簧，由于管理不善处处生锈。用于强化固有武器。用于强化 SMG、SG、HG、FT 类型武器时提供 1.5 倍经验"
-      },
-      {
-        "id": 584,
-        "name": "生锈的击锤",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/gI7xhlLQiqs7hfEH58bcuSVONDyTC8kQ.png",
-        "rarity": 1,
-        "description": "扣动板机时向撞针传递力量的零件，由于管理不善处处生锈。用于强化固有武器。  用于强化 AR、GL、RL 类型武器时提供 1.5 倍经验"
-      },
-      {
-        "id": 592,
-        "name": "生锈的击针",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/pnghQljOPDJxBKUbAXVwP7vIlaYlGvsf.png",
-        "rarity": 1,
-        "description": "用来撞击并引燃弹丸雷管的金属棒，未经保养，到处都生锈了。用于强化固有武器。  用于强化任何类型武器时提供 1.5 倍经验"
-      },
-      {
-        "id": 588,
-        "name": "生锈的枪管",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/iSvIqQEjq0xALhEpZ9rTasaJQrkoibTD.png",
-        "rarity": 1,
-        "description": "枪支上用于输送弹丸的铁管零件，未经保养，到处都生锈了。用于强化固有武器。  用于强化 MG、SR、MT、RG 类型武器时提供 1.5 倍经验"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980245,
+  "time": 1798066109,
   "version": "v1.0.0-beta.44"
 }

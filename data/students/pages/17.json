@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 77,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "飞鸟马",
+        "given_name": "时",
+        "family_name_jp": "飛鳥馬",
+        "given_name_jp": "トキ",
+        "family_name_cn": "飞鸟马",
+        "given_name_cn": "时",
+        "avatar": "https://static.kivo.wiki/images/students/%E9%A3%9E%E9%B8%9F%E9%A9%AC%20%E6%97%B6/avatar.png",
+        "school": 4,
+        "main_relation": 35
+      },
       {
         "id": 573,
         "skin": "临战",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E5%B0%8F%E9%92%A9%20%E6%99%B4/%E9%9C%B2%E8%90%A5/avatar.png",
         "school": 4,
         "main_relation": 36
-      },
-      {
-        "id": 515,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "吾妻",
-        "given_name": "未来",
-        "family_name_jp": "吾妻",
-        "given_name_jp": "ミライ",
-        "family_name_cn": "",
-        "given_name_cn": "未来",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%90%BE%E5%A6%BB%20%E6%9C%AA%E6%9D%A5/original/CH0283_spr_Idle_01_0.9333999999999939-404x456%20%281%29.png",
-        "school": 4,
-        "main_relation": 135
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979548,
+  "time": 1798065358,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 20,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "各务",
+        "given_name": "千寻",
+        "family_name_jp": "各務",
+        "given_name_jp": "チヒロ",
+        "family_name_cn": "各务",
+        "given_name_cn": "千寻",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%90%84%E5%8A%A1%E5%8D%83%E5%AF%BB/avatar.png",
+        "school": 4,
+        "main_relation": 36
+      },
       {
         "id": 510,
         "skin": "睡衣",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E7%BE%8E%E7%94%98%20%E5%A6%AE%E7%A6%84/%E6%A0%A1%E6%9C%8D/Student_Portrait_CH0280_Collection.png",
         "school": 4,
         "main_relation": 35
-      },
-      {
-        "id": 212,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "音濑",
-        "given_name": "小玉",
-        "family_name_jp": "音瀬",
-        "given_name_jp": "コタマ",
-        "family_name_cn": "音濑",
-        "given_name_cn": "小玉",
-        "avatar": "https://static.kivo.wiki/images/students/%E9%9F%B3%E6%BF%91%20%E5%B0%8F%E7%8E%89/avatar.png",
-        "school": 4,
-        "main_relation": 36
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979546,
+  "time": 1798065356,
   "version": "v1.0.0-beta.44"
 }

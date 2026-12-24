@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "students",
   "description": "Student list and per-student profiles.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "students/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 520,
-  "alias_count": 5875,
-  "normalized_alias_count": 4032,
+  "total_items": 521,
+  "alias_count": 5884,
+  "normalized_alias_count": 4038,
   "by_id": {
     "76": {
       "id": 76,
@@ -738,6 +738,31 @@
       "profile_path": "students/profiles/157.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/157.json"
     },
+    "655": {
+      "id": 655,
+      "source_path": "students/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
+      "item": {
+        "id": 655,
+        "skin": "园艺",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "下江",
+        "given_name": "小春",
+        "family_name_jp": "下江",
+        "given_name_jp": "コハル",
+        "family_name_cn": "下江",
+        "given_name_cn": "小春",
+        "avatar": "https://static.kivo.wiki/images/students/%E4%B8%8B%E6%B1%9F%20%E5%B0%8F%E6%98%A5/%E5%9B%AD%E8%89%BA/CH0360_spr_Idle_01_1.9886005077209568.png",
+        "school": 2,
+        "main_relation": 14
+      },
+      "detail_path": "students/655.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/655.json",
+      "profile_path": "students/profiles/655.json",
+      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/655.json"
+    },
     "299": {
       "id": 299,
       "source_path": "students/index.json",
@@ -1454,7 +1479,7 @@
         "given_name_jp": "マミ",
         "family_name_cn": "",
         "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+        "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/Student_Portrait_CH0359_Collection.png",
         "school": 2,
         "main_relation": 161
       },
@@ -1529,7 +1554,7 @@
         "given_name_jp": "イクミ",
         "family_name_cn": "",
         "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png",
         "school": 2,
         "main_relation": 161
       },
@@ -8438,31 +8463,6 @@
       "profile_path": "students/profiles/635.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/635.json"
     },
-    "589": {
-      "id": 589,
-      "source_path": "students/index.json",
-      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
-      "item": {
-        "id": 589,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "密井",
-        "given_name": "京子",
-        "family_name_jp": "密井",
-        "given_name_jp": "キョウコ",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%AF%86%E4%BA%95%20%E4%BA%AC%E5%AD%90/original/avatar.png",
-        "school": 17,
-        "main_relation": 66
-      },
-      "detail_path": "students/589.json",
-      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/589.json",
-      "profile_path": "students/profiles/589.json",
-      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/589.json"
-    },
     "379": {
       "id": 379,
       "source_path": "students/index.json",
@@ -8562,6 +8562,31 @@
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/385.json",
       "profile_path": "students/profiles/385.json",
       "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/385.json"
+    },
+    "589": {
+      "id": 589,
+      "source_path": "students/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/index.json",
+      "item": {
+        "id": 589,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "密井",
+        "given_name": "杏子",
+        "family_name_jp": "密井",
+        "given_name_jp": "キョウコ",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%AF%86%E4%BA%95%20%E4%BA%AC%E5%AD%90/original/avatar.png",
+        "school": 17,
+        "main_relation": 66
+      },
+      "detail_path": "students/589.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/589.json",
+      "profile_path": "students/profiles/589.json",
+      "profile_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/profiles/589.json"
     },
     "600": {
       "id": 600,
@@ -14481,27 +14506,60 @@
     ],
     "下江小春": [
       "157",
+      "655",
       "299"
     ],
     "下江 小春": [
       "157",
+      "655",
       "299"
     ],
     "小春": [
       "157",
+      "655",
       "299"
     ],
     "下江コハル": [
       "157",
+      "655",
       "299"
     ],
     "下江 コハル": [
       "157",
+      "655",
       "299"
     ],
     "コハル": [
       "157",
+      "655",
       "299"
+    ],
+    "下江小春(园艺)": [
+      "655"
+    ],
+    "下江小春 园艺": [
+      "655"
+    ],
+    "下江小春-园艺": [
+      "655"
+    ],
+    "下江 小春(园艺)": [
+      "655"
+    ],
+    "下江 小春 园艺": [
+      "655"
+    ],
+    "下江 小春-园艺": [
+      "655"
+    ],
+    "小春(园艺)": [
+      "655"
+    ],
+    "小春 园艺": [
+      "655"
+    ],
+    "小春-园艺": [
+      "655"
     ],
     "下江小春(泳装)": [
       "299"
@@ -30056,24 +30114,6 @@
     "トオル": [
       "635"
     ],
-    "密井京子": [
-      "589"
-    ],
-    "密井 京子": [
-      "589"
-    ],
-    "京子": [
-      "589"
-    ],
-    "密井キョウコ": [
-      "589"
-    ],
-    "密井 キョウコ": [
-      "589"
-    ],
-    "キョウコ": [
-      "589"
-    ],
     "河驹风兰舞(泳装)": [
       "379"
     ],
@@ -30199,6 +30239,24 @@
     ],
     "アケミ": [
       "385"
+    ],
+    "密井杏子": [
+      "589"
+    ],
+    "密井 杏子": [
+      "589"
+    ],
+    "杏子": [
+      "589"
+    ],
+    "密井キョウコ": [
+      "589"
+    ],
+    "密井 キョウコ": [
+      "589"
+    ],
+    "キョウコ": [
+      "589"
     ],
     "鹰野主水子": [
       "600"
@@ -32626,19 +32684,41 @@
     ],
     "下江小春": [
       "157",
+      "655",
       "299"
     ],
     "小春": [
       "157",
+      "655",
       "299"
     ],
     "下江コハル": [
       "157",
+      "655",
       "299"
     ],
     "コハル": [
       "157",
+      "655",
       "299"
+    ],
+    "下江小春(园艺)": [
+      "655"
+    ],
+    "下江小春园艺": [
+      "655"
+    ],
+    "下江小春-园艺": [
+      "655"
+    ],
+    "小春(园艺)": [
+      "655"
+    ],
+    "小春园艺": [
+      "655"
+    ],
+    "小春-园艺": [
+      "655"
     ],
     "下江小春(泳装)": [
       "299"
@@ -43032,18 +43112,6 @@
     "トオル": [
       "635"
     ],
-    "密井京子": [
-      "589"
-    ],
-    "京子": [
-      "589"
-    ],
-    "密井キョウコ": [
-      "589"
-    ],
-    "キョウコ": [
-      "589"
-    ],
     "河驹风兰舞(泳装)": [
       "379"
     ],
@@ -43130,6 +43198,18 @@
     ],
     "アケミ": [
       "385"
+    ],
+    "密井杏子": [
+      "589"
+    ],
+    "杏子": [
+      "589"
+    ],
+    "密井キョウコ": [
+      "589"
+    ],
+    "キョウコ": [
+      "589"
     ],
     "鹰野主水子": [
       "600"

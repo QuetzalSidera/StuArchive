@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 310,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "",
+        "given_name": "黑市组织成员A",
+        "family_name_jp": "",
+        "given_name_jp": "",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E9%BB%91%E5%B8%82%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98A/avatar.png",
+        "school": 17,
+        "main_relation": 86
+      },
       {
         "id": 387,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E5%95%86%E5%BA%97%E8%80%81%E6%9D%BF/avatar.png",
         "school": 18,
         "main_relation": 68
-      },
-      {
-        "id": 255,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "",
-        "given_name": "城市狗狗",
-        "family_name_jp": "",
-        "given_name_jp": "citizen_animal1_spr",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%9F%8E%E5%B8%82%E7%8B%97%E7%8B%97/avatar.png",
-        "school": 18,
-        "main_relation": 68
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979574,
+  "time": 1798065387,
   "version": "v1.0.0-beta.44"
 }

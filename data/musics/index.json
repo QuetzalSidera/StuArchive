@@ -7,13 +7,13 @@
     "api_path": "/musics/",
     "upstream_url": "https://api.kivo.wiki/api/v1/musics/"
   },
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "list_key": "music",
   "id_key": "id",
   "max_page": 105,
   "synced_pages": 105,
-  "total_items": 1047,
-  "details_synced": 1047,
+  "total_items": 1048,
+  "details_synced": 1048,
   "details_enabled": true,
   "items": [
     {
@@ -9438,6 +9438,15 @@
       "album": "絆ダイアローグ Vol.31 「ツバキ」",
       "use": "专辑曲目",
       "original_file_name": ""
+    },
+    {
+      "id": 1068,
+      "title": "Theme_388",
+      "cover": "",
+      "author": "",
+      "album": "游戏内曲目",
+      "use": "",
+      "original_file_name": "Theme_388"
     }
   ],
   "pages": [
@@ -10174,7 +10183,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/musics/?page=105",
       "path": "musics/pages/105.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/pages/105.json",
-      "item_count": 7
+      "item_count": 8
     }
   ],
   "details": [
@@ -16459,13 +16468,19 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/musics/1067",
       "path": "musics/1067.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1067.json"
+    },
+    {
+      "id": 1068,
+      "upstream_url": "https://api.kivo.wiki/api/v1/musics/1068",
+      "path": "musics/1068.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1068.json"
     }
   ],
   "lookup": {
     "path": "musics/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/lookup.json",
-    "alias_count": 1381,
-    "normalized_alias_count": 1381,
-    "total_items": 1047
+    "alias_count": 1382,
+    "normalized_alias_count": 1382,
+    "total_items": 1048
   }
 }

@@ -1,0 +1,39 @@
+{
+  "code": 2000,
+  "codename": "Koyuki",
+  "data": {
+    "id": 2115,
+    "type": "furniture",
+    "icon": "https://static.kivo.wiki/images/item/icon/C3WGdzbWzFrxLtf29mwNxXvJIKfRpvIk.png",
+    "rarity": 4,
+    "name": "迷你园艺部室",
+    "description": "微缩版园艺部活动室。园艺用品挤得满满当当。在场的人不同，房间氛围也会截然不同。",
+    "article_id": 0,
+    "gift": {
+      "students": null
+    },
+    "furniture": {
+      "comfort": 500,
+      "students": [
+        {
+          "id": 653,
+          "skin": "",
+          "family_name": "肥田",
+          "given_name": "育美",
+          "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png"
+        },
+        {
+          "id": 654,
+          "skin": "",
+          "family_name": "真壁",
+          "given_name": "真美",
+          "avatar": "https://static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/Student_Portrait_CH0359_Collection.png"
+        }
+      ]
+    }
+  },
+  "message": "OK",
+  "success": true,
+  "time": 1798067541,
+  "version": "v1.0.0-beta.44"
+}

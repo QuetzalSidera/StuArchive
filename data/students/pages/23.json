@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 389,
+        "skin": "旗袍",
+        "skin_jp": "チーパオ",
+        "skin_cn": "旗袍",
+        "skin_zh_tw": "旗袍",
+        "family_name": "池仓",
+        "given_name": "玛丽娜",
+        "family_name_jp": "池倉",
+        "given_name_jp": "マリナ",
+        "family_name_cn": "池仓",
+        "given_name_cn": "真里奈",
+        "avatar": "https://static.kivo.wiki/images/students/%E6%B1%A0%E4%BB%93%20%E7%8E%9B%E4%B8%BD%E5%A8%9C/%E6%97%97%E8%A2%8D/avatar.png",
+        "school": 5,
+        "main_relation": 54
+      },
       {
         "id": 167,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E6%98%A5%E5%8E%9F%E5%BF%83%E5%A5%88/avatar.png",
         "school": 7,
         "main_relation": 51
-      },
-      {
-        "id": 603,
-        "skin": "泳装",
-        "skin_jp": "水着",
-        "skin_cn": "泳装",
-        "skin_zh_tw": "泳裝",
-        "family_name": "春原",
-        "given_name": "心奈",
-        "family_name_jp": "春原",
-        "given_name_jp": "ココナ",
-        "family_name_cn": "春原",
-        "given_name_cn": "心奈",
-        "avatar": "https://static.kivo.wiki/images/students/%E6%98%A5%E5%8E%9F%20%E5%BF%83%E5%A5%88/%E6%B3%B3%E8%A3%85/kkn.png",
-        "school": 7,
-        "main_relation": 51
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979554,
+  "time": 1798065365,
   "version": "v1.0.0-beta.44"
 }

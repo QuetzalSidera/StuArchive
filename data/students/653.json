@@ -10,7 +10,7 @@
     "skin_list": [
       {
         "id": 653,
-        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png",
         "skin": "",
         "skin_cn": ""
       }
@@ -19,8 +19,8 @@
     "given_name": "育美",
     "family_name_jp": "肥田",
     "given_name_jp": "イクミ",
-    "family_name_kr": "",
-    "given_name_kr": "",
+    "family_name_kr": "히다",
+    "given_name_kr": "이쿠미",
     "family_name_en": "Hida",
     "given_name_en": "Ikumi",
     "family_name_zh_tw": "",
@@ -28,27 +28,27 @@
     "family_name_cn": "",
     "given_name_cn": "",
     "nick_name": "",
-    "introduction": "",
+    "introduction": "圣三一综合学园所属，园艺部的部长。\n\n负责圣三一全域的园林造景工作，并在这方面造诣深厚，有着很强的责任感。待人亲切温和，而且做事干脆利落、勤劳能干。然而，她似乎背负着某种谁也无法想象的东西……\n\n>您对园艺有兴趣吗？",
     "introduction_cn": "",
-    "momo_talk_signature": "",
+    "momo_talk_signature": "随时欢迎前来加入・咨询园艺部！",
     "main_relation": 161,
     "relation": null,
-    "age": 1,
-    "grade": "",
-    "height": 1,
-    "birthday": null,
-    "hobby": "",
-    "designer": "",
-    "illustrator": "",
+    "age": 17,
+    "grade": "三年生",
+    "height": 186,
+    "birthday": "05-04",
+    "hobby": "照料植物、探访烤肉店",
+    "designer": "koo3473",
+    "illustrator": "koo3473",
     "character_voice": "山根綺",
     "character_voice_cn": "",
     "release_date": "2026-12-23",
     "release_date_cn": null,
     "release_date_global": null,
-    "sd_model_image": "",
-    "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+    "sd_model_image": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/EnemyInfo_CH0358.png",
+    "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png",
     "school": 2,
-    "weapon_type": "",
+    "weapon_type": "SMG",
     "is_install": true,
     "is_install_cn": false,
     "is_install_global": false,
@@ -56,22 +56,864 @@
     "show_list": true,
     "body_shape": "Large",
     "special_appearance": true,
-    "more": "",
-    "recollection_lobby_image": "",
-    "spine": [],
-    "model": [],
+    "more": "# 官方图集\n\n## 卡池Banner\n\n| 日服 | 简中服 | 繁中服 | 国际服 |\n| :---: | :---: | :---: | :---: |\n| 育む大地の忘れ花 | 暂无 | 暂无 | 暂无 |\n| ![ikumi_banner_jp.jpg](/images/students/肥田%20育美/original/gallery/官方图集/ikumi_banner_jp.jpg =450x) | 暂无 | 暂无 | 暂无 |\n\n## 官方介绍图\n\n| 日服 | 简中服 | 繁中服 | 国际服 |\n| :---: | :---: | :---: | :---: |\n| ![ikumi_intro_jp.jpg](/images/students/肥田%20育美/original/gallery/官方图集/ikumi_intro_jp.jpg =525x) | 暂无 | 暂无 | 暂无 |\n\n## SD动画\n\n| EX技能 | 咖啡厅触摸 | 家具互动：[迷你园艺部室](https://kivo.wiki/data/item/2115) |\n| :---: | :---: | :---: |\n| 暂无 | 暂无 | 暂无 |",
+    "recollection_lobby_image": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/ikumi_home.jpg",
+    "spine": [
+      1933,
+      1936
+    ],
+    "model": [
+      570
+    ],
     "voice_play_icon": "",
     "voice_pause_icon": "",
-    "voice": [],
+    "voice": [
+      {
+        "description": "ch0358_battle_buffed_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ひゃっ！力が溢れてきます！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_buffed_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_buffself_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_buffself_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_covered_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_covered_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_damage_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_damage_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_damage_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_damage_2.ogg"
+      },
+      {
+        "description": "ch0358_battle_damage_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_damage_3.ogg"
+      },
+      {
+        "description": "ch0358_battle_defense_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "あら、危ない危ない♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_defense_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_in_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "皆さん！本日の作業を始めましょう～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_in_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_in_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "メリーちゃん、お仕事の時間ですよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_in_2.ogg"
+      },
+      {
+        "description": "ch0358_battle_move_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "次へ行きますよぉ～ついてきてくださいねぇ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_move_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_move_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "こっちの方が近道ですねぇ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_move_2.ogg"
+      },
+      {
+        "description": "ch0358_battle_recovery_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ありがとうございます！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_recovery_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_retire",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_retire.ogg"
+      },
+      {
+        "description": "ch0358_battle_shout_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_shout_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_shout_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_shout_2.ogg"
+      },
+      {
+        "description": "ch0358_battle_shout_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_shout_3.ogg"
+      },
+      {
+        "description": "ch0358_battle_tacticalaction_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "移動しますねぇ～足元にご注意くださぁい！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_tacticalaction_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_victory_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ふぅ、本日はここまでですね♪ 皆さん、お疲れ様でしたぁ！お水をどうぞ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_victory_1.ogg"
+      },
+      {
+        "description": "ch0358_battle_victory_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "うんうん、綺麗に整えられましたね♪お疲れ様でしたぁ！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_battle_victory_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_1",
+        "category": "event",
+        "text": "",
+        "text_original": "ドキドキしますねぇ……わたくしもやってみたいものですぅ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_1.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_2",
+        "category": "event",
+        "text": "",
+        "text_original": "ニコライさんのブラインドグッズに比べたら……このくらい可愛いものですぅ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_300_1",
+        "category": "event",
+        "text": "",
+        "text_original": "素晴らしい根気です……大樹も、こうした粘り強さの積み重ねで大きく育ったのですよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_300_1.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_300_2",
+        "category": "event",
+        "text": "",
+        "text_original": "……少し、おやすみしても良いかもしれませんねぇ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_300_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_end_1",
+        "category": "event",
+        "text": "",
+        "text_original": "ごめんなさい、閉店しちゃったんですぅ～ご来店くださり、ありがとうございます！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_end_1.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_end_2",
+        "category": "event",
+        "text": "",
+        "text_original": "……またお会いできるのを楽しみにしていますねぇ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_end_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_login_1",
+        "category": "event",
+        "text": "",
+        "text_original": "いらっしゃいませぇ～！園芸部の特設ショップですぅ！何が出てくるのかは、わたくしも知らないのですが……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_login_1.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_login_2",
+        "category": "event",
+        "text": "",
+        "text_original": "種は芽吹いてみなければ、どんな品質に育つかはわかりません。何事もまずは挑戦してみるのが大事、ですよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_login_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_spbuy_1",
+        "category": "event",
+        "text": "",
+        "text_original": "わぁ！特別賞です～！おめでとうございますぅ～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_spbuy_1.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_spbuy_2",
+        "category": "event",
+        "text": "",
+        "text_original": "すごい幸運ですぅ！先生は持っている人、なんですねぇ～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_spbuy_2.ogg"
+      },
+      {
+        "description": "ch0358_boxshop_spbuy_3",
+        "category": "event",
+        "text": "",
+        "text_original": "先生、おめでとうございますぅ～！……わたくしが当たったわけではないのに、どうしてこんなに嬉しいのでしょう？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_boxshop_spbuy_3.ogg"
+      },
+      {
+        "description": "ch0358_cafe_monolog_1",
+        "category": "cafe",
+        "text": "",
+        "text_original": "お肉が焼けるいい匂い……一体どこからしているのでしょう～？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_cafe_monolog_1.ogg"
+      },
+      {
+        "description": "ch0358_cafe_monolog_2",
+        "category": "cafe",
+        "text": "",
+        "text_original": "あら、この鉢植え……ちょっと元気がないみたいです。後でお手入れしてあげましょう～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_cafe_monolog_2.ogg"
+      },
+      {
+        "description": "ch0358_cafe_monolog_3",
+        "category": "cafe",
+        "text": "",
+        "text_original": "お野菜のジュース……うう……メニューからなくしてもらえないでしょうかぁ……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_cafe_monolog_3.ogg"
+      },
+      {
+        "description": "ch0358_cafe_monolog_4",
+        "category": "cafe",
+        "text": "",
+        "text_original": "（ふかふかの場所があります……寝っ転がりたいです……）",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_cafe_monolog_4.ogg"
+      },
+      {
+        "description": "ch0358_cafe_monolog_5",
+        "category": "cafe",
+        "text": "",
+        "text_original": "ニコライさんの新作グッズ……予約しないとですねぇ……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_cafe_monolog_5.ogg"
+      },
+      {
+        "description": "ch0358_commonskill",
+        "category": "battle",
+        "text": "",
+        "text_original": "さあ、ニコライさん！お願いします～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_commonskill.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_1",
+        "category": "event",
+        "text": "",
+        "text_original": "あっ、先生！いいところにいらっしゃいましたぁ。この苗木を一緒に運んでいただけませんかぁ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_2_1",
+        "category": "event",
+        "text": "",
+        "text_original": "マミさんですか？ふふっ、帳簿の整理を頑張ってくれてますよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_2_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_2_2",
+        "category": "event",
+        "text": "",
+        "text_original": "……本当に、びっくりしちゃうくらい。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_2_2.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_3_1",
+        "category": "event",
+        "text": "",
+        "text_original": "うひゃあ……くすぐったいです～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_3_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_3_2",
+        "category": "event",
+        "text": "",
+        "text_original": "ふふっ、新芽になった気分です。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_3_2.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_4_1",
+        "category": "event",
+        "text": "",
+        "text_original": "部室、ですかぁ？その……ちゃんとこれでも、意味のある配置なんですよぉ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_4_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlobby_4_2",
+        "category": "event",
+        "text": "",
+        "text_original": "それに、ニコライさんもこう仰っています「混沌の中に秩序あり」と……！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlobby_4_2.ogg"
+      },
+      {
+        "description": "ch0358_eventlogin_1",
+        "category": "event",
+        "text": "",
+        "text_original": "こんにちはぁ、先生♪トリニティ園芸部にお越し下さり、ありがとうございますぅ♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlogin_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlogin_2",
+        "category": "event",
+        "text": "",
+        "text_original": "ふふっ、園芸部への移籍を……ずぅっと、お待ちしておりますねぇ♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlogin_2.ogg"
+      },
+      {
+        "description": "ch0358_eventlogin_season_1",
+        "category": "event",
+        "text": "",
+        "text_original": "部員が増えた園芸部……わたくし、まだ夢でも見ているのでしょうか？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlogin_season_1.ogg"
+      },
+      {
+        "description": "ch0358_eventlogin_season_2",
+        "category": "event",
+        "text": "",
+        "text_original": "ふふ、先生にもシルクウッドの香りが届いたら嬉しいです～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlogin_season_2.ogg"
+      },
+      {
+        "description": "ch0358_eventlogin_season_end",
+        "category": "event",
+        "text": "",
+        "text_original": "わたくしたちの日常はこれからも続いていきます……。ふふっ、いつでもお待ちしていますよぉ、先生？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventlogin_season_end.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_1",
+        "category": "event",
+        "text": "",
+        "text_original": "無理は禁物ですよぉ。いつかぷっつり身体にくる日がきちゃうんですから……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_1.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_2",
+        "category": "event",
+        "text": "",
+        "text_original": "やる気が出ない日ってありますよねぇ～わたくしもそういう日があります～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_2.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_day_end_1",
+        "category": "event",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_day_end_1.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_day_end_2",
+        "category": "event",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_day_end_2.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_get_1",
+        "category": "event",
+        "text": "",
+        "text_original": "はい、ご褒美です♪収穫はいつでも楽しいですねぇ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_get_1.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_get_2",
+        "category": "event",
+        "text": "",
+        "text_original": "ひゃぁ！豊作ですねぇ～丁寧にお手入れした甲斐がありましたねぇ、先生♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_get_2.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_login_1",
+        "category": "event",
+        "text": "",
+        "text_original": "本日の作業リストです～！造園も園芸も、小さなことからコツコツと、ですよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_login_1.ogg"
+      },
+      {
+        "description": "ch0358_eventmission_login_2",
+        "category": "event",
+        "text": "",
+        "text_original": "一つずつ順番に片づけていきましょうねぇ。発芽には時間がかかるものですから。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_eventmission_login_2.ogg"
+      },
+      {
+        "description": "ch0358_exskill_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ふぅ……いかがですか？うふふっ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_1.ogg"
+      },
+      {
+        "description": "ch0358_exskill_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "トリニティの庭園は、わたくしにお任せあれ～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_2.ogg"
+      },
+      {
+        "description": "ch0358_exskill_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "肥料になる準備はいいですかぁ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_3.ogg"
+      },
+      {
+        "description": "ch0358_exskill_level_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "さあ、綺麗にしましょうねぇ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_level_1.ogg"
+      },
+      {
+        "description": "ch0358_exskill_level_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "雑草は、ないないしましょうね～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_level_2.ogg"
+      },
+      {
+        "description": "ch0358_exskill_level_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "剪定の時間ですよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exskill_level_3.ogg"
+      },
+      {
+        "description": "ch0358_exweapon_get",
+        "category": "growup",
+        "text": "",
+        "text_original": "この子はわたくしの大切な相棒なんです。先代部長はわたくしによく仰っていました。 「裏切りには弾丸で応えなさい」、と。先生がわたくしにくださったのは信頼…… 誠心誠意、お応えしますねぇ♪ふふっ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_exweapon_get.ogg"
+      },
+      {
+        "description": "ch0358_formation_in_1",
+        "category": "formation",
+        "text": "",
+        "text_original": "ふふっ、わたくしにお任せくださぁい！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_formation_in_1.ogg"
+      },
+      {
+        "description": "ch0358_formation_in_2",
+        "category": "formation",
+        "text": "",
+        "text_original": "はい、準備はバッチリですよぉスコップもメリーちゃんもいつでもいけます♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_formation_in_2.ogg"
+      },
+      {
+        "description": "ch0358_formation_select",
+        "category": "formation",
+        "text": "",
+        "text_original": "んん～……ぎゅーってしてください……おんぶしてください♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_formation_select.ogg"
+      },
+      {
+        "description": "ch0358_gachaget",
+        "category": "growup",
+        "text": "",
+        "text_original": "こんにちはぁ～本日も良いお日柄ですねぇ。トリニティ総合学園、園芸部の部長、肥田イクミです～よろしくお願いいたしますね、先生。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_gachaget.ogg"
+      },
+      {
+        "description": "ch0358_growup_1",
+        "category": "growup",
+        "text": "",
+        "text_original": "ひゃっ……ふわぁ……。わたくしも、植物のようにすくすくと育っているのですねぇ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_growup_1.ogg"
+      },
+      {
+        "description": "ch0358_growup_2",
+        "category": "growup",
+        "text": "",
+        "text_original": "植物も生徒も、真心を込めたら応えてくれるもの。……先生、本当にありがとうございます。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_growup_2.ogg"
+      },
+      {
+        "description": "ch0358_growup_3",
+        "category": "growup",
+        "text": "",
+        "text_original": "このご恩はいつか必ずお返しいたしますねぇ♪その……お肉でもいいでしょうかぁ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_growup_3.ogg"
+      },
+      {
+        "description": "ch0358_growup_4",
+        "category": "growup",
+        "text": "",
+        "text_original": "わたくし、一体どこまで成長してしまうのでしょうかぁ……？いえ、その……身長の話では、ありませんよぉ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_growup_4.ogg"
+      },
+      {
+        "description": "ch0358_lobby_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "お呼びでしょうかぁ？剪定が必要です？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_1.ogg"
+      },
+      {
+        "description": "ch0358_lobby_2_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生、この後焼肉でもいかがでしょう～？わたくし、と～っても美味しいお店を知っているんです♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_2_1.ogg"
+      },
+      {
+        "description": "ch0358_lobby_2_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "へへっ……えへへ……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_2_2.ogg"
+      },
+      {
+        "description": "ch0358_lobby_3",
+        "category": "lobby",
+        "text": "",
+        "text_original": "お野菜……ですかぁ？わたくしは園芸部の部長ですからぁ……その……植物を愛しているので、食べることはできませぇん！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_3.ogg"
+      },
+      {
+        "description": "ch0358_lobby_4_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "お掃除ですかぁ？え、えーっと……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_4_1.ogg"
+      },
+      {
+        "description": "ch0358_lobby_4_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "わたくし、ちょっと今日中に終わらせないといけない作業があるので失礼致します！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_4_2.ogg"
+      },
+      {
+        "description": "ch0358_lobby_5_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生の肩は、ニコライさんの限定枕に引けをとりません～♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_5_1.ogg"
+      },
+      {
+        "description": "ch0358_lobby_5_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "……わたくし的に、最上級の褒め言葉ですよぉ！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_lobby_5_2.ogg"
+      },
+      {
+        "description": "ch0358_login_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "おかえりなさぁい、先生♪業務のスキルは、ガーデニングのようにコツコツと育てていくのが大切ですよぉ～もちろん……わたくしとの絆も。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_login_1.ogg"
+      },
+      {
+        "description": "ch0358_login_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ひゃっ！いらっしゃっていたんですねぇ～お待ちしておりましたぁ♪このままでは、わたくし根が生えてしまうところでしたぁ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_login_2.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_1_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "せ～んせ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_1_1.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_1_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "だっこ～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_1_2.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_2_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "んん……？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_2_1.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_2_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "せんせ？どうして動かないんですかぁ？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_2_2.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_3_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ほら、早く～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_3_1.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_3_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "だっこ、ですぅ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_3_2.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_4_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "んんーんー……！無理ですぅ！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_4_1.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_4_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生が起こしたんですよぉ？責任とって、ちゃんと抱っこしてくださらないと……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_4_2.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_5_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "もう！ほら、早くしてください……ね？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_5_1.ogg"
+      },
+      {
+        "description": "ch0358_memoriallobby_5_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "でないと、わたくしの腕が疲れちゃいますぅ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_memoriallobby_5_2.ogg"
+      },
+      {
+        "description": "ch0358_relationship_up_1",
+        "category": "growup",
+        "text": "",
+        "text_original": "こちらにいらしてくださぁい、先生♪さあ、わたくしがぎゅーっとして差し上げます！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_relationship_up_1.ogg"
+      },
+      {
+        "description": "ch0358_relationship_up_2",
+        "category": "growup",
+        "text": "",
+        "text_original": "ふふ……先生のおそばは、とてもぽかぽかしますねぇ。日当たりの良い場所でのんびりしているお花の気持ちになります～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_relationship_up_2.ogg"
+      },
+      {
+        "description": "ch0358_relationship_up_3",
+        "category": "growup",
+        "text": "",
+        "text_original": "わたくしが甘えても……見捨てたりなんてしませんよねぇ？ふふっ……そのお言葉を信じていますからねぇ？ほら、ダラ～ッとしましょう？",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_relationship_up_3.ogg"
+      },
+      {
+        "description": "ch0358_relationship_up_4",
+        "category": "growup",
+        "text": "",
+        "text_original": "先生はわたくしの太陽……な、なんでもありません！聞かなかったことにしてくださぁい……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_relationship_up_4.ogg"
+      },
+      {
+        "description": "ch0358_season_birthday_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "わたくしの誕生日を覚えていてくださったのですかぁ？わぁ……。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_birthday_1.ogg"
+      },
+      {
+        "description": "ch0358_season_birthday_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "と～っても嬉しいですぅ♪本日は、い～っぱい、甘えさせてくださいねぇ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_birthday_2.ogg"
+      },
+      {
+        "description": "ch0358_season_birthday_player_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生、お誕生日おめでとうございます！記念樹を植えておきましたよぉ～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_birthday_player_1.ogg"
+      },
+      {
+        "description": "ch0358_season_birthday_player_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生に似て、まっすぐ優しく育つことでしょう。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_birthday_player_2.ogg"
+      },
+      {
+        "description": "ch0358_season_halloween",
+        "category": "lobby",
+        "text": "",
+        "text_original": "トリック・オア・トリートです～！お菓子をくださらないなら……雑草を植えちゃいますよぉ～！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_halloween.ogg"
+      },
+      {
+        "description": "ch0358_season_newyear",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生、謹んで新春のお慶びを申し上げますぅ。本年もわたくしと共に、実り多き一年となりますように！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_newyear.ogg"
+      },
+      {
+        "description": "ch0358_season_xmas_1",
+        "category": "lobby",
+        "text": "",
+        "text_original": "先生、メリー・クリスマスです！……うちのメリーが栗になっているわけではありませんよぉ！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_xmas_1.ogg"
+      },
+      {
+        "description": "ch0358_season_xmas_2",
+        "category": "lobby",
+        "text": "",
+        "text_original": "クリスマスツリーの飾り付けは園芸部にお任せくださぁい！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_season_xmas_2.ogg"
+      },
+      {
+        "description": "ch0358_tactic_defeat_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_defeat_1.ogg"
+      },
+      {
+        "description": "ch0358_tactic_defeat_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_defeat_2.ogg"
+      },
+      {
+        "description": "ch0358_tactic_in_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "周辺の地形と植生はぜ～んぶ覚えてますよぉ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_in_1.ogg"
+      },
+      {
+        "description": "ch0358_tactic_in_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "さて、しっかりと耕していきましょうねぇ。……この戦場を♪",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_in_2.ogg"
+      },
+      {
+        "description": "ch0358_tactic_victory_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "ふふっ、剪定完了、です！",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_victory_1.ogg"
+      },
+      {
+        "description": "ch0358_tactic_victory_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "次の区域へ行きましょう～",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/ch0358_tactic_victory_2.ogg"
+      },
+      {
+        "description": "CH0358_Title",
+        "category": "lobby",
+        "text": "",
+        "text_original": "ブルーアーカイブ！うふふっ。",
+        "file": "https://static.kivo.wiki/voices/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/jp/CH0358_Title.ogg"
+      }
+    ],
     "voice_cn": [],
     "voice_kr": [],
-    "gallery": [],
-    "gift_data": null,
-    "furniture": null,
+    "gallery": [
+      {
+        "title": "初始立绘差分",
+        "images": [
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_00.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_01.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_02.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_07.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_09.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_03.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_04.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_05.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_08.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_11.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_13.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_06.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_12.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_10.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_14.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_17.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_15.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_16.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_19.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_21.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_23.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_22.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_99.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_20.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_Idle_01.png",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%88%9D%E5%A7%8B%E7%AB%8B%E7%BB%98%E5%B7%AE%E5%88%86/CH0358_spr_18.png"
+        ]
+      },
+      {
+        "title": "官方图集",
+        "images": [
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/ikumi_banner_jp.jpg",
+          "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/gallery/%E5%AE%98%E6%96%B9%E5%9B%BE%E9%9B%86/ikumi_intro_jp.jpg"
+        ]
+      }
+    ],
+    "gift_data": [
+      {
+        "id": 95,
+        "favorability": 60
+      },
+      {
+        "id": 142,
+        "favorability": 240
+      },
+      {
+        "id": 74,
+        "favorability": 40
+      },
+      {
+        "id": 96,
+        "favorability": 40
+      },
+      {
+        "id": 92,
+        "favorability": 40
+      },
+      {
+        "id": 93,
+        "favorability": 40
+      }
+    ],
+    "furniture": [
+      2115
+    ],
     "character_datas": [
       {
-        "character_id": 0,
-        "dev_name": "",
+        "character_id": 10156,
+        "dev_name": "CH0358",
         "combat_style": "default",
         "type": "Tank",
         "attack_attribute": "Vibration",
@@ -81,11 +923,32 @@
         "battlefield_position": "STRIKER",
         "rarity": 3,
         "limited": false,
-        "outdoor_adaptability": "",
-        "indoor_adaptability": "",
-        "street_adaptability": "",
-        "equipment": null,
-        "cultivate_material": [],
+        "outdoor_adaptability": "D",
+        "indoor_adaptability": "S",
+        "street_adaptability": "B",
+        "equipment": [
+          9,
+          10,
+          2
+        ],
+        "cultivate_material": [
+          40,
+          46,
+          48,
+          51,
+          179,
+          182,
+          183,
+          185,
+          19,
+          444,
+          445,
+          446,
+          447,
+          419,
+          420,
+          421
+        ],
         "favorite_equipment": 0,
         "skill": {
           "ex_skill": [
@@ -101,7 +964,23 @@
               "info": [
                 {
                   "cost": 4,
-                  "describe": "防御贯穿值增加X， <br>基础熟练度增加X，<br>攻击速度增加（持续X秒）"
+                  "describe": "防御贯穿值增加527， <br>基础熟练度增加27.8%，<br>攻击速度增加33.8%（持续42秒）"
+                },
+                {
+                  "cost": 4,
+                  "describe": "防御贯穿值增加606， <br>基础熟练度增加32%，<br>攻击速度增加38.9%（持续42秒）"
+                },
+                {
+                  "cost": 4,
+                  "describe": "防御贯穿值增加764， <br>基础熟练度增加40.3%，<br>攻击速度增加49.1%（持续42秒）"
+                },
+                {
+                  "cost": 4,
+                  "describe": "防御贯穿值增加843， <br>基础熟练度增加44.5%，<br>攻击速度增加54.2%（持续42秒）"
+                },
+                {
+                  "cost": 4,
+                  "describe": "防御贯穿值增加1001， <br>基础熟练度增加52.8%，<br>攻击速度增加64.3%（持续42秒）"
                 }
               ]
             }
@@ -119,7 +998,43 @@
               "info": [
                 {
                   "cost": 1,
-                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续X秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加X（持续X秒）"
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加6.1%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加6.4%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加6.7%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加8%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加8.3%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加8.6%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加9.8%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加10.1%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加10.4%（持续35秒）"
+                },
+                {
+                  "cost": 1,
+                  "describe": "使用EX技能时，对1名敌人敌人施加集火状态（持续35秒）<br> 若目标为「弹力装甲」，使其受到的克制伤害量增加11.7%（持续35秒）"
                 }
               ]
             },
@@ -135,7 +1050,43 @@
               "info": [
                 {
                   "cost": 1,
-                  "describe": "防御力增加X"
+                  "describe": "防御力增加14%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加14.7%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加15.4%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加18.2%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加18.9%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加19.6%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加22.4%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加23.1%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加23.8%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "防御力增加26.6%"
                 }
               ]
             },
@@ -151,7 +1102,43 @@
               "info": [
                 {
                   "cost": 1,
-                  "describe": "攻击时，一定概率令敌人防御力减少X<br>（持续X秒）（冷却时间X秒）<br> 若目标为超大型，则使其防御力进一步减少X"
+                  "describe": "攻击时，50%概率令敌人防御力减少4.6%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少13.8%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少4.8%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少14.5%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少5.1%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少15.2%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少6%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少18%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少6.2%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少18.7%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少6.5%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少19.4%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少7.4%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少22.2%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少7.6%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少22.9%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少7.8%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少23.6%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "攻击时，50%概率令敌人防御力减少8.8%<br>（持续19秒秒）（冷却时间10秒秒）<br> 若目标为超大型，则使其防御力进一步减少26.3%"
                 }
               ]
             }
@@ -159,32 +1146,102 @@
         },
         "basic": [
           {
-            "max_hp": 0,
-            "attack": 0,
-            "defense": 0,
-            "healing": 0,
-            "accuracy": 0,
-            "evasion": 0,
-            "crit": 0,
-            "crit_res": 0,
-            "crit_dmg": 0,
-            "crit_dmg_res": 0,
-            "stability": 0,
-            "range": 0,
-            "cc_power": 0,
-            "cc_res": 0,
-            "recovery_boost": 0,
-            "mag_count": 0
+            "max_hp": 3262,
+            "attack": 205,
+            "defense": 174,
+            "healing": 1692,
+            "accuracy": 102,
+            "evasion": 233,
+            "crit": 205,
+            "crit_res": 100,
+            "crit_dmg": 2,
+            "crit_dmg_res": 0.5,
+            "stability": 1356,
+            "range": 350,
+            "cc_power": 100,
+            "cc_res": 100,
+            "recovery_boost": 1,
+            "mag_count": 32
           }
         ],
         "weapons": {
-          "icon": "",
-          "name": "",
+          "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Weapon_Icon_CH0358.png",
+          "name": "梅莉",
           "name_cn": "",
-          "description": "",
+          "description": "育美取名为“梅莉”，并十分珍视的冲锋枪。<br>她每天都会像照料植物一样用心保养它。遵循着前任部长“子弹是暴力之种”的教诲，今天也在诚恳地播撒着种子。",
           "description_cn": "",
-          "info": [],
-          "skill": []
+          "info": [
+            {
+              "title": "无",
+              "description": "无"
+            },
+            {
+              "title": "固有武器最大等级 Lv.30 -> Lv.40 / 解锁被动技能+",
+              "description": "「茁壮成长」升级为「茁壮成长+」。"
+            },
+            {
+              "title": "固有武器最大等级 Lv.40 -> Lv.50 / 地形适应性强化 室内适应性 S -> SS",
+              "description": "在室内地形造成1.3倍伤害。处于掩体掩护下时掩护成功率增加75%，攻击时无视掩体概率增加75%。"
+            },
+            {
+              "title": "固有武器最大等级 Lv.50 -> Lv.60 / 数据强化 振动克制伤害增加",
+              "description": "攻击类型为振动的克制伤害增加10%。"
+            }
+          ],
+          "skill": [
+            {
+              "icon": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/skill_icon/Ylgk0NiLCsNArVxBkTbDMANS3vzh6eFb.png",
+              "title": "茁壮成长+",
+              "title_cn": "",
+              "preview": "",
+              "max_level": 10,
+              "link_student_id": 0,
+              "is_passive_skill": true,
+              "derived_skills": [],
+              "info": [
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1000，并且防御力增加14%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1050，并且防御力增加14.7%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1100，并且防御力增加15.4%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1300，并且防御力增加18.2%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1350，并且防御力增加18.9%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1400，并且防御力增加19.6%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1600，并且防御力增加22.4%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1650，并且防御力增加23.1%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1700，并且防御力增加23.8%"
+                },
+                {
+                  "cost": 1,
+                  "describe": "负面效果持续力增加1900，并且防御力增加26.6%"
+                }
+              ]
+            }
+          ]
         }
       }
     ],
@@ -195,10 +1252,10 @@
     "supplementary_uuid": "cc604fac-b98e-47bb-bb09-15a56082d44f",
     "supplementary_declare_uuid": "b31bc515-8dc8-4b8a-8bb7-3fdd51e8ef15",
     "created_at": 1797677185,
-    "updated_at": 1797740080
+    "updated_at": 1798033703
   },
   "message": "OK",
   "success": true,
-  "time": 1797979217,
+  "time": 1798065072,
   "version": "v1.0.0-beta.44"
 }

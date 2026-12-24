@@ -2,8 +2,32 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 216,
+        "name": "一般技术笔记抽选盒",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/3ujFUIwTNEXgXUn6FZsDN54HuoCvJRgy.png",
+        "rarity": 2,
+        "description": "使用时，以相同的概率获得1个一般技术笔记的抽选盒"
+      },
+      {
+        "id": 343,
+        "name": "一般技术笔记箱",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/uDEHOFnicEXiQhzxzC3dx1Mc4otEWnjT.png",
+        "rarity": 2,
+        "description": "装有强化技能的技术笔记的箱子。  ※ 此物品在获得后立刻被使用"
+      },
+      {
+        "id": 597,
+        "name": "一般技术笔记箱",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/qjRHL38hBm4zW0GdkxVFm1uv4ouGeWJP.png",
+        "rarity": 2,
+        "description": "装有强化技能的技术笔记的箱子。  ※ 此物品在获得后立刻被使用 （随机获得一个已实装学院的一般技术笔记）"
+      },
       {
         "id": 609,
         "name": "一般技术笔记箱",
@@ -59,35 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/nnbj3zXwpIvQmddknOPLDhZWJ6Twmoia.png",
         "rarity": 2,
         "description": "把阿里乌斯学生的战术活动记录成视频的教育用BD。"
-      },
-      {
-        "id": 2060,
-        "name": "一般战术教育BD（奥德赛）",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/DX7yVJcGOSzplNYCfwLvUo5phIKCpknQ.png",
-        "rarity": 2,
-        "description": "把奥德赛学生的战术活动记录成视频的教育用BD。"
-      },
-      {
-        "id": 198,
-        "name": "一般战术教育BD（百鬼夜行）",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/09f8H8A2fjBVocGOtaxUb2jrhPaOmlW8.png",
-        "rarity": 2,
-        "description": "把百鬼夜行学生的战术活动记录成视频的教育用BD。"
-      },
-      {
-        "id": 160,
-        "name": "一般战术教育BD（格赫娜）",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/VyzqmgBm2COPMaUnUpTpELaHVTnnsVft.png",
-        "rarity": 2,
-        "description": "把格赫娜学生的战术活动记录成视频的教育用BD。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980262,
+  "time": 1798066127,
   "version": "v1.0.0-beta.44"
 }

@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "equipments",
   "description": "Equipment records.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "equipments/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 78,
-  "alias_count": 79,
-  "normalized_alias_count": 79,
+  "total_items": 81,
+  "alias_count": 82,
+  "normalized_alias_count": 82,
   "by_id": {
     "2": {
       "id": 2,
@@ -1104,6 +1104,48 @@
       },
       "detail_path": "equipments/86.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/86.json"
+    },
+    "87": {
+      "id": 87,
+      "source_path": "equipments/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/index.json",
+      "item": {
+        "id": 87,
+        "name": "便携酒壶",
+        "name_cn": "",
+        "is_favorite": true,
+        "icon": "https://static.kivo.wiki/images/equipment/icon/wvvFG95oOVrT1VU7DOWtIr1T719cAqzk.png"
+      },
+      "detail_path": "equipments/87.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/87.json"
+    },
+    "88": {
+      "id": 88,
+      "source_path": "equipments/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/index.json",
+      "item": {
+        "id": 88,
+        "name": "粉色运动夹克",
+        "name_cn": "",
+        "is_favorite": true,
+        "icon": "https://static.kivo.wiki/images/equipment/icon/58MovyuzOaAVLDVAZq5D4RuOVyD5AzOs.png"
+      },
+      "detail_path": "equipments/88.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/88.json"
+    },
+    "89": {
+      "id": 89,
+      "source_path": "equipments/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/index.json",
+      "item": {
+        "id": 89,
+        "name": "只命中一发的靶纸",
+        "name_cn": "",
+        "is_favorite": true,
+        "icon": "https://static.kivo.wiki/images/equipment/icon/VsJ8WsMLWDUKg8deR3wFmZOV1KhbpMeP.png"
+      },
+      "detail_path": "equipments/89.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/89.json"
     }
   },
   "by_alias": {
@@ -1343,6 +1385,15 @@
     ],
     "爱书之人的坐垫": [
       "86"
+    ],
+    "便携酒壶": [
+      "87"
+    ],
+    "粉色运动夹克": [
+      "88"
+    ],
+    "只命中一发的靶纸": [
+      "89"
     ]
   },
   "by_normalized_alias": {
@@ -1582,6 +1633,15 @@
     ],
     "爱书之人的坐垫": [
       "86"
+    ],
+    "便携酒壶": [
+      "87"
+    ],
+    "粉色运动夹克": [
+      "88"
+    ],
+    "只命中一发的靶纸": [
+      "89"
     ]
   }
 }

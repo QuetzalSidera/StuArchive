@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 613,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "小森",
+        "given_name": "墨华",
+        "family_name_jp": "小森",
+        "given_name_jp": "スミカ",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%B0%8F%E6%A3%AE%20%E5%A2%A8%E5%8D%8E/original/CH0383_spr_Idle_01_1.053299999999988-404x456.png",
+        "school": 15,
+        "main_relation": 153
+      },
       {
         "id": 619,
         "skin": "",
@@ -117,22 +133,6 @@
         "main_relation": 153
       },
       {
-        "id": 589,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "密井",
-        "given_name": "京子",
-        "family_name_jp": "密井",
-        "given_name_jp": "キョウコ",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%AF%86%E4%BA%95%20%E4%BA%AC%E5%AD%90/original/avatar.png",
-        "school": 17,
-        "main_relation": 66
-      },
-      {
         "id": 379,
         "skin": "泳装",
         "skin_jp": "水着",
@@ -168,6 +168,6 @@
   },
   "message": "OK",
   "success": true,
-  "time": 1797979564,
+  "time": 1798065376,
   "version": "v1.0.0-beta.44"
 }

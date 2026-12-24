@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 355,
+        "skin": "西装",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "伊草",
+        "given_name": "遥香",
+        "family_name_jp": "伊草",
+        "given_name_jp": "ハルカ",
+        "family_name_cn": "伊草",
+        "given_name_cn": "春香",
+        "avatar": "https://static.kivo.wiki/images/students/%E4%BC%8A%E8%8D%89%20%E9%81%A5%E9%A6%99/%E8%A5%BF%E8%A3%85/avatar.png",
+        "school": 3,
+        "main_relation": 28
+      },
       {
         "id": 112,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%20Kei/original/Student_Portrait_CH0335_Collection.png",
         "school": 4,
         "main_relation": 39
-      },
-      {
-        "id": 20,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "各务",
-        "given_name": "千寻",
-        "family_name_jp": "各務",
-        "given_name_jp": "チヒロ",
-        "family_name_cn": "各务",
-        "given_name_cn": "千寻",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%90%84%E5%8A%A1%E5%8D%83%E5%AF%BB/avatar.png",
-        "school": 4,
-        "main_relation": 36
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979545,
+  "time": 1798065356,
   "version": "v1.0.0-beta.44"
 }

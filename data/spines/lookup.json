@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "spines",
   "description": "Spine asset metadata.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "spines/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 1810,
-  "alias_count": 1807,
-  "normalized_alias_count": 1807,
+  "total_items": 1816,
+  "alias_count": 1813,
+  "normalized_alias_count": 1813,
   "by_id": {
     "1": {
       "id": 1,
@@ -23542,6 +23542,84 @@
       },
       "detail_path": "spines/1931.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1931.json"
+    },
+    "1932": {
+      "id": 1932,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1932,
+        "name": "CH0359_Emoji",
+        "remark": "技能互动动画",
+        "type": "spr"
+      },
+      "detail_path": "spines/1932.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1932.json"
+    },
+    "1933": {
+      "id": 1933,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1933,
+        "name": "CH0358_spr",
+        "remark": "初始立绘",
+        "type": "spr"
+      },
+      "detail_path": "spines/1933.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1933.json"
+    },
+    "1934": {
+      "id": 1934,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1934,
+        "name": "CH0359_spr",
+        "remark": "初始立绘",
+        "type": "spr"
+      },
+      "detail_path": "spines/1934.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1934.json"
+    },
+    "1935": {
+      "id": 1935,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1935,
+        "name": "CH0360_spr",
+        "remark": "初始立绘",
+        "type": "spr"
+      },
+      "detail_path": "spines/1935.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1935.json"
+    },
+    "1936": {
+      "id": 1936,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1936,
+        "name": "CH0358_home",
+        "remark": "",
+        "type": "home"
+      },
+      "detail_path": "spines/1936.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1936.json"
+    },
+    "1937": {
+      "id": 1937,
+      "source_path": "spines/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/index.json",
+      "item": {
+        "id": 1937,
+        "name": "CH0359_home",
+        "remark": "",
+        "type": "home"
+      },
+      "detail_path": "spines/1937.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/spines/1937.json"
     }
   },
   "by_alias": {
@@ -28968,6 +29046,24 @@
     ],
     "CH0327_Emoji": [
       "1931"
+    ],
+    "CH0359_Emoji": [
+      "1932"
+    ],
+    "CH0358_spr": [
+      "1933"
+    ],
+    "CH0359_spr": [
+      "1934"
+    ],
+    "CH0360_spr": [
+      "1935"
+    ],
+    "CH0358_home": [
+      "1936"
+    ],
+    "CH0359_home": [
+      "1937"
     ]
   },
   "by_normalized_alias": {
@@ -34394,6 +34490,24 @@
     ],
     "ch0327_emoji": [
       "1931"
+    ],
+    "ch0359_emoji": [
+      "1932"
+    ],
+    "ch0358_spr": [
+      "1933"
+    ],
+    "ch0359_spr": [
+      "1934"
+    ],
+    "ch0360_spr": [
+      "1935"
+    ],
+    "ch0358_home": [
+      "1936"
+    ],
+    "ch0359_home": [
+      "1937"
     ]
   }
 }

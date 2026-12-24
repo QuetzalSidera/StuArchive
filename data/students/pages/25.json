@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 390,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "漆原",
+        "given_name": "辉夜",
+        "family_name_jp": "漆原",
+        "given_name_jp": "カグヤ",
+        "family_name_cn": "漆原",
+        "given_name_cn": "辉夜",
+        "avatar": "https://static.kivo.wiki/images/students/%E6%BC%86%E5%8E%9F%20%E8%BE%89%E5%A4%9C/original/CH0272_spr_Idle_01_0.9868000000000172-404x456.png",
+        "school": 7,
+        "main_relation": 106
+      },
       {
         "id": 606,
         "skin": "泳装",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E7%9B%91%E5%8E%9F%20%E7%BE%8E%E9%93%83/original/CH0352_spr_Idle_01_0.893399999999994-404x456%20%281%29.png",
         "school": 8,
         "main_relation": 63
-      },
-      {
-        "id": 84,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "和乐",
-        "given_name": "千世",
-        "family_name_jp": "和楽",
-        "given_name_jp": "チセ",
-        "family_name_cn": "和乐",
-        "given_name_cn": "千世",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%92%8C%E4%B9%90%20%E5%8D%83%E4%B8%96/avatar.png",
-        "school": 9,
-        "main_relation": 45
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979556,
+  "time": 1798065367,
   "version": "v1.0.0-beta.44"
 }

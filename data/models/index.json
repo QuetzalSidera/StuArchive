@@ -7,13 +7,13 @@
     "api_path": "/data/models/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/models/"
   },
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "list_key": "model",
   "id_key": "id",
   "max_page": 56,
   "synced_pages": 56,
-  "total_items": 552,
-  "details_synced": 552,
+  "total_items": 554,
+  "details_synced": 554,
   "details_enabled": true,
   "items": [
     {
@@ -2775,6 +2775,16 @@
       "id": 569,
       "name": "CH0340_Halo",
       "type": "halo"
+    },
+    {
+      "id": 570,
+      "name": "CH0358_Halo",
+      "type": "halo"
+    },
+    {
+      "id": 571,
+      "name": "CH0359_Halo",
+      "type": "halo"
     }
   ],
   "pages": [
@@ -3168,7 +3178,7 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/models/?page=56",
       "path": "models/pages/56.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/pages/56.json",
-      "item_count": 2
+      "item_count": 4
     }
   ],
   "details": [
@@ -6483,13 +6493,25 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/models/569",
       "path": "models/569.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/569.json"
+    },
+    {
+      "id": 570,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/models/570",
+      "path": "models/570.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/570.json"
+    },
+    {
+      "id": 571,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/models/571",
+      "path": "models/571.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/571.json"
     }
   ],
   "lookup": {
     "path": "models/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/lookup.json",
-    "alias_count": 552,
-    "normalized_alias_count": 552,
-    "total_items": 552
+    "alias_count": 554,
+    "normalized_alias_count": 554,
+    "total_items": 554
   }
 }

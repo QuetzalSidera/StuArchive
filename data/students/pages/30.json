@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 34,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "槌永",
+        "given_name": "日和",
+        "family_name_jp": "槌永",
+        "given_name_jp": "ヒヨリ",
+        "family_name_cn": "槌永",
+        "given_name_cn": "日和",
+        "avatar": "https://static.kivo.wiki/images/students/%E6%A7%8C%E6%B0%B8%20%E6%97%A5%E5%92%8C/avatar.png",
+        "school": 10,
+        "main_relation": 42
+      },
       {
         "id": 383,
         "skin": "泳装",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E7%A9%BA%E4%BA%95%E5%92%B2/avatar.png",
         "school": 11,
         "main_relation": 44
-      },
-      {
-        "id": 279,
-        "skin": "泳装",
-        "skin_jp": "水着",
-        "skin_cn": "泳装",
-        "skin_zh_tw": "泳裝",
-        "family_name": "空井",
-        "given_name": "咲",
-        "family_name_jp": "空井",
-        "given_name_jp": "サキ",
-        "family_name_cn": "空井",
-        "given_name_cn": "咲",
-        "avatar": "https://static.kivo.wiki/images/students/%E7%A9%BA%E4%BA%95%20%E5%92%B2/%E6%B3%B3%E8%A3%85/avatar.png",
-        "school": 11,
-        "main_relation": 44
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979560,
+  "time": 1798065371,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 84,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "和乐",
+        "given_name": "千世",
+        "family_name_jp": "和楽",
+        "given_name_jp": "チセ",
+        "family_name_cn": "和乐",
+        "given_name_cn": "千世",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%92%8C%E4%B9%90%20%E5%8D%83%E4%B8%96/avatar.png",
+        "school": 9,
+        "main_relation": 45
+      },
       {
         "id": 48,
         "skin": "泳装",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E5%A4%A7%E9%87%8E%20%E6%9C%88%E5%92%8F/%E7%A4%BC%E6%9C%8D/Student_Portrait_CH0297_Collection.png",
         "school": 9,
         "main_relation": 48
-      },
-      {
-        "id": 143,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "桑上",
-        "given_name": "果穗",
-        "family_name_jp": "桑上",
-        "given_name_jp": "カホ",
-        "family_name_cn": "桑上",
-        "given_name_cn": "果穗",
-        "avatar": "https://static.kivo.wiki/images/students/%E6%A1%91%E4%B8%8A%20%E6%9E%9C%E7%A9%97/avatar.png",
-        "school": 9,
-        "main_relation": 45
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979556,
+  "time": 1798065368,
   "version": "v1.0.0-beta.44"
 }

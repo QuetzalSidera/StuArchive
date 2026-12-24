@@ -7,13 +7,13 @@
     "api_path": "/data/items/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/items/"
   },
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "list_key": "item",
   "id_key": "id",
-  "max_page": 204,
-  "synced_pages": 204,
-  "total_items": 2038,
-  "details_synced": 2038,
+  "max_page": 205,
+  "synced_pages": 205,
+  "total_items": 2043,
+  "details_synced": 2043,
   "details_enabled": true,
   "items": [
     {
@@ -1255,6 +1255,14 @@
       "icon": "https://static.kivo.wiki/images/item/icon/2TIXS683BGme83mUVxHIMQRwoDH4IvDC.png",
       "rarity": 1,
       "description": "纺自己作曲留下的乐谱。从热情的抒情诗到死亡金属，跨度非常广。"
+    },
+    {
+      "id": 2118,
+      "name": "肥料袋",
+      "type": "default",
+      "icon": "https://static.kivo.wiki/images/item/icon/Wit2ZJuYOfg2NWZv4XnEbcNzJUbEbn3P.png",
+      "rarity": 1,
+      "description": "送到园艺部的肥料袋。比看上去沉得多。"
     },
     {
       "id": 403,
@@ -3329,6 +3337,14 @@
       "description": "内布拉盘的碎块。可用来进行各种制造及强化。"
     },
     {
+      "id": 2119,
+      "name": "楠木树叶",
+      "type": "default",
+      "icon": "https://static.kivo.wiki/images/item/icon/rENMNj83ocB14ExtvECEocCpOjelUG33.png",
+      "rarity": 1,
+      "description": "在森林深处捡到的楠木树叶。柔滑的香气幽幽飘散，宛如丝绸一般。"
+    },
+    {
       "id": 1366,
       "name": "能量饼干",
       "type": "default",
@@ -4127,6 +4143,14 @@
       "icon": "https://static.kivo.wiki/images/item/icon/wO1g2vbpm0ZK3lV7IYx2HTrH6uRyyk7y.png",
       "rarity": 1,
       "description": "以「人人都能使用」为卖点的溶剂萃取套装。有传闻说梅花园不愿购入这些装置。"
+    },
+    {
+      "id": 2117,
+      "name": "入部申请书",
+      "type": "default",
+      "icon": "https://static.kivo.wiki/images/item/icon/ZqzfCcWFQCMawjcW2SfqxQmS9QLQLdR0.png",
+      "rarity": 1,
+      "description": "园艺部的入部申请书。常年人手不足的园艺部，似乎一直在招收新社员。"
     },
     {
       "id": 210,
@@ -6119,6 +6143,14 @@
       "icon": "https://static.kivo.wiki/images/item/icon/FMvyWbrU8m1KSvE8NfAhcKeuJggCRfRE.png",
       "rarity": 1,
       "description": "正月抽御神签所需的抽签券。其实本来并不需要这个东西，只是黑龟组为了赚钱而制造出来的产品，卜卦完会依据结果给予不同商品。"
+    },
+    {
+      "id": 2116,
+      "name": "园艺铲",
+      "type": "default",
+      "icon": "https://static.kivo.wiki/images/item/icon/PSVp8wWsheyvQJloyI1RYTDDLmP7R2Po.png",
+      "rarity": 1,
+      "description": "一把用旧了的园艺铲。今天想必也在某处，有什么幼苗被种下吧。"
     },
     {
       "id": 368,
@@ -12137,6 +12169,14 @@
       "description": "可以烧水和做些简单料理的厨房。"
     },
     {
+      "id": 2115,
+      "name": "迷你园艺部室",
+      "type": "furniture",
+      "icon": "https://static.kivo.wiki/images/item/icon/C3WGdzbWzFrxLtf29mwNxXvJIKfRpvIk.png",
+      "rarity": 4,
+      "description": "微缩版园艺部活动室。园艺用品挤得满满当当。在场的人不同，房间氛围也会截然不同。"
+    },
+    {
       "id": 1864,
       "name": "密闭式储物柜",
       "type": "furniture",
@@ -17748,7 +17788,14 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/?page=204",
       "path": "items/pages/204.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/pages/204.json",
-      "item_count": 8
+      "item_count": 10
+    },
+    {
+      "page": 205,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/?page=205",
+      "path": "items/pages/205.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/pages/205.json",
+      "item_count": 3
     }
   ],
   "details": [
@@ -18681,6 +18728,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/1743",
       "path": "items/1743.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1743.json"
+    },
+    {
+      "id": 2118,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/2118",
+      "path": "items/2118.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2118.json"
     },
     {
       "id": 403,
@@ -20237,6 +20290,12 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/399.json"
     },
     {
+      "id": 2119,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/2119",
+      "path": "items/2119.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2119.json"
+    },
+    {
       "id": 1366,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/1366",
       "path": "items/1366.json",
@@ -20835,6 +20894,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/1326",
       "path": "items/1326.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1326.json"
+    },
+    {
+      "id": 2117,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/2117",
+      "path": "items/2117.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2117.json"
     },
     {
       "id": 210,
@@ -22329,6 +22394,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/174",
       "path": "items/174.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/174.json"
+    },
+    {
+      "id": 2116,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/2116",
+      "path": "items/2116.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2116.json"
     },
     {
       "id": 368,
@@ -26843,6 +26914,12 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1834.json"
     },
     {
+      "id": 2115,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/items/2115",
+      "path": "items/2115.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2115.json"
+    },
+    {
       "id": 1864,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/items/1864",
       "path": "items/1864.json",
@@ -29984,8 +30061,8 @@
   "lookup": {
     "path": "items/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/lookup.json",
-    "alias_count": 2006,
-    "normalized_alias_count": 2006,
-    "total_items": 2038
+    "alias_count": 2011,
+    "normalized_alias_count": 2011,
+    "total_items": 2043
   }
 }

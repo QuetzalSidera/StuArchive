@@ -7,13 +7,13 @@
     "api_path": "/data/equipments/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/"
   },
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "list_key": "equipment",
   "id_key": "id",
-  "max_page": 8,
-  "synced_pages": 8,
-  "total_items": 78,
-  "details_synced": 78,
+  "max_page": 9,
+  "synced_pages": 9,
+  "total_items": 81,
+  "details_synced": 81,
   "details_enabled": true,
   "items": [
     {
@@ -561,6 +561,27 @@
       "name_cn": "",
       "is_favorite": true,
       "icon": "https://static.kivo.wiki/images/equipment/icon/kModCtqIwXN2JJB11oqAqzEVg8GC10D7.png"
+    },
+    {
+      "id": 87,
+      "name": "便携酒壶",
+      "name_cn": "",
+      "is_favorite": true,
+      "icon": "https://static.kivo.wiki/images/equipment/icon/wvvFG95oOVrT1VU7DOWtIr1T719cAqzk.png"
+    },
+    {
+      "id": 88,
+      "name": "粉色运动夹克",
+      "name_cn": "",
+      "is_favorite": true,
+      "icon": "https://static.kivo.wiki/images/equipment/icon/58MovyuzOaAVLDVAZq5D4RuOVyD5AzOs.png"
+    },
+    {
+      "id": 89,
+      "name": "只命中一发的靶纸",
+      "name_cn": "",
+      "is_favorite": true,
+      "icon": "https://static.kivo.wiki/images/equipment/icon/VsJ8WsMLWDUKg8deR3wFmZOV1KhbpMeP.png"
     }
   ],
   "pages": [
@@ -618,7 +639,14 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/?page=8",
       "path": "equipments/pages/8.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/pages/8.json",
-      "item_count": 8
+      "item_count": 10
+    },
+    {
+      "page": 9,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/?page=9",
+      "path": "equipments/pages/9.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/pages/9.json",
+      "item_count": 1
     }
   ],
   "details": [
@@ -1089,13 +1117,31 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/86",
       "path": "equipments/86.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/86.json"
+    },
+    {
+      "id": 87,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/87",
+      "path": "equipments/87.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/87.json"
+    },
+    {
+      "id": 88,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/88",
+      "path": "equipments/88.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/88.json"
+    },
+    {
+      "id": 89,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/equipments/89",
+      "path": "equipments/89.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/89.json"
     }
   ],
   "lookup": {
     "path": "equipments/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/lookup.json",
-    "alias_count": 79,
-    "normalized_alias_count": 79,
-    "total_items": 78
+    "alias_count": 82,
+    "normalized_alias_count": 82,
+    "total_items": 81
   }
 }

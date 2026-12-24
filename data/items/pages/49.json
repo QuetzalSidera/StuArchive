@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 132,
+        "name": "巧克力螺丝",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/zqlSQUWAzY05vPIxy0ygbc3NJ4IFL7iP.png",
+        "rarity": 1,
+        "description": "雕刻成螺丝造型并镶上银箔的巧克力。外观看起来就跟真的螺丝一样，但可不能拿来当成工具使用。"
+      },
+      {
+        "id": 45,
+        "name": "巧克力墨水",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/ep5OJIUe4TruSQZVlWuMr8efUPBWLIbl.png",
+        "rarity": 1,
+        "description": "这块巧克力蕴藏着诺亚那份甜蜜的恶作剧之心。因为难以浸染笔尖所以并不适合书写，但想要传达心意时它就是最合适的墨水。"
+      },
       {
         "id": 130,
         "name": "巧克力砲弹MK.2",
@@ -67,27 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/RnTe1vohdULxALuiOm0ic7hQenZfjS7I.png",
         "rarity": 1,
         "description": "玛丽送的修女像。用巧克力做成的。可能从一开始就不是做来吃的，只是拿来摆着好看而已。"
-      },
-      {
-        "id": 310,
-        "name": "巧克力硬币",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/HCGxkdLuS58OA0qb5OzAdvp59Yoi0DZC.png",
-        "rarity": 1,
-        "description": "Golden Fleece号的代表性零食之一。虽然不是真正的硬币，但因为滋味可口，在学生之间很受欢迎。"
-      },
-      {
-        "id": 1084,
-        "name": "巧克力月饼",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/5jE6r7sDPjRbmzsTvBLbhTZArGX2I1GQ.png",
-        "rarity": 1,
-        "description": "瑠美以拜托老师“试吃”为理由制作的巧克力月饼。像厨师一样用各种各样的方法制作，每一种都包含着希望老师品尝的想法。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980241,
+  "time": 1798066104,
   "version": "v1.0.0-beta.44"
 }

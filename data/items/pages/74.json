@@ -2,8 +2,32 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 234,
+        "name": "一般战术教育BD抽选盒",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/409y4xRrMHXJQ5bXU1uV7t9wDsc8NbqQ.png",
+        "rarity": 2,
+        "description": "使用时，以相同的概率获得1个一般战术教育BD的抽选盒"
+      },
+      {
+        "id": 335,
+        "name": "一般战术教育BD箱",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/ibS187R2AJwLV9nvOKlKVBNZK7dpXQMc.png",
+        "rarity": 2,
+        "description": "装有提升EX技能所需的战术教育BD的箱子。  ※ 此物品在获得后立刻被使用"
+      },
+      {
+        "id": 453,
+        "name": "一般战术教育BD箱",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/Ru0qX87fAxz3W1wNeHKr5v6EWQAlkulc.png",
+        "rarity": 2,
+        "description": "装有提升EX技能所需的战术教育BD的箱子。  ※ 此物品在获得后立刻被使用 （随机获得一个已实装学院的一般战术教育BD）"
+      },
       {
         "id": 475,
         "name": "一般战术教育BD箱",
@@ -59,35 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/EFymFnNVWbJmTmnut8sQmjHE7mAg9gGN.png",
         "rarity": 1,
         "description": "便携性极佳的洗涤剂，少量即可轻松去除污渍。特别适合清除可疑黏液残留物。"
-      },
-      {
-        "id": 175,
-        "name": "一起努力换来的成果",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/GwXQljnLhzqJZOhHfusyhiUejyjQiu59.png",
-        "rarity": 1,
-        "description": "芹香从和老师一起打工的地方收到的顶级巧克力蛋糕。香甜柔软的蛋糕，伴随着辛苦工作的汗水滋味。"
-      },
-      {
-        "id": 1098,
-        "name": "伊吹制作的巧克力布丁",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/8srprcQA4rvQjRlSBdCPreJ9QaEwdtUH.png",
-        "rarity": 1,
-        "description": "伊吹准备的手工巧克力布丁。精心制作的结果，增加了很多材料，变得非常甜。一次吃很多的话舌头可能会发麻。"
-      },
-      {
-        "id": 35,
-        "name": "伊吕波的手工巧克力棒",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/VUQxl4YtLePDrxLBMxqES3lXv6N1Rx5J.png",
-        "rarity": 1,
-        "description": "与伊吕波购物归途中得到的，手工棒状巧克力。其中一根还残留着「痕迹」。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980263,
+  "time": 1798066129,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,16 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 1733,
+        "name": "基础技术笔记（狂猎）",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/Wuc4qDWkUfU8ypJoWGtY9h4O0QniDBI8.png",
+        "rarity": 1,
+        "description": "归纳狂猎艺术学院战术核心的秘法笔记。"
+      },
       {
         "id": 6,
         "name": "基础技术笔记（千禧）",
@@ -75,19 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/98aSxnJvkHJ4dB0W0Dn5RErpKnsSn0Hv.png",
         "rarity": 1,
         "description": "装有强化技能的技术笔记的箱子。  ※ 此物品在获得后立刻被使用 （随机获得一个百鬼夜行、圣三一或阿里乌斯的基础技术笔记）"
-      },
-      {
-        "id": 628,
-        "name": "基础技术笔记箱",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/qfqbbLaDwIBg4WHFiVfIospw9aLTXLI5.png",
-        "rarity": 1,
-        "description": "装有强化技能的技术笔记的箱子。  ※ 此物品在获得后立刻被使用 （随机获得一个阿比多斯、千禧或红冬的基础技术笔记）"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980223,
+  "time": 1798066086,
   "version": "v1.0.0-beta.44"
 }

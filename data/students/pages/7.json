@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 500,
+        "skin": "偶像",
+        "skin_jp": "アイドル",
+        "skin_cn": "偶像",
+        "skin_zh_tw": "偶像",
+        "family_name": "苍森",
+        "given_name": "美弥",
+        "family_name_jp": "蒼森",
+        "given_name_jp": "ミネ",
+        "family_name_cn": "苍森",
+        "given_name_cn": "美祢",
+        "avatar": "https://static.kivo.wiki/images/students/%E8%8B%8D%E6%A3%AE%20%E7%BE%8E%E5%BC%A5/%E5%81%B6%E5%83%8F/Student_Portrait_CH0275_Collection.png",
+        "school": 2,
+        "main_relation": 10
+      },
       {
         "id": 653,
         "skin": "",
@@ -16,7 +32,7 @@
         "given_name_jp": "イクミ",
         "family_name_cn": "",
         "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+        "avatar": "https://static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png",
         "school": 2,
         "main_relation": 161
       },
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E7%BE%BD%E5%B7%9D%20%E8%8E%B2%E8%A7%81/%E4%BD%93%E8%82%B2%E6%9C%8D/avatar.png",
         "school": 2,
         "main_relation": 8
-      },
-      {
-        "id": 541,
-        "skin": "泳装",
-        "skin_jp": "水着",
-        "skin_cn": "泳装",
-        "skin_zh_tw": "泳裝",
-        "family_name": "羽川",
-        "given_name": "莲见",
-        "family_name_jp": "羽川",
-        "given_name_jp": "ハスミ",
-        "family_name_cn": "羽川",
-        "given_name_cn": "莲见",
-        "avatar": "https://static.kivo.wiki/images/students/%E7%BE%BD%E5%B7%9D%20%E8%8E%B2%E8%A7%81/%E6%B3%B3%E8%A3%85/Student_Portrait_CH0291_Collection.png",
-        "school": 2,
-        "main_relation": 8
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979539,
+  "time": 1798065348,
   "version": "v1.0.0-beta.44"
 }

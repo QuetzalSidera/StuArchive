@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 541,
+        "skin": "泳装",
+        "skin_jp": "水着",
+        "skin_cn": "泳装",
+        "skin_zh_tw": "泳裝",
+        "family_name": "羽川",
+        "given_name": "莲见",
+        "family_name_jp": "羽川",
+        "given_name_jp": "ハスミ",
+        "family_name_cn": "羽川",
+        "given_name_cn": "莲见",
+        "avatar": "https://static.kivo.wiki/images/students/%E7%BE%BD%E5%B7%9D%20%E8%8E%B2%E8%A7%81/%E6%B3%B3%E8%A3%85/Student_Portrait_CH0291_Collection.png",
+        "school": 2,
+        "main_relation": 8
+      },
       {
         "id": 181,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E4%B8%B9%E8%8A%B1%20%E4%BC%8A%E5%90%B9/avatar.png",
         "school": 3,
         "main_relation": 24
-      },
-      {
-        "id": 609,
-        "skin": "泳装",
-        "skin_jp": "水着",
-        "skin_cn": "泳装",
-        "skin_zh_tw": "泳裝",
-        "family_name": "丹花",
-        "given_name": "伊吹",
-        "family_name_jp": "丹花",
-        "given_name_jp": "イブキ",
-        "family_name_cn": "丹花",
-        "given_name_cn": "伊吹",
-        "avatar": "https://static.kivo.wiki/images/students/%E4%B8%B9%E8%8A%B1%20%E4%BC%8A%E5%90%B9/%E6%B3%B3%E8%A3%85/Student_Portrait_CH0347_Collection.png",
-        "school": 3,
-        "main_relation": 24
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979540,
+  "time": 1798065349,
   "version": "v1.0.0-beta.44"
 }

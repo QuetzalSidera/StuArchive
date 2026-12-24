@@ -2,8 +2,16 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 1893,
+        "name": "礼盒装巧克力",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/bA1mQbP5Muj6AqmfCTbuMVakhsmV4Xga.png",
+        "rarity": 1,
+        "description": "包装十分豪华的礼盒。里面只放了一枚手作巧克力。尽管数量稀少，但却是充满了尼娅的恶作剧之心的上品。"
+      },
       {
         "id": 893,
         "name": "礼物箱",
@@ -75,19 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/kExnyIZoWTDCzQwYyfA885Mu5A3y7Fxd.png",
         "rarity": 1,
         "description": "从书上撕下的罗洪特抄本的书页。可用来进行各种制造及强化。"
-      },
-      {
-        "id": 520,
-        "name": "罗蕾莱徽章设计图",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/XAMDFaz8wUZhR4pUCIWrrB3SjHIcQvWw.png",
-        "rarity": 1,
-        "description": "可用于制作装备的设计图。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980230,
+  "time": 1798066093,
   "version": "v1.0.0-beta.44"
 }

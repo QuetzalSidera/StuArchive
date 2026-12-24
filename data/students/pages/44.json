@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 190,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "",
+        "given_name": "不良学生C",
+        "family_name_jp": "",
+        "given_name_jp": "チンピラC",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E9%87%8D%E6%9C%BA%E6%9E%AA%E4%B8%8D%E8%89%AF/avatar.png",
+        "school": 17,
+        "main_relation": 80
+      },
       {
         "id": 149,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%20%E6%9A%B4%E8%B5%B0%E6%97%8F%E8%80%81%E5%A4%A7/original/NP0246.png",
         "school": 17,
         "main_relation": 138
-      },
-      {
-        "id": 310,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "",
-        "given_name": "黑市组织成员A",
-        "family_name_jp": "",
-        "given_name_jp": "",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E9%BB%91%E5%B8%82%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98A/avatar.png",
-        "school": 17,
-        "main_relation": 86
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979573,
+  "time": 1798065386,
   "version": "v1.0.0-beta.44"
 }

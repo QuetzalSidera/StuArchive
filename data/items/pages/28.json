@@ -2,8 +2,16 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 1034,
+        "name": "坏掉的中空十二面体",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/hb1ByuHNfNOwi9VgoDlclp7a82JtjV7B.png",
+        "rarity": 2,
+        "description": " 被破坏到无法确定原始形状的中空十二面体。用于制造和强化。"
+      },
       {
         "id": 205,
         "name": "环境美化活动用垃圾袋",
@@ -75,19 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/860bUsJq6VzNARCcHSsdLcVMCOLUTyFk.png",
         "rarity": 1,
         "description": "记录了学生们与老师各种回忆的胶片。"
-      },
-      {
-        "id": 437,
-        "name": "毁损的伏尼契手稿",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/dR4G9IS1sZceLFh4hNSWq8GXFOQuR1ra.png",
-        "rarity": 2,
-        "description": "破烂不堪，被涂毁损的伏尼契手稿。可用来进行各种制造及强化。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980221,
+  "time": 1798066084,
   "version": "v1.0.0-beta.44"
 }

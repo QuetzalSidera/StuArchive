@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 120,
+        "skin": "温泉",
+        "skin_jp": "温泉",
+        "skin_cn": "温泉",
+        "skin_zh_tw": "溫泉",
+        "family_name": "天见",
+        "given_name": "和香",
+        "family_name_jp": "天見",
+        "given_name_jp": "ノドカ",
+        "family_name_cn": "天见",
+        "given_name_cn": "和香",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%A4%A9%E8%A7%81%20%E5%92%8C%E9%A6%99/%E6%B8%A9%E6%B3%89/avatar.png",
+        "school": 5,
+        "main_relation": 55
+      },
       {
         "id": 644,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E6%B1%A0%E4%BB%93%20%E7%8E%9B%E5%88%A9%E5%A8%9C/avatar.png",
         "school": 5,
         "main_relation": 54
-      },
-      {
-        "id": 389,
-        "skin": "旗袍",
-        "skin_jp": "チーパオ",
-        "skin_cn": "旗袍",
-        "skin_zh_tw": "旗袍",
-        "family_name": "池仓",
-        "given_name": "玛丽娜",
-        "family_name_jp": "池倉",
-        "given_name_jp": "マリナ",
-        "family_name_cn": "池仓",
-        "given_name_cn": "真里奈",
-        "avatar": "https://static.kivo.wiki/images/students/%E6%B1%A0%E4%BB%93%20%E7%8E%9B%E4%B8%BD%E5%A8%9C/%E6%97%97%E8%A2%8D/avatar.png",
-        "school": 5,
-        "main_relation": 54
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979553,
+  "time": 1798065364,
   "version": "v1.0.0-beta.44"
 }

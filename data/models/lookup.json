@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "models",
   "description": "3D model metadata.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "models/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 552,
-  "alias_count": 552,
-  "normalized_alias_count": 552,
+  "total_items": 554,
+  "alias_count": 554,
+  "normalized_alias_count": 554,
   "by_id": {
     "1": {
       "id": 1,
@@ -6636,6 +6636,30 @@
       },
       "detail_path": "models/569.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/569.json"
+    },
+    "570": {
+      "id": 570,
+      "source_path": "models/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/index.json",
+      "item": {
+        "id": 570,
+        "name": "CH0358_Halo",
+        "type": "halo"
+      },
+      "detail_path": "models/570.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/570.json"
+    },
+    "571": {
+      "id": 571,
+      "source_path": "models/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/index.json",
+      "item": {
+        "id": 571,
+        "name": "CH0359_Halo",
+        "type": "halo"
+      },
+      "detail_path": "models/571.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/models/571.json"
     }
   },
   "by_alias": {
@@ -8294,6 +8318,12 @@
     ],
     "CH0340_Halo": [
       "569"
+    ],
+    "CH0358_Halo": [
+      "570"
+    ],
+    "CH0359_Halo": [
+      "571"
     ]
   },
   "by_normalized_alias": {
@@ -9952,6 +9982,12 @@
     ],
     "ch0340_halo": [
       "569"
+    ],
+    "ch0358_halo": [
+      "570"
+    ],
+    "ch0359_halo": [
+      "571"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "profile_type": "student",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id": 80,
   "display_name": "静山 真白（泳装）",
   "names": {
@@ -620,7 +620,19 @@
       }
     ],
     "favorite_equipment": {
-      "id": 0
+      "id": 88,
+      "name": "粉色运动夹克",
+      "name_cn": "",
+      "is_favorite": true,
+      "info": [
+        {
+          "description": "轻便结实的夏季夹克。狙击手在夏日烈阳下长时间执行作战时的必需品。",
+          "description_cn": "",
+          "icon": "https://static.kivo.wiki/images/equipment/icon/58MovyuzOaAVLDVAZq5D4RuOVyD5AzOs.png"
+        }
+      ],
+      "detail_path": "equipments/88.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/equipments/88.json"
     },
     "cultivate_materials": [
       {
@@ -2122,8 +2134,8 @@
   "source": {
     "detail_path": "students/80.json",
     "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/80.json",
-    "upstream_time": 1797979548,
-    "updated_at": 1793528851,
+    "upstream_time": 1798065302,
+    "updated_at": 1798035153,
     "created_at": 1685017608
   }
 }

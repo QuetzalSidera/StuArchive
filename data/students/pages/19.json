@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 574,
+        "skin": "临战",
+        "skin_jp": "臨戦",
+        "skin_cn": "武装",
+        "skin_zh_tw": "武裝",
+        "family_name": "天童",
+        "given_name": "爱丽丝",
+        "family_name_jp": "天童",
+        "given_name_jp": "アリス",
+        "family_name_cn": "天童",
+        "given_name_cn": "爱丽丝",
+        "avatar": "https://static.kivo.wiki/images/students/%E5%A4%A9%E7%AB%A5%20%E7%88%B1%E4%B8%BD%E4%B8%9D/%E4%B8%B4%E6%88%98/Student_Portrait_CH0334_Collection.png",
+        "school": 4,
+        "main_relation": 37
+      },
       {
         "id": 152,
         "skin": "女仆",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E5%92%8C%E6%B3%89%E5%85%83%20%E8%89%BE%E7%B1%B3/avatar.png",
         "school": 4,
         "main_relation": 39
-      },
-      {
-        "id": 576,
-        "skin": "临战",
-        "skin_jp": "臨戦",
-        "skin_cn": "武装",
-        "skin_zh_tw": "武裝",
-        "family_name": "和泉元",
-        "given_name": "艾米",
-        "family_name_jp": "和泉元",
-        "given_name_jp": "エイミ",
-        "family_name_cn": "和泉元",
-        "given_name_cn": "艾米",
-        "avatar": "https://static.kivo.wiki/images/students/%20%E5%92%8C%E6%B3%89%E5%85%83%20%E8%89%BE%E7%B1%B3/%E4%B8%B4%E6%88%98/Student_Portrait_CH0337_Collection.png",
-        "school": 4,
-        "main_relation": 39
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979550,
+  "time": 1798065360,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,16 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 384,
+        "name": "加成券",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/4ILoLjNaieVmAgS0e1a9IDMLToMIBLrx.png",
+        "rarity": 1,
+        "description": "可消除工艺室制作需求时间的加成券。"
+      },
       {
         "id": 1604,
         "name": "加油棒",
@@ -75,19 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/vGgXvXVvbBxgCD6LTKHXY20TT79w3zRQ.png",
         "rarity": 1,
         "description": "人气交易卡片游戏甲虫皇后的第3个扩张组合包<究级昆虫合集>系列。据枫所说，如果摸摸看，似乎可以根据触感知道里面是不是有稀有卡片。"
-      },
-      {
-        "id": 245,
-        "name": "甲虫皇后邮轮度假胜地使用券",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/jarrNBcnbYQltK1ImvODR7UQ5TnpCRp2.png",
-        "rarity": 1,
-        "description": "记载着甲虫皇后邮轮度假胜地使用权限的度假胜地使用券合约"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980226,
+  "time": 1798066089,
   "version": "v1.0.0-beta.44"
 }

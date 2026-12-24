@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 212,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "音濑",
+        "given_name": "小玉",
+        "family_name_jp": "音瀬",
+        "given_name_jp": "コタマ",
+        "family_name_cn": "音濑",
+        "given_name_cn": "小玉",
+        "avatar": "https://static.kivo.wiki/images/students/%E9%9F%B3%E6%BF%91%20%E5%B0%8F%E7%8E%89/avatar.png",
+        "school": 4,
+        "main_relation": 36
+      },
       {
         "id": 511,
         "skin": "睡衣",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E6%98%8E%E6%98%9F%20%E6%97%A5%E9%9E%A0/%E4%B8%B4%E6%88%98/Student_Portrait_CH0332_Collection.png",
         "school": 4,
         "main_relation": 39
-      },
-      {
-        "id": 77,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "飞鸟马",
-        "given_name": "时",
-        "family_name_jp": "飛鳥馬",
-        "given_name_jp": "トキ",
-        "family_name_cn": "飞鸟马",
-        "given_name_cn": "时",
-        "avatar": "https://static.kivo.wiki/images/students/%E9%A3%9E%E9%B8%9F%E9%A9%AC%20%E6%97%B6/avatar.png",
-        "school": 4,
-        "main_relation": 35
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979547,
+  "time": 1798065357,
   "version": "v1.0.0-beta.44"
 }

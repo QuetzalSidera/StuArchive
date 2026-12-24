@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "items",
   "description": "Item and furniture records.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "items/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 2038,
-  "alias_count": 2006,
-  "normalized_alias_count": 2006,
+  "total_items": 2043,
+  "alias_count": 2011,
+  "normalized_alias_count": 2011,
   "by_id": {
     "1742": {
       "id": 1742,
@@ -2337,6 +2337,21 @@
       },
       "detail_path": "items/1743.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1743.json"
+    },
+    "2118": {
+      "id": 2118,
+      "source_path": "items/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json",
+      "item": {
+        "id": 2118,
+        "name": "肥料袋",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/Wit2ZJuYOfg2NWZv4XnEbcNzJUbEbn3P.png",
+        "rarity": 1,
+        "description": "送到园艺部的肥料袋。比看上去沉得多。"
+      },
+      "detail_path": "items/2118.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2118.json"
     },
     "403": {
       "id": 403,
@@ -6223,6 +6238,21 @@
       "detail_path": "items/399.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/399.json"
     },
+    "2119": {
+      "id": 2119,
+      "source_path": "items/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json",
+      "item": {
+        "id": 2119,
+        "name": "楠木树叶",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/rENMNj83ocB14ExtvECEocCpOjelUG33.png",
+        "rarity": 1,
+        "description": "在森林深处捡到的楠木树叶。柔滑的香气幽幽飘散，宛如丝绸一般。"
+      },
+      "detail_path": "items/2119.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2119.json"
+    },
     "1366": {
       "id": 1366,
       "source_path": "items/index.json",
@@ -7722,6 +7752,21 @@
       },
       "detail_path": "items/1326.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1326.json"
+    },
+    "2117": {
+      "id": 2117,
+      "source_path": "items/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json",
+      "item": {
+        "id": 2117,
+        "name": "入部申请书",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/ZqzfCcWFQCMawjcW2SfqxQmS9QLQLdR0.png",
+        "rarity": 1,
+        "description": "园艺部的入部申请书。常年人手不足的园艺部，似乎一直在招收新社员。"
+      },
+      "detail_path": "items/2117.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2117.json"
     },
     "210": {
       "id": 210,
@@ -11457,6 +11502,21 @@
       },
       "detail_path": "items/174.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/174.json"
+    },
+    "2116": {
+      "id": 2116,
+      "source_path": "items/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json",
+      "item": {
+        "id": 2116,
+        "name": "园艺铲",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/PSVp8wWsheyvQJloyI1RYTDDLmP7R2Po.png",
+        "rarity": 1,
+        "description": "一把用旧了的园艺铲。今天想必也在某处，有什么幼苗被种下吧。"
+      },
+      "detail_path": "items/2116.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2116.json"
     },
     "368": {
       "id": 368,
@@ -22738,6 +22798,21 @@
       "detail_path": "items/1834.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/1834.json"
     },
+    "2115": {
+      "id": 2115,
+      "source_path": "items/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/index.json",
+      "item": {
+        "id": 2115,
+        "name": "迷你园艺部室",
+        "type": "furniture",
+        "icon": "https://static.kivo.wiki/images/item/icon/C3WGdzbWzFrxLtf29mwNxXvJIKfRpvIk.png",
+        "rarity": 4,
+        "description": "微缩版园艺部活动室。园艺用品挤得满满当当。在场的人不同，房间氛围也会截然不同。"
+      },
+      "detail_path": "items/2115.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/items/2115.json"
+    },
     "1864": {
       "id": 1864,
       "source_path": "items/index.json",
@@ -31050,6 +31125,9 @@
     "纺的乐谱": [
       "1743"
     ],
+    "肥料袋": [
+      "2118"
+    ],
     "斐斯托斯圆盘碎片": [
       "403"
     ],
@@ -31795,6 +31873,9 @@
     "内布拉盘碎片": [
       "399"
     ],
+    "楠木树叶": [
+      "2119"
+    ],
     "能量饼干": [
       "1366"
     ],
@@ -32094,6 +32175,9 @@
     ],
     "溶剂萃取套装": [
       "1326"
+    ],
+    "入部申请书": [
+      "2117"
     ],
     "若藻逮捕令": [
       "210"
@@ -32825,6 +32909,9 @@
     ],
     "御神签兑换券": [
       "174"
+    ],
+    "园艺铲": [
+      "2116"
     ],
     "圆盘坠饰碎片": [
       "368"
@@ -35066,6 +35153,9 @@
     "迷你厨房": [
       "1834"
     ],
+    "迷你园艺部室": [
+      "2115"
+    ],
     "密闭式储物柜": [
       "1864"
     ],
@@ -37102,6 +37192,9 @@
     "纺的乐谱": [
       "1743"
     ],
+    "肥料袋": [
+      "2118"
+    ],
     "斐斯托斯圆盘碎片": [
       "403"
     ],
@@ -37847,6 +37940,9 @@
     "内布拉盘碎片": [
       "399"
     ],
+    "楠木树叶": [
+      "2119"
+    ],
     "能量饼干": [
       "1366"
     ],
@@ -38146,6 +38242,9 @@
     ],
     "溶剂萃取套装": [
       "1326"
+    ],
+    "入部申请书": [
+      "2117"
     ],
     "若藻逮捕令": [
       "210"
@@ -38877,6 +38976,9 @@
     ],
     "御神签兑换券": [
       "174"
+    ],
+    "园艺铲": [
+      "2116"
     ],
     "圆盘坠饰碎片": [
       "368"
@@ -41117,6 +41219,9 @@
     ],
     "迷你厨房": [
       "1834"
+    ],
+    "迷你园艺部室": [
+      "2115"
     ],
     "密闭式储物柜": [
       "1864"

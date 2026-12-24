@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 324,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "",
+        "given_name": "百鬼夜行学生C",
+        "family_name_jp": "",
+        "given_name_jp": "",
+        "family_name_cn": "",
+        "given_name_cn": "",
+        "avatar": "https://static.kivo.wiki/images/students/%E7%99%BE%E9%AC%BC%E4%B8%80%E8%88%AC%E5%AD%A6%E7%94%9FB/avatar.png",
+        "school": 9,
+        "main_relation": 0
+      },
       {
         "id": 174,
         "skin": "",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E5%B2%A9%E6%9F%9C%20%E6%AD%A5%E7%BE%8E/original/avatar%20%284%29.png",
         "school": 12,
         "main_relation": 65
-      },
-      {
-        "id": 275,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "",
-        "given_name": "灰音",
-        "family_name_jp": "",
-        "given_name_jp": "ハイネ",
-        "family_name_cn": "",
-        "given_name_cn": "灰音",
-        "avatar": "https://static.kivo.wiki/images/students/%E7%81%B0%E9%9F%B3/avatar.png",
-        "school": 12,
-        "main_relation": 65
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979570,
+  "time": 1798065383,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 385,
+        "name": "启动石碎片",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/06YTdOujsH08idUtoaPFmpwT9H636AtS.png",
+        "rarity": 1,
+        "description": "启动工艺室时所需的楔石的碎片。"
+      },
+      {
+        "id": 1902,
+        "name": "千层蜂蜜蛋糕",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/ux0NyTjF3DFXOYHFKeTeQ88Usnprfg37.png",
+        "rarity": 1,
+        "description": "在巧克力蛋糕胚上反复叠加蜂蜜和巧克力奶油的蛋糕。交涉和协议很重要。"
+      },
       {
         "id": 1587,
         "name": "千明的周刊万魔殿情人节号外版",
@@ -67,27 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/kl3bvgnxwtPqSj6ccLmX6nP1LcNygrDa.png",
         "rarity": 1,
         "description": "为转换心情、提升士气或缓解紧张而制作的硬币……似乎是这样。"
-      },
-      {
-        "id": 1828,
-        "name": "前卫硬币B",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/oT7MOc6icEjZifwsJ6ZK2Lrzk0FcX287.png",
-        "rarity": 1,
-        "description": "为培养创造力和反应能力而制作的硬币……似乎是这样。"
-      },
-      {
-        "id": 2069,
-        "name": "潜水配重",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/PFbbENQ8lf9cT5VPHBib0wWvSF2nwF6g.png",
-        "rarity": 1,
-        "description": "潜水时为保持中性浮力而佩戴的配重块。会根据潜水员的喜好涂上各种颜色。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980239,
+  "time": 1798066102,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,32 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 175,
+        "name": "一起努力换来的成果",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/GwXQljnLhzqJZOhHfusyhiUejyjQiu59.png",
+        "rarity": 1,
+        "description": "芹香从和老师一起打工的地方收到的顶级巧克力蛋糕。香甜柔软的蛋糕，伴随着辛苦工作的汗水滋味。"
+      },
+      {
+        "id": 1098,
+        "name": "伊吹制作的巧克力布丁",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/8srprcQA4rvQjRlSBdCPreJ9QaEwdtUH.png",
+        "rarity": 1,
+        "description": "伊吹准备的手工巧克力布丁。精心制作的结果，增加了很多材料，变得非常甜。一次吃很多的话舌头可能会发麻。"
+      },
+      {
+        "id": 35,
+        "name": "伊吕波的手工巧克力棒",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/VUQxl4YtLePDrxLBMxqES3lXv6N1Rx5J.png",
+        "rarity": 1,
+        "description": "与伊吕波购物归途中得到的，手工棒状巧克力。其中一根还残留着「痕迹」。"
+      },
       {
         "id": 423,
         "name": "以太粉末",
@@ -59,35 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/E3urCWUWMWNqvM2ZX0thZpqpzBHkKBtK.png",
         "rarity": 1,
         "description": "风纪委员会为了迎接夏季合宿训练亲自准备的补给箱。 里面装著有助于训练的物品。没有空箱，可以放心使用。"
-      },
-      {
-        "id": 1414,
-        "name": "应用射击练习册",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/BBfOV6HDNXxaH47UkgVCvYFj7Md3O0Mv.png",
-        "rarity": 3,
-        "description": "用于学生的能力解放而发行的教材。"
-      },
-      {
-        "id": 1413,
-        "name": "应用体育练习册",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/fKMUjCvCRC3qg1GO3w9rbifCRXHyDKXz.png",
-        "rarity": 3,
-        "description": "用于学生的能力解放而发行的教材。"
-      },
-      {
-        "id": 1415,
-        "name": "应用卫生练习册",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/0NI6TBy6mOAxdnBrft3jiq1O0D14EMuE.png",
-        "rarity": 3,
-        "description": "用于学生的能力解放而发行的教材。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980264,
+  "time": 1798066130,
   "version": "v1.0.0-beta.44"
 }

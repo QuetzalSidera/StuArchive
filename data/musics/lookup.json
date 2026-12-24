@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "musics",
   "description": "Music metadata.",
-  "generated_at": "2026-12-22T22:45:21Z",
+  "generated_at": "2026-12-23T22:35:27Z",
   "id_key": "id",
   "source_index": {
     "path": "musics/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 1047,
-  "alias_count": 1381,
-  "normalized_alias_count": 1381,
+  "total_items": 1048,
+  "alias_count": 1382,
+  "normalized_alias_count": 1382,
   "by_id": {
     "1": {
       "id": 1,
@@ -16764,6 +16764,22 @@
       },
       "detail_path": "musics/1067.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1067.json"
+    },
+    "1068": {
+      "id": 1068,
+      "source_path": "musics/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
+      "item": {
+        "id": 1068,
+        "title": "Theme_388",
+        "cover": "",
+        "author": "",
+        "album": "游戏内曲目",
+        "use": "",
+        "original_file_name": "Theme_388"
+      },
+      "detail_path": "musics/1068.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/1068.json"
     }
   },
   "by_alias": {
@@ -20910,6 +20926,9 @@
     ],
     "Dialogue Vol.31「絶対に寝られない先生vs絶対に寝させたいツバキ」": [
       "1067"
+    ],
+    "Theme_388": [
+      "1068"
     ]
   },
   "by_normalized_alias": {
@@ -25056,6 +25075,9 @@
     ],
     "dialoguevol.31「絶対に寝られない先生vs絶対に寝させたいツバキ」": [
       "1067"
+    ],
+    "theme_388": [
+      "1068"
     ]
   }
 }

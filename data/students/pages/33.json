@@ -2,8 +2,24 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 52,
+    "max_page": 53,
     "students": [
+      {
+        "id": 253,
+        "skin": "",
+        "skin_jp": "",
+        "skin_cn": "",
+        "skin_zh_tw": "",
+        "family_name": "清澄",
+        "given_name": "晶",
+        "family_name_jp": "清澄",
+        "given_name_jp": "アキラ",
+        "family_name_cn": "清澄",
+        "given_name_cn": "晶",
+        "avatar": "https://static.kivo.wiki/images/students/%E6%B8%85%E6%BE%84%20%E6%99%B6/original/CH0212_spr_Eye_Close_01_0.15336664183139548-404x456%20%281%29.png",
+        "school": 14,
+        "main_relation": 66
+      },
       {
         "id": 551,
         "skin": "制服",
@@ -147,27 +163,11 @@
         "avatar": "https://static.kivo.wiki/images/students/%E6%B5%B7%E8%B7%AF%20%E5%87%91/original/CH0342_spr_Idle_01_1.066600000000005-404x456.png",
         "school": 15,
         "main_relation": 158
-      },
-      {
-        "id": 613,
-        "skin": "",
-        "skin_jp": "",
-        "skin_cn": "",
-        "skin_zh_tw": "",
-        "family_name": "小森",
-        "given_name": "墨华",
-        "family_name_jp": "小森",
-        "given_name_jp": "スミカ",
-        "family_name_cn": "",
-        "given_name_cn": "",
-        "avatar": "https://static.kivo.wiki/images/students/%E5%B0%8F%E6%A3%AE%20%E5%A2%A8%E5%8D%8E/original/CH0383_spr_Idle_01_1.053299999999988-404x456.png",
-        "school": 15,
-        "main_relation": 153
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797979563,
+  "time": 1798065375,
   "version": "v1.0.0-beta.44"
 }

@@ -2,8 +2,32 @@
   "code": 2000,
   "codename": "Koyuki",
   "data": {
-    "max_page": 204,
+    "max_page": 205,
     "item": [
+      {
+        "id": 446,
+        "name": "修复的图腾柱",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/paDDKvxJfQtkqlS3Kh40ISc05hwUAMJp.png",
+        "rarity": 3,
+        "description": "拼凑碎片修复的图腾柱。可用来进行各种制造及强化。"
+      },
+      {
+        "id": 1109,
+        "name": "修复中的古代火箭",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/gFNcfsVH32yscrPwklOWFlDQMhlsKfYh.png",
+        "rarity": 3,
+        "description": "一枚枚碎片被收集起来修复中的古代火箭，用于制造和强化。"
+      },
+      {
+        "id": 1105,
+        "name": "修复中的黄金飞行器",
+        "type": "default",
+        "icon": "https://static.kivo.wiki/images/item/icon/njP5fAgwlQRhS3GOf9Q3Q0owHPnj9uuG.png",
+        "rarity": 3,
+        "description": "一枚枚碎片被收集起来修复中的黄金飞行器。用于制造和强化。"
+      },
       {
         "id": 1035,
         "name": "修复中的中空十二面体",
@@ -59,35 +83,11 @@
         "icon": "https://static.kivo.wiki/images/item/icon/v6LUHAV2wc9cIsKtv3jx1xxVCNXcBzKf.png",
         "rarity": 1,
         "description": "画有玄龙门图案的徽章。作为周边售卖，但是似乎不怎么受欢迎……"
-      },
-      {
-        "id": 1324,
-        "name": "玄武商会的餐券",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/6gUZkKT8PAGjhAIvuoKaiF1bIWtRd7s9.png",
-        "rarity": 1,
-        "description": "玄武商会发行的餐券。带去玄武商会的话就能享受一番热情款待。"
-      },
-      {
-        "id": 395,
-        "name": "悬赏通缉硬币",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/sbcsJfH7syFfUeXxffMcjwoxGecFTp2c.png",
-        "rarity": 1,
-        "description": "可于悬赏通缉商店中使用的硬币。"
-      },
-      {
-        "id": 2090,
-        "name": "选手通行证",
-        "type": "default",
-        "icon": "https://static.kivo.wiki/images/item/icon/oFzfc6hv1qcn9bnFDuaLqnncU20G0e9S.png",
-        "rarity": 1,
-        "description": "赛车手佩戴的选手用通行证，禁止转借他人。"
       }
     ]
   },
   "message": "OK",
   "success": true,
-  "time": 1797980258,
+  "time": 1798066123,
   "version": "v1.0.0-beta.44"
 }
