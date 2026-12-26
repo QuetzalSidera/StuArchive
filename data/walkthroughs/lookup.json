@@ -2,17 +2,78 @@
   "schema_version": "1.0.0",
   "name": "walkthroughs",
   "description": "Shared walkthrough/team composition records.",
-  "generated_at": "2026-12-25T22:29:25Z",
+  "generated_at": "2026-12-26T21:24:42Z",
   "id_key": "id",
   "source_index": {
     "path": "walkthroughs/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 114,
-  "alias_count": 114,
-  "normalized_alias_count": 114,
+  "total_items": 115,
+  "alias_count": 115,
+  "normalized_alias_count": 115,
   "by_id": {
+    "152": {
+      "id": 152,
+      "source_path": "walkthroughs/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/index.json",
+      "item": {
+        "id": 152,
+        "user": {
+          "id": 32489,
+          "user_name": "abcd123456789",
+          "introduction": "",
+          "avatar": "https://static.kivo.wiki/images/avatar/32489/qz5gcYOTBo6u2P3YWvoJ1p9chWyAIlXo.jpg"
+        },
+        "title": "万用（红）",
+        "server": "Japan",
+        "game_mode": "Universal",
+        "enemy_defensive_attributes": "Light",
+        "level_terrain": "Other",
+        "introduce_summary": "",
+        "team": [
+          {
+            "student": [
+              {
+                "student_id": 498,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 1,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10,
+                  0
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [
+              498
+            ],
+            "timeline": []
+          }
+        ],
+        "reference_score": 0,
+        "is_favorite": false,
+        "state": 1,
+        "favorite_num": 1,
+        "created_at": 1798291733,
+        "updated_at": 1798291764
+      },
+      "detail_path": "walkthroughs/152.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/152.json"
+    },
     "151": {
       "id": 151,
       "source_path": "walkthroughs/index.json",
@@ -30298,6 +30359,9 @@
     }
   },
   "by_alias": {
+    "万用(红)": [
+      "152"
+    ],
     "野外ins黄甲大蛇摆烂2585": [
       "151"
     ],
@@ -30642,6 +30706,9 @@
     ]
   },
   "by_normalized_alias": {
+    "万用(红)": [
+      "152"
+    ],
     "野外ins黄甲大蛇摆烂2585": [
       "151"
     ],

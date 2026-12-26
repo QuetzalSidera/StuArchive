@@ -7,15 +7,69 @@
     "api_path": "/walkthroughs/",
     "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/"
   },
-  "generated_at": "2026-12-25T22:29:25Z",
+  "generated_at": "2026-12-26T21:24:42Z",
   "list_key": "walkthrough",
   "id_key": "id",
   "max_page": 12,
   "synced_pages": 12,
-  "total_items": 114,
-  "details_synced": 114,
+  "total_items": 115,
+  "details_synced": 115,
   "details_enabled": true,
   "items": [
+    {
+      "id": 152,
+      "user": {
+        "id": 32489,
+        "user_name": "abcd123456789",
+        "introduction": "",
+        "avatar": "https://static.kivo.wiki/images/avatar/32489/qz5gcYOTBo6u2P3YWvoJ1p9chWyAIlXo.jpg"
+      },
+      "title": "万用（红）",
+      "server": "Japan",
+      "game_mode": "Universal",
+      "enemy_defensive_attributes": "Light",
+      "level_terrain": "Other",
+      "introduce_summary": "",
+      "team": [
+        {
+          "student": [
+            {
+              "student_id": 498,
+              "level": 90,
+              "star_level": 5,
+              "weapon_level": 0,
+              "favorability": 1,
+              "skill_level": [
+                5,
+                10,
+                10,
+                10
+              ],
+              "equipment_level": [
+                10,
+                10,
+                10,
+                0
+              ],
+              "character_data_index": 0,
+              "max_hp_talent_level": 0,
+              "attack_talent_level": 0,
+              "healing_talent_level": 0
+            }
+          ],
+          "initial_skills": [
+            498
+          ],
+          "timeline": []
+        }
+      ],
+      "reference_score": 0,
+      "is_favorite": false,
+      "state": 1,
+      "favorite_num": 1,
+      "created_at": 1798291733,
+      "updated_at": 1798291764
+    },
     {
       "id": 151,
       "user": {
@@ -29585,10 +29639,16 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/?page=12",
       "path": "walkthroughs/pages/12.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/pages/12.json",
-      "item_count": 4
+      "item_count": 5
     }
   ],
   "details": [
+    {
+      "id": 152,
+      "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/152",
+      "path": "walkthroughs/152.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/152.json"
+    },
     {
       "id": 151,
       "upstream_url": "https://api.kivo.wiki/api/v1/walkthroughs/151",
@@ -30277,8 +30337,8 @@
   "lookup": {
     "path": "walkthroughs/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/walkthroughs/lookup.json",
-    "alias_count": 114,
-    "normalized_alias_count": 114,
-    "total_items": 114
+    "alias_count": 115,
+    "normalized_alias_count": 115,
+    "total_items": 115
   }
 }

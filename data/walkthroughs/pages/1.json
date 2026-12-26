@@ -5,6 +5,60 @@
     "max_page": 12,
     "walkthrough": [
       {
+        "id": 152,
+        "user": {
+          "id": 32489,
+          "user_name": "abcd123456789",
+          "introduction": "",
+          "avatar": "https://static.kivo.wiki/images/avatar/32489/qz5gcYOTBo6u2P3YWvoJ1p9chWyAIlXo.jpg"
+        },
+        "title": "万用（红）",
+        "server": "Japan",
+        "game_mode": "Universal",
+        "enemy_defensive_attributes": "Light",
+        "level_terrain": "Other",
+        "introduce_summary": "",
+        "team": [
+          {
+            "student": [
+              {
+                "student_id": 498,
+                "level": 90,
+                "star_level": 5,
+                "weapon_level": 0,
+                "favorability": 1,
+                "skill_level": [
+                  5,
+                  10,
+                  10,
+                  10
+                ],
+                "equipment_level": [
+                  10,
+                  10,
+                  10,
+                  0
+                ],
+                "character_data_index": 0,
+                "max_hp_talent_level": 0,
+                "attack_talent_level": 0,
+                "healing_talent_level": 0
+              }
+            ],
+            "initial_skills": [
+              498
+            ],
+            "timeline": []
+          }
+        ],
+        "reference_score": 0,
+        "is_favorite": false,
+        "state": 1,
+        "favorite_num": 1,
+        "created_at": 1798291733,
+        "updated_at": 1798291764
+      },
+      {
         "id": 151,
         "user": {
           "id": 30530,
@@ -2331,172 +2385,11 @@
         "favorite_num": 0,
         "created_at": 1792915592,
         "updated_at": 1796226015
-      },
-      {
-        "id": 142,
-        "user": {
-          "id": 29796,
-          "user_name": "12251225",
-          "introduction": "",
-          "avatar": "https://static.kivo.wiki/images/avatar/default_avatar.png"
-        },
-        "title": "速刷",
-        "server": "Japan",
-        "game_mode": "Event",
-        "enemy_defensive_attributes": "Rainbow",
-        "level_terrain": "Other",
-        "introduce_summary": "活动关卡速刷",
-        "team": [
-          {
-            "student": [
-              {
-                "student_id": 90,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 177,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 42,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 300,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 58,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              },
-              {
-                "student_id": 25,
-                "level": 90,
-                "star_level": 5,
-                "weapon_level": 0,
-                "favorability": 10,
-                "skill_level": [
-                  5,
-                  10,
-                  10,
-                  10
-                ],
-                "equipment_level": [
-                  10,
-                  10,
-                  10
-                ],
-                "character_data_index": 0,
-                "max_hp_talent_level": 0,
-                "attack_talent_level": 0,
-                "healing_talent_level": 0
-              }
-            ],
-            "initial_skills": [],
-            "timeline": []
-          }
-        ],
-        "reference_score": 1,
-        "is_favorite": false,
-        "state": 0,
-        "favorite_num": 0,
-        "created_at": 1792837522,
-        "updated_at": 1796226017
       }
     ]
   },
   "message": "请求成功",
   "success": true,
-  "time": 1798245823,
+  "time": 1798327180,
   "version": "v1.0.0-beta.44"
 }
