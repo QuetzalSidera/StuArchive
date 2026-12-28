@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "name": "timeline",
   "description": "Three-server timeline records. Detail sync is disabled by default because this collection is large.",
-  "generated_at": "2026-12-26T21:24:42Z",
+  "generated_at": "2026-12-27T21:53:43Z",
   "id_key": "id",
   "source_index": {
     "path": "timeline/index.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json"
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
-  "total_items": 6249,
-  "alias_count": 6238,
-  "normalized_alias_count": 6227,
+  "total_items": 6269,
+  "alias_count": 6258,
+  "normalized_alias_count": 6247,
   "by_id": {
     "6421": {
       "id": 6421,
@@ -103,6 +103,42 @@
       "detail_path": "timeline/6384.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6384.json"
     },
+    "6437": {
+      "id": 6437,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6437,
+        "line_type": "CN",
+        "title": "昴家具互动更新",
+        "image": "https://static.kivo.wiki/images/timeline/dK0LpLbSDdvfj9uV0R13D5qpslnVlXeL.gif",
+        "body_summary": "全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！ ■ 更新时间 12月31日 14:00后 ■ 互动更新 • 昴 & 点唱机 只要投币就会播放",
+        "type": "ContentImprovements",
+        "url": "www.bilibili.com/opus/1286351297252950022",
+        "start_time": 1798693200,
+        "end_time": 1798693200
+      },
+      "detail_path": "timeline/6437.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6437.json"
+    },
+    "6434": {
+      "id": 6434,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6434,
+        "line_type": "CN",
+        "title": "【逝水年华的清唱剧篇】第3章（01~10话）更新",
+        "image": "https://static.kivo.wiki/images/timeline/5fWSIaRpQqx0iuYWXt32HoovLyNsUYZS.jpg",
+        "body_summary": "#蔚蓝档案#​ 【逝水年华的清唱剧篇】第3章（01~10话）即将更新！ 故事来到了最为紧张的时刻。 阿里乌斯的未来，究竟会走向何方呢……？ ■ 更新时间 12月31日 14:00后 ■ 更新剧情 第0",
+        "type": "MainStory",
+        "url": "www.bilibili.com/opus/1285609126908395520",
+        "start_time": 1798693200,
+        "end_time": 1798693200
+      },
+      "detail_path": "timeline/6434.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6434.json"
+    },
     "6416": {
       "id": 6416,
       "source_path": "timeline/index.json",
@@ -193,6 +229,24 @@
       "detail_path": "timeline/6383.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6383.json"
     },
+    "6425": {
+      "id": 6425,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6425,
+        "line_type": "Globle",
+        "title": "国际服大决战 Shiro & Kuro (Urban) #3",
+        "image": "https://static.kivo.wiki/images/timeline/AGa4p1yHyf4yqoOc2OKTI7LeQRgjUBjP.jpg",
+        "body_summary": "[Grand Assault Preview] The Grand Assault - Shiro & Kuro (Urban Warfare) will start on 12/29 (Tue)! ",
+        "type": "BigRaid",
+        "url": "x.com/EN_BlueArchive/status/2135631502704529806",
+        "start_time": 1798513802,
+        "end_time": 1799118602
+      },
+      "detail_path": "timeline/6425.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6425.json"
+    },
     "6270": {
       "id": 6270,
       "source_path": "timeline/index.json",
@@ -211,6 +265,42 @@
       "detail_path": "timeline/6270.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6270.json"
     },
+    "6429": {
+      "id": 6429,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6429,
+        "line_type": "Globle",
+        "title": "国际服特别依赖2倍#56",
+        "image": "https://static.kivo.wiki/images/timeline/F1sL4UqtLILKl1fDRjOczNNnyreAiisS.jpg",
+        "body_summary": "[Double Drop Campaign Preview] Starting 12/28 (Mon), Commissions rewards will be doubled! Don't miss",
+        "type": "Double",
+        "url": "x.com/EN_BlueArchive/status/2136718657690763726",
+        "start_time": 1798428837,
+        "end_time": 1799033637
+      },
+      "detail_path": "timeline/6429.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6429.json"
+    },
+    "6436": {
+      "id": 6436,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6436,
+        "line_type": "CN",
+        "title": "昴",
+        "image": "https://static.kivo.wiki/images/timeline/x0q8FH2ElLpH8cEfXISUKtK135rXrgfE.jpg",
+        "body_summary": "//////////档案启封////////// ■ 昴 领导着阿里乌斯分院剩余学员的少女。 是所有人眼中值得信赖的好前辈。能以亲切温和的态度，自然而然地获得他人的好感。然而，一旦到了必须要采取行动，",
+        "type": "Other",
+        "url": "www.bilibili.com/opus/1285980212108984340",
+        "start_time": 1798250400,
+        "end_time": 1798250400
+      },
+      "detail_path": "timeline/6436.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6436.json"
+    },
     "6382": {
       "id": 6382,
       "source_path": "timeline/index.json",
@@ -228,6 +318,132 @@
       },
       "detail_path": "timeline/6382.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6382.json"
+    },
+    "6435": {
+      "id": 6435,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6435,
+        "line_type": "CN",
+        "title": "【什亭之“响”】又到了白色魔法的季节",
+        "image": "https://static.kivo.wiki/images/timeline/jcwBz8XENHoQnCaYR2VbfxsLUsUBHpDh.jpg",
+        "body_summary": "“明明是我先开始cosplay的，为什么会变成这样呢.......老师你为什么会这么熟练啊！！” 老师扮演的吉祥物大受欢迎。",
+        "type": "OutsideGames",
+        "url": "www.bilibili.com/video/BV1ptmozTEoR",
+        "start_time": 1798192800,
+        "end_time": 1798192800
+      },
+      "detail_path": "timeline/6435.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6435.json"
+    },
+    "6428": {
+      "id": 6428,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6428,
+        "line_type": "Globle",
+        "title": "国际服圣诞节礼物2 #2 ",
+        "image": "https://static.kivo.wiki/images/timeline/EJnflDqNMkYxstuiTqASS8vAk6CKBG3B.jpg",
+        "body_summary": "Sensei, a joyful Christmas has arrived! 🎄 Just like a Christmas filled with sparkling decorations an",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2136265670002160025",
+        "start_time": 1798169524,
+        "end_time": 1798687924
+      },
+      "detail_path": "timeline/6428.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6428.json"
+    },
+    "6441": {
+      "id": 6441,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6441,
+        "line_type": "JP",
+        "title": "学生小剧场 圣诞回",
+        "image": "https://static.kivo.wiki/images/timeline/LwPIjXNXHODpn6bA1c9R68mEj6ElSX8E.png",
+        "body_summary": "【#ちょっとお時間いただけますか】 先生、お疲れ様です♪ 今日はクリスマスイブです♪ いろいろな学園の生徒さんたちがクリスマスを楽しんでいるようですよ！ #ブルアカ",
+        "type": "OutsideGames",
+        "url": "x.com/Blue_ArchiveJP/status/2136024084102406284",
+        "start_time": 1798102800,
+        "end_time": 1798102800
+      },
+      "detail_path": "timeline/6441.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6441.json"
+    },
+    "6430": {
+      "id": 6430,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6430,
+        "line_type": "CN",
+        "title": "【综合战术测试·防御测试】 #11",
+        "image": "https://static.kivo.wiki/images/timeline/2hfwnfhD6cI13Aigf3ROHKJAniOGDKcd.png",
+        "body_summary": "【综合战术测试 • 防御测试】即将开启！ ■ 活动简介 • 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。 • 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑",
+        "type": "MiniBattle",
+        "url": "www.bilibili.com/opus/1284866956594249728",
+        "start_time": 1798088400,
+        "end_time": 1798657199
+      },
+      "detail_path": "timeline/6430.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6430.json"
+    },
+    "6427": {
+      "id": 6427,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6427,
+        "line_type": "Globle",
+        "title": "国际服圣诞节礼物 #2",
+        "image": "https://static.kivo.wiki/images/timeline/bLl1B9lSBefPRTy6DX5nPBpxh46YGKgo.jpg",
+        "body_summary": "Sensei, Merry Christmas! 🎄 To celebrate a Christmas filled with twinkling lights and excitement, we'",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2135903290210779222",
+        "start_time": 1798082879,
+        "end_time": 1798687679
+      },
+      "detail_path": "timeline/6427.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6427.json"
+    },
+    "6426": {
+      "id": 6426,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6426,
+        "line_type": "Globle",
+        "title": "国际服5周年社区创作比赛获胜者",
+        "image": "https://static.kivo.wiki/images/timeline/rZ94LOYWyekGgJbCeII02cbQtMgazN9s.jpg",
+        "body_summary": "[Blue Archive 5th Anniversary Community Contest Winners!] 🎉 Blue Archive 5th Anniversary Community C",
+        "type": "OutsideGames",
+        "url": "x.com/EN_BlueArchive/status/2135782492313399666",
+        "start_time": 1798082325,
+        "end_time": 1798082325
+      },
+      "detail_path": "timeline/6426.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6426.json"
+    },
+    "6433": {
+      "id": 6433,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6433,
+        "line_type": "CN",
+        "title": "《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第三期现已上架！",
+        "image": "https://static.kivo.wiki/images/timeline/SIUPHioGdzKikisxRfXpcuRViDQk2qLD.png",
+        "body_summary": "#蔚蓝档案#​ 《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第三期现已上架！ 🎈获取指南🎈 2026年12月24日起打开QQ，点击首页【左上角个人头像】-【个性装扮】即可搜索购买 🎈装扮详情🎈",
+        "type": "OutsideGames",
+        "url": "www.bilibili.com/opus/1285253503639355395",
+        "start_time": 1798081200,
+        "end_time": 1798081200
+      },
+      "detail_path": "timeline/6433.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6433.json"
     },
     "6392": {
       "id": 6392,
@@ -264,6 +480,42 @@
       },
       "detail_path": "timeline/6415.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6415.json"
+    },
+    "6440": {
+      "id": 6440,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6440,
+        "line_type": "JP",
+        "title": "违规账号封禁 #63",
+        "image": "https://static.kivo.wiki/images/timeline/dQPbX5LHUsyFfcVaau0qlEKUnSEJf1uL.png",
+        "body_summary": "【不正行為に関するお知らせ】 『ブルーアーカイブ』ではユーザーの皆様が快適にゲームをお楽しみいただけるよう、利用規約への違反行為に対しまして、アカウント永久停止対応を実施しております。 詳細は画像をご",
+        "type": "Other",
+        "url": "x.com/Blue_ArchiveJP/status/2135714592949252573",
+        "start_time": 1798029000,
+        "end_time": 1798029000
+      },
+      "detail_path": "timeline/6440.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6440.json"
+    },
+    "6439": {
+      "id": 6439,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6439,
+        "line_type": "JP",
+        "title": "例行维护#157",
+        "image": "https://static.kivo.wiki/images/timeline/OxVipZJJBGYuupHfzkuIRVc6al94yBQg.png",
+        "body_summary": "【定期メンテナンスのお知らせ】 下記の日時にメンテナンスを行います。 先生、ご協力のほどよろしくお願いいたします！ ▼実施日時 2026年12月23日(水) 11:00 〜 21:00前後 ▼詳細 b",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2135254168692793571",
+        "start_time": 1797994800,
+        "end_time": 1798030800
+      },
+      "detail_path": "timeline/6439.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6439.json"
     },
     "6390": {
       "id": 6390,
@@ -329,7 +581,7 @@
         "title": "「仮想適性試験」实装",
         "image": "https://static.kivo.wiki/images/timeline/eHXE6v9CLCcoEZXnoCAeQPBuckpD79u6.jpg",
         "body_summary": "【新情報④】 12月23日(水)メンテナンス後より、「仮想適性試験」が正式実装されます！ 正式実装に伴い、報酬での「万能設計図」や「新規育成素材」のドロップ追加、消費APや必要部隊数の調整などの変更が",
-        "type": "Event",
+        "type": "ContentImprovements",
         "url": "x.com/Blue_ArchiveJP/status/2134242885877006408",
         "start_time": 1797994800,
         "end_time": 1797994800
@@ -517,6 +769,60 @@
       "detail_path": "timeline/6397.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6397.json"
     },
+    "6424": {
+      "id": 6424,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6424,
+        "line_type": "Globle",
+        "title": "国际服违规账号封禁 #79",
+        "image": "https://static.kivo.wiki/images/timeline/pAd4L21guCx8VQ5tkbRwrlC04c7UVpfu.jpg",
+        "body_summary": "[12/22 (Tue) Ban Notice] We have taken disciplinary actions against the players who were abusing in-",
+        "type": "Other",
+        "url": "x.com/EN_BlueArchive/status/2135307700649251239",
+        "start_time": 1797908853,
+        "end_time": 1797908853
+      },
+      "detail_path": "timeline/6424.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6424.json"
+    },
+    "6423": {
+      "id": 6423,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6423,
+        "line_type": "Globle",
+        "title": "国际服主线第2部Vol 2. 第一章 Part2更新",
+        "image": "https://static.kivo.wiki/images/timeline/FsthoqlJmjVnDiuiDGs9EIruXACvswHF.jpg",
+        "body_summary": "[Main Story Update Notice] Main Story Act 2, Vol. 2: Odyssey Chapter 1 「The Horizon in Your Eyes」 2n",
+        "type": "MainStory",
+        "url": "x.com/EN_BlueArchive/status/2135291752655544441",
+        "start_time": 1797908656,
+        "end_time": 1797908656
+      },
+      "detail_path": "timeline/6423.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6423.json"
+    },
+    "6422": {
+      "id": 6422,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6422,
+        "line_type": "Globle",
+        "title": "国际服新增家具「书堆」、「圣娅的敞篷车」",
+        "image": "https://static.kivo.wiki/images/timeline/yImGsUk1feO16lyXxZm975SOYoNHMrV0.jpg",
+        "body_summary": "",
+        "type": "ContentImprovements",
+        "url": "x.com/EN_BlueArchive/status/2135247125013549282",
+        "start_time": 1797908140,
+        "end_time": 1797908140
+      },
+      "detail_path": "timeline/6422.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6422.json"
+    },
     "6410": {
       "id": 6410,
       "source_path": "timeline/index.json",
@@ -696,6 +1002,24 @@
       },
       "detail_path": "timeline/6418.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6418.json"
+    },
+    "6431": {
+      "id": 6431,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6431,
+        "line_type": "CN",
+        "title": "限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】",
+        "image": "https://static.kivo.wiki/images/timeline/KCl0Y8HPP2HPPgtfSTrhwRBppf9280MZ.jpg",
+        "body_summary": "为了阻止游乐园里发生的某起事件，铃美、玲纱与志美子化身魔法少女潜入其中。 尽管各自心怀迷茫，她们还是选择了出动。毕竟，总得有人挺身而出！ ■ 活动时间 • 活动持续时间：12月17日 维护结束后~12",
+        "type": "Event",
+        "url": "www.bluearchive-cn.com/news/2047",
+        "start_time": 1797507344,
+        "end_time": 1798693199
+      },
+      "detail_path": "timeline/6431.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6431.json"
     },
     "6419": {
       "id": 6419,
@@ -1255,6 +1579,24 @@
       "detail_path": "timeline/6331.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6331.json"
     },
+    "6438": {
+      "id": 6438,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6438,
+        "line_type": "JP",
+        "title": "例行维护#156",
+        "image": "https://static.kivo.wiki/images/timeline/VKfKAF4GqjiAZesgiwRUfWu6F1BRB4t9.png",
+        "body_summary": "【定期メンテナンス】 まもなく定期メンテナンスの開始時刻です！ 先生、ご協力のほどお願いいたします！ ▼実施日時 2026年12月9日(水) 11:00 〜 17:00前後 ▼詳細 bluearchi",
+        "type": "Maintenance",
+        "url": "x.com/Blue_ArchiveJP/status/2130475064038699154",
+        "start_time": 1796785200,
+        "end_time": 1796806800
+      },
+      "detail_path": "timeline/6438.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6438.json"
+    },
     "6366": {
       "id": 6366,
       "source_path": "timeline/index.json",
@@ -1496,7 +1838,7 @@
       "item": {
         "id": 6322,
         "line_type": "Globle",
-        "title": "国际服主线第2部Vol 2. 第一章 更新",
+        "title": "国际服主线第2部Vol 2. 第一章 Part1更新",
         "image": "https://static.kivo.wiki/images/timeline/1VgKg9MyJfWaHqKySG3qez02ruVOVie2.jpg",
         "body_summary": "Main Story Act 2, Vol. 2: Odyssey Chapter 1 「The Horizon in Your Eyes」 1st Half is coming soon, Sens",
         "type": "MainStory",
@@ -9858,6 +10200,24 @@
       },
       "detail_path": "timeline/5865.json",
       "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/5865.json"
+    },
+    "6432": {
+      "id": 6432,
+      "source_path": "timeline/index.json",
+      "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/index.json",
+      "item": {
+        "id": 6432,
+        "line_type": "CN",
+        "title": "《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第二期现已上架！",
+        "image": "https://static.kivo.wiki/images/timeline/onk1Wxr0GqHRZPfiBcPm1NPLqX0SMAqq.png",
+        "body_summary": "#蔚蓝档案#​ #蔚蓝档案三周年#​ 《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第二期现已上架！ 🎈获取指南🎈 2026年08月03日起打开QQ，点击首页【左上角个人头像】-【个性装扮】即可",
+        "type": "OutsideGames",
+        "url": "www.bilibili.com/opus/1232298770949996552",
+        "start_time": 1785751680,
+        "end_time": 1785751680
+      },
+      "detail_path": "timeline/6432.json",
+      "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/timeline/6432.json"
     },
     "5886": {
       "id": 5886,
@@ -112512,6 +112872,12 @@
     "课程表2倍#50 & 学院交流会2倍#50": [
       "6384"
     ],
+    "昴家具互动更新": [
+      "6437"
+    ],
+    "【逝水年华的清唱剧篇】第3章(01~10话)更新": [
+      "6434"
+    ],
     "任务(普通难度)2倍 #31": [
       "6416"
     ],
@@ -112527,17 +112893,53 @@
     "任务Normal2倍#64 & 仮想適性試験2倍#1": [
       "6383"
     ],
+    "国际服大决战 Shiro & Kuro (Urban) #3": [
+      "6425"
+    ],
     "C109悠星参展": [
       "6270"
     ],
+    "国际服特别依赖2倍#56": [
+      "6429"
+    ],
+    "昴": [
+      "6436"
+    ],
     "老师经验2倍集中通知#34": [
       "6382"
+    ],
+    "【什亭之“响”】又到了白色魔法的季节": [
+      "6435"
+    ],
+    "国际服圣诞节礼物2 #2": [
+      "6428"
+    ],
+    "学生小剧场 圣诞回": [
+      "6441"
+    ],
+    "【综合战术测试·防御测试】 #11": [
+      "6430"
+    ],
+    "国际服圣诞节礼物 #2": [
+      "6427"
+    ],
+    "国际服5周年社区创作比赛获胜者": [
+      "6426"
+    ],
+    "《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第三期现已上架!": [
+      "6433"
     ],
     "制约解除决战:Tiphareth #7": [
       "6392"
     ],
     "学院交流会2倍 #35": [
       "6415"
+    ],
+    "违规账号封禁 #63": [
+      "6440"
+    ],
+    "例行维护#157": [
+      "6439"
     ],
     "「深層相談」实装": [
       "6390"
@@ -112581,6 +112983,15 @@
     "国际服联合火力演习 #55": [
       "6397"
     ],
+    "国际服违规账号封禁 #79": [
+      "6424"
+    ],
+    "国际服主线第2部Vol 2. 第一章 Part2更新": [
+      "6423"
+    ],
+    "国际服新增家具「书堆」、「圣娅的敞篷车」": [
+      "6422"
+    ],
     "「絆ダイアローグ vol.31」流媒体发行": [
       "6410"
     ],
@@ -112610,6 +113021,9 @@
     ],
     "【无限制决战:提翡瑞 • 特殊装甲】#2": [
       "6418"
+    ],
+    "限时活动【魔法少女Heavy Caliber~埃拉的野心与正义的资格~】": [
+      "6431"
     ],
     "炸服 #27(购买“神名文字选择组合包”后出现充值异常)": [
       "6419"
@@ -112704,6 +113118,9 @@
     "联合火力演习#58": [
       "6331"
     ],
+    "例行维护#156": [
+      "6438"
+    ],
     "国际服制约解除作战: 霍克玛 #9": [
       "6366"
     ],
@@ -112743,7 +113160,7 @@
     "国际服任务hard3倍#13": [
       "6321"
     ],
-    "国际服主线第2部Vol 2. 第一章 更新": [
+    "国际服主线第2部Vol 2. 第一章 Part1更新": [
       "6322"
     ],
     "特别委托2倍 #25 & 学院交流会2倍 #34": [
@@ -114138,6 +114555,9 @@
     ],
     "国际服课程表2倍 #42": [
       "5865"
+    ],
+    "《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第二期现已上架!": [
+      "6432"
     ],
     "三周年主题曲MV【全速向光】": [
       "5886"
@@ -131239,6 +131659,12 @@
     "课程表2倍#50&学院交流会2倍#50": [
       "6384"
     ],
+    "昴家具互动更新": [
+      "6437"
+    ],
+    "【逝水年华的清唱剧篇】第3章(01~10话)更新": [
+      "6434"
+    ],
     "任务(普通难度)2倍#31": [
       "6416"
     ],
@@ -131254,17 +131680,53 @@
     "任务normal2倍#64&仮想適性試験2倍#1": [
       "6383"
     ],
+    "国际服大决战shiro&kuro(urban)#3": [
+      "6425"
+    ],
     "c109悠星参展": [
       "6270"
     ],
+    "国际服特别依赖2倍#56": [
+      "6429"
+    ],
+    "昴": [
+      "6436"
+    ],
     "老师经验2倍集中通知#34": [
       "6382"
+    ],
+    "【什亭之“响”】又到了白色魔法的季节": [
+      "6435"
+    ],
+    "国际服圣诞节礼物2#2": [
+      "6428"
+    ],
+    "学生小剧场圣诞回": [
+      "6441"
+    ],
+    "【综合战术测试·防御测试】#11": [
+      "6430"
+    ],
+    "国际服圣诞节礼物#2": [
+      "6427"
+    ],
+    "国际服5周年社区创作比赛获胜者": [
+      "6426"
+    ],
+    "《蔚蓝档案》×qq超级会员全新头像&气泡联动装扮第三期现已上架!": [
+      "6433"
     ],
     "制约解除决战:tiphareth#7": [
       "6392"
     ],
     "学院交流会2倍#35": [
       "6415"
+    ],
+    "违规账号封禁#63": [
+      "6440"
+    ],
+    "例行维护#157": [
+      "6439"
     ],
     "「深層相談」实装": [
       "6390"
@@ -131308,6 +131770,15 @@
     "国际服联合火力演习#55": [
       "6397"
     ],
+    "国际服违规账号封禁#79": [
+      "6424"
+    ],
+    "国际服主线第2部vol2.第一章part2更新": [
+      "6423"
+    ],
+    "国际服新增家具「书堆」、「圣娅的敞篷车」": [
+      "6422"
+    ],
     "「絆ダイアローグvol.31」流媒体发行": [
       "6410"
     ],
@@ -131338,6 +131809,9 @@
     ],
     "【无限制决战:提翡瑞•特殊装甲】#2": [
       "6418"
+    ],
+    "限时活动【魔法少女heavycaliber~埃拉的野心与正义的资格~】": [
+      "6431"
     ],
     "炸服#27(购买“神名文字选择组合包”后出现充值异常)": [
       "6419"
@@ -131429,6 +131903,9 @@
     "联合火力演习#58": [
       "6331"
     ],
+    "例行维护#156": [
+      "6438"
+    ],
     "国际服制约解除作战:霍克玛#9": [
       "6366"
     ],
@@ -131469,7 +131946,7 @@
       "6321",
       "4313"
     ],
-    "国际服主线第2部vol2.第一章更新": [
+    "国际服主线第2部vol2.第一章part1更新": [
       "6322"
     ],
     "特别委托2倍#25&学院交流会2倍#34": [
@@ -132866,6 +133343,9 @@
     ],
     "国际服课程表2倍#42": [
       "5865"
+    ],
+    "《蔚蓝档案》×qq超级会员全新头像&气泡联动装扮第二期现已上架!": [
+      "6432"
     ],
     "三周年主题曲mv【全速向光】": [
       "5886"

@@ -7,7 +7,7 @@
     "api_path": "/data/students/",
     "upstream_url": "https://api.kivo.wiki/api/v1/data/students/"
   },
-  "generated_at": "2026-12-26T21:24:42Z",
+  "generated_at": "2026-12-27T21:53:43Z",
   "list_key": "students",
   "id_key": "id",
   "max_page": 53,
@@ -655,6 +655,22 @@
       "avatar": "https://static.kivo.wiki/images/students/%E9%98%BF%E6%85%88%E8%B0%B7%20%E6%97%A5%E5%AF%8C%E7%BE%8E/%E8%B5%9B%E8%BD%A6/Student_Portrait_CH0379_Collection.png",
       "school": 2,
       "main_relation": 14
+    },
+    {
+      "id": 385,
+      "skin": "",
+      "skin_jp": "",
+      "skin_cn": "",
+      "skin_zh_tw": "",
+      "family_name": "栗滨",
+      "given_name": "明美",
+      "family_name_jp": "栗浜",
+      "given_name_jp": "アケミ",
+      "family_name_cn": "栗滨",
+      "given_name_cn": "明美",
+      "avatar": "https://static.kivo.wiki/images/students/%E6%A0%97%E6%BB%A8%20%E6%98%8E%E7%BE%8E/original/CH0265_spr_Idle_01_0.9201000000000052-404x456%20%281%29.png",
+      "school": 2,
+      "main_relation": 66
     },
     {
       "id": 1,
@@ -2746,7 +2762,7 @@
       "given_name": "未来",
       "family_name_jp": "吾妻",
       "given_name_jp": "ミライ",
-      "family_name_cn": "",
+      "family_name_cn": "吾妻",
       "given_name_cn": "未来",
       "avatar": "https://static.kivo.wiki/images/students/%E5%90%BE%E5%A6%BB%20%E6%9C%AA%E6%9D%A5/original/CH0283_spr_Idle_01_0.9333999999999939-404x456%20%281%29.png",
       "school": 4,
@@ -4699,7 +4715,7 @@
       "family_name_jp": "梯",
       "given_name_jp": "スバル",
       "family_name_cn": "",
-      "given_name_cn": "",
+      "given_name_cn": "昴",
       "avatar": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/Student_Portrait_CH0309_Collection.png",
       "school": 10,
       "main_relation": 144
@@ -4794,8 +4810,8 @@
       "given_name": "迈亚",
       "family_name_jp": "立木",
       "given_name_jp": "マイア",
-      "family_name_cn": "",
-      "given_name_cn": "",
+      "family_name_cn": "立木",
+      "given_name_cn": "迈亚",
       "avatar": "https://static.kivo.wiki/images/students/%E7%AB%8B%E6%9C%A8%20%E8%BF%88%E4%BA%9A/original/CH0324_spr_Idle_01_1.333300000000016-404x456.png",
       "school": 10,
       "main_relation": 144
@@ -5226,8 +5242,8 @@
       "given_name": "莱娜",
       "family_name_jp": "衣斐",
       "given_name_jp": "レナ",
-      "family_name_cn": "",
-      "given_name_cn": "",
+      "family_name_cn": "衣斐",
+      "given_name_cn": "莱娜",
       "avatar": "https://static.kivo.wiki/images/students/%E8%A1%A3%E6%96%90%20%E8%8E%B1%E5%A8%9C/original/Student_Portrait_CH0305_Collection.png",
       "school": 14,
       "main_relation": 140
@@ -5243,7 +5259,7 @@
       "family_name_jp": "",
       "given_name_jp": "ヒロミ",
       "family_name_cn": "",
-      "given_name_cn": "",
+      "given_name_cn": "广美",
       "avatar": "https://static.kivo.wiki/images/students/%20%E8%A3%95%E7%BE%8E/original/CH0316_spr_Idle_01_1.000100000000005-404x456.png",
       "school": 14,
       "main_relation": 141
@@ -5471,22 +5487,6 @@
       "avatar": "https://static.kivo.wiki/images/students/%20%E5%BE%AE%E7%AC%91%E6%95%99%E6%8E%88/original/CH0277_spr_Idle_01_1.1866999999999968-404x456%20%281%29.png",
       "school": 17,
       "main_relation": 0
-    },
-    {
-      "id": 385,
-      "skin": "",
-      "skin_jp": "",
-      "skin_cn": "",
-      "skin_zh_tw": "",
-      "family_name": "栗滨",
-      "given_name": "明美",
-      "family_name_jp": "栗浜",
-      "given_name_jp": "アケミ",
-      "family_name_cn": "栗滨",
-      "given_name_cn": "明美",
-      "avatar": "https://static.kivo.wiki/images/students/%E6%A0%97%E6%BB%A8%20%E6%98%8E%E7%BE%8E/original/CH0265_spr_Idle_01_0.9201000000000052-404x456%20%281%29.png",
-      "school": 17,
-      "main_relation": 66
     },
     {
       "id": 589,
@@ -6860,7 +6860,7 @@
       "given_name_jp": "KAITEN FX Mk.0",
       "family_name_cn": "",
       "given_name_cn": "回转 FX Mk.0",
-      "avatar": "https://static.kivo.wiki/images/students/KAITEN%20FX%20MK.0/avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20KAITEN%20FX%20MK.0/original/AgAABUDZWCUguVgxVa9CRI3GkGTrVgW6_2.png",
       "school": 17,
       "main_relation": 76
     },
@@ -7820,7 +7820,7 @@
       "given_name_jp": "ティファレト",
       "family_name_cn": "",
       "given_name_cn": "提翡瑞",
-      "avatar": "https://static.kivo.wiki/images/students/%20%E6%8F%90%E6%B3%95%E5%8B%92%E7%89%B9/original/Tiphareth_Avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E6%8F%90%E6%B3%95%E5%8B%92%E7%89%B9/original/Tephereth_new.png",
       "school": 21,
       "main_relation": 79
     },
@@ -7915,7 +7915,7 @@
       "family_name_jp": "",
       "given_name_jp": "イェソド",
       "family_name_cn": "",
-      "given_name_cn": "",
+      "given_name_cn": "耶索德",
       "avatar": "https://static.kivo.wiki/images/students/%20%E8%80%B6%E7%B4%A2%E5%BE%B7/original/yesod.png",
       "school": 21,
       "main_relation": 79
@@ -7964,7 +7964,7 @@
       "given_name_jp": "コクマー",
       "family_name_cn": "",
       "given_name_cn": "获刻玛",
-      "avatar": "https://static.kivo.wiki/images/students/%20%E9%9C%8D%E5%85%8B%E7%8E%9B/original/Chokmah_avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E9%9C%8D%E5%85%8B%E7%8E%9B/original/Chokmah_new.png",
       "school": 21,
       "main_relation": 79
     },
@@ -7980,7 +7980,7 @@
       "given_name_jp": "ホド",
       "family_name_cn": "",
       "given_name_cn": "霍德",
-      "avatar": "https://static.kivo.wiki/images/students/%E9%9C%8D%E5%BE%B7/avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E9%9C%8D%E5%BE%B7/original/Hod_new.png",
       "school": 21,
       "main_relation": 79
     },
@@ -8028,7 +8028,7 @@
       "given_name_jp": "シロ＆クロ",
       "family_name_cn": "",
       "given_name_cn": "白&黑",
-      "avatar": "https://static.kivo.wiki/images/students/%E7%99%BD&%E9%BB%91/avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E7%99%BD&%E9%BB%91/original/AgAABUDZWCXda9A9hQtLE6ny7J9EXoLj.png",
       "school": 22,
       "main_relation": 0
     },
@@ -8044,7 +8044,7 @@
       "given_name_jp": "ペロロジラ",
       "family_name_cn": "",
       "given_name_cn": "佩洛洛斯拉",
-      "avatar": "https://static.kivo.wiki/images/students/%E4%BD%A9%E7%BD%97%E7%BD%97%E6%96%AF%E6%8B%89/avatar.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E4%BD%A9%E6%B4%9B%E6%B4%9B%E6%96%AF%E6%8B%89/original/AgAABUDZWCUU5YzZtqpIs7oEK4rhM2oD.png",
       "school": 23,
       "main_relation": 0
     },
@@ -8076,7 +8076,7 @@
       "given_name_jp": "ドラム缶ガニ",
       "family_name_cn": "",
       "given_name_cn": "",
-      "avatar": "https://static.kivo.wiki/images/students/%20%E6%B2%B9%E6%A1%B6%E8%9F%B9/original/drumbarka.png",
+      "avatar": "https://static.kivo.wiki/images/students/%20%E9%92%A2%E6%A1%B6%E8%9F%B9/original/Crab_new.png",
       "school": 23,
       "main_relation": 0
     },
@@ -8155,7 +8155,7 @@
       "family_name_jp": "",
       "given_name_jp": "黙示録の天使",
       "family_name_cn": "",
-      "given_name_cn": "",
+      "given_name_cn": "启示录天使",
       "avatar": "https://static.kivo.wiki/images/students/%20%E5%90%AF%E7%A4%BA%E5%BD%95%E5%A4%A9%E4%BD%BF/original/Apocalypse.png",
       "school": 25,
       "main_relation": 0
@@ -8966,6 +8966,12 @@
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/646",
       "path": "students/646.json",
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/646.json"
+    },
+    {
+      "id": 385,
+      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/385",
+      "path": "students/385.json",
+      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/385.json"
     },
     {
       "id": 1,
@@ -10774,12 +10780,6 @@
       "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/386.json"
     },
     {
-      "id": 385,
-      "upstream_url": "https://api.kivo.wiki/api/v1/data/students/385",
-      "path": "students/385.json",
-      "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/385.json"
-    },
-    {
       "id": 589,
       "upstream_url": "https://api.kivo.wiki/api/v1/data/students/589",
       "path": "students/589.json",
@@ -11857,8 +11857,8 @@
   "lookup": {
     "path": "students/lookup.json",
     "raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/lookup.json",
-    "alias_count": 5885,
-    "normalized_alias_count": 4039,
+    "alias_count": 5887,
+    "normalized_alias_count": 4041,
     "total_items": 521
   },
   "profiles": [

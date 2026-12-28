@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "name": "musics",
   "description": "Music metadata.",
-  "generated_at": "2026-12-26T21:24:42Z",
+  "generated_at": "2026-12-27T21:53:43Z",
   "id_key": "id",
   "source_index": {
     "path": "musics/index.json",
@@ -10,8 +10,8 @@
   },
   "normalization": "NFKC, trim, collapse whitespace, casefold, then remove whitespace.",
   "total_items": 1048,
-  "alias_count": 1382,
-  "normalized_alias_count": 1382,
+  "alias_count": 1383,
+  "normalized_alias_count": 1383,
   "by_id": {
     "1": {
       "id": 1,
@@ -16595,7 +16595,7 @@
       "source_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/musics/index.json",
       "item": {
         "id": 1056,
-        "title": "Theme_380",
+        "title": "Wildhunt Lake",
         "cover": "https://static.kivo.wiki/images/music/cover/LrvTz0mE3TXAQFKbVb0yIKLQgCqXedfD.jpg",
         "author": "Mitsukiyo",
         "album": "游戏内曲目",
@@ -16773,9 +16773,9 @@
         "id": 1068,
         "title": "Theme_388",
         "cover": "",
-        "author": "",
+        "author": "EmoCosine",
         "album": "游戏内曲目",
-        "use": "",
+        "use": "活动「ENGAGE! ～潜藏于圣三一森林中的谜团～」",
         "original_file_name": "Theme_388"
       },
       "detail_path": "musics/1068.json",
@@ -20893,6 +20893,9 @@
     ],
     "Unending Moderato (Instrumental)": [
       "1055"
+    ],
+    "Wildhunt Lake": [
+      "1056"
     ],
     "Theme_380": [
       "1056"
@@ -25042,6 +25045,9 @@
     ],
     "unendingmoderato(instrumental)": [
       "1055"
+    ],
+    "wildhuntlake": [
+      "1056"
     ],
     "theme_380": [
       "1056"

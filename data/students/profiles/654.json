@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "profile_type": "student",
-  "generated_at": "2026-12-26T21:24:42Z",
+  "generated_at": "2026-12-27T21:53:43Z",
   "id": 654,
   "display_name": "真壁 真美",
   "names": {
@@ -362,8 +362,8 @@
           "description": "在室外地形造成1.3倍伤害。处于掩体掩护下时掩护成功率增加75%，攻击时无视掩体概率增加75%。"
         },
         {
-          "title": "固有武器最大等级 Lv.50 -> Lv.60 / 数据强化 振动克制伤害增加",
-          "description": "攻击类型为振动的克制伤害增加10%。"
+          "title": "固有武器最大等级 Lv.50 -> Lv.60 / 数据强化 COST上限增加",
+          "description": "学生在队伍内时，COST上限增加0.5。"
         }
       ],
       "skill": [
@@ -1260,7 +1260,7 @@
         "description": "ch0359_eventshop_2",
         "category": "event",
         "text": "",
-        "text_original": "買うが気ないなら、冷やかしはやめてくれる？……まあ、暇だし今はいいけど。",
+        "text_original": "買う気がないなら、冷やかしはやめてくれる？……まあ、暇だし今はいいけど。",
         "file": "https://static.kivo.wiki/voices/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/jp/ch0359_eventshop_2.ogg"
       },
       {
@@ -1683,8 +1683,8 @@
   "source": {
     "detail_path": "students/654.json",
     "detail_raw_url": "https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/654.json",
-    "upstream_time": 1798319957,
-    "updated_at": 1798302797,
+    "upstream_time": 1798408109,
+    "updated_at": 1798405536,
     "created_at": 1797677770
   }
 }
