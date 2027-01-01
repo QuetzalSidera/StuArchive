@@ -25,11 +25,11 @@
     "given_name_en": "Subaru",
     "family_name_zh_tw": "梯",
     "given_name_zh_tw": "昴",
-    "family_name_cn": "",
+    "family_name_cn": "梯",
     "given_name_cn": "昴",
     "nick_name": "",
     "introduction": "阿里乌斯分校所属，引导着还留在阿里乌斯的学生们的少女。\n\n她待人温和，给人一种无论对谁都和蔼可亲的好印象。后辈们也都深深信赖着她。不过若是为了后辈，她也做好了随时毫不留情地扣下扳机的觉悟。\n\n>欢迎来到阿里乌斯。",
-    "introduction_cn": "",
+    "introduction_cn": "领导着阿里乌斯分院剩余学员的少女。\n\n是所有人眼中值得信赖的好前辈。能以亲切温和的态度，自然而然地获得他人的好感。然而，一旦到了必须要采取行动，特别是当她判定这是为了保护后辈时，她也随时做好了变脸的准备。\n\n> 欢迎来到阿里乌斯。",
     "momo_talk_signature": "每日一小步",
     "main_relation": 144,
     "relation": [
@@ -45,16 +45,16 @@
     "designer": "nemoga",
     "illustrator": "nemoga",
     "character_voice": "天海由梨奈",
-    "character_voice_cn": "",
+    "character_voice_cn": "张晔",
     "release_date": "2025-11-12",
-    "release_date_cn": null,
+    "release_date_cn": "2026-12-31",
     "release_date_global": "2026-03-31",
     "sd_model_image": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/EnemyInfo_CH0309.png",
     "avatar": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/Student_Portrait_CH0309_Collection.png",
     "school": 10,
     "weapon_type": "AR",
     "is_install": true,
-    "is_install_cn": false,
+    "is_install_cn": true,
     "is_install_global": true,
     "is_npc": false,
     "show_list": true,
@@ -805,7 +805,722 @@
         "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/jp/main_63000_004.ogg"
       }
     ],
-    "voice_cn": [],
+    "voice_cn": [
+      {
+        "description": "ch0309_battle_buffed_1",
+        "category": "battle",
+        "text": "谢谢您，我会更努力的。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_buffed_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_buffself_1",
+        "category": "battle",
+        "text": "就用这个吧。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_buffself_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_covered_1",
+        "category": "battle",
+        "text": "正在掩蔽，请求支援。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_covered_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_damage_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_damage_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_damage_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_damage_2.ogg"
+      },
+      {
+        "description": "ch0309_battle_damage_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_damage_3.ogg"
+      },
+      {
+        "description": "ch0309_battle_defense_1",
+        "category": "battle",
+        "text": "还差得远呢！",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_defense_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_in_1",
+        "category": "battle",
+        "text": "准备突破，请跟紧我。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_in_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_in_2",
+        "category": "battle",
+        "text": "没问题的，请相信我。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_in_2.ogg"
+      },
+      {
+        "description": "ch0309_battle_move_1",
+        "category": "battle",
+        "text": "Clear.",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_move_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_move_2",
+        "category": "battle",
+        "text": "前进。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_move_2.ogg"
+      },
+      {
+        "description": "ch0309_battle_recovery_1",
+        "category": "battle",
+        "text": "谢谢您，真是帮大忙了。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_recovery_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_retire",
+        "category": "battle",
+        "text": "还不能……在这里倒下。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_retire.ogg"
+      },
+      {
+        "description": "ch0309_battle_shout_1",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_shout_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_shout_2",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_shout_2.ogg"
+      },
+      {
+        "description": "ch0309_battle_shout_3",
+        "category": "battle",
+        "text": "",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_shout_3.ogg"
+      },
+      {
+        "description": "ch0309_battle_tacticalaction_1",
+        "category": "battle",
+        "text": "开始移动。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_tacticalaction_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_victory_1",
+        "category": "battle",
+        "text": "您满意吗，那太好了。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_victory_1.ogg"
+      },
+      {
+        "description": "ch0309_battle_victory_2",
+        "category": "battle",
+        "text": "已完成压制，希望这样能解决。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_battle_victory_2.ogg"
+      },
+      {
+        "description": "ch0309_cafe_monolog_1",
+        "category": "cafe",
+        "text": "咖啡厅……感觉是个高消费的地方呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_cafe_monolog_1.ogg"
+      },
+      {
+        "description": "ch0309_cafe_monolog_2",
+        "category": "cafe",
+        "text": "（莫名……让人想起了供水时间呢。）",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_cafe_monolog_2.ogg"
+      },
+      {
+        "description": "ch0309_cafe_monolog_3",
+        "category": "cafe",
+        "text": "那个……是什么呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_cafe_monolog_3.ogg"
+      },
+      {
+        "description": "ch0309_cafe_monolog_4",
+        "category": "cafe",
+        "text": "（以前都没什么机会来这种地方呢……）",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_cafe_monolog_4.ogg"
+      },
+      {
+        "description": "ch0309_cafe_monolog_5",
+        "category": "cafe",
+        "text": "咖啡厅的兼职……不知道招不招人呢？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_cafe_monolog_5.ogg"
+      },
+      {
+        "description": "ch0309_commonskill",
+        "category": "battle",
+        "text": "这次能得多少分呢？老师。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_commonskill.ogg"
+      },
+      {
+        "description": "ch0309_exskill_1",
+        "category": "battle",
+        "text": "……大家，都在等着我呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_1.ogg"
+      },
+      {
+        "description": "ch0309_exskill_2",
+        "category": "battle",
+        "text": "……毕竟，是工作啊。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_2.ogg"
+      },
+      {
+        "description": "ch0309_exskill_3",
+        "category": "battle",
+        "text": "速战速决吧。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_3.ogg"
+      },
+      {
+        "description": "ch0309_exskill_level_1",
+        "category": "battle",
+        "text": "重新装填。完毕。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_level_1.ogg"
+      },
+      {
+        "description": "ch0309_exskill_level_2",
+        "category": "battle",
+        "text": "继续战斗。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_level_2.ogg"
+      },
+      {
+        "description": "ch0309_exskill_level_3",
+        "category": "battle",
+        "text": "开始压制射击。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exskill_level_3.ogg"
+      },
+      {
+        "description": "ch0309_exweapon_get",
+        "category": "growup",
+        "text": "到现在，我还是没有任何的实感……总觉得一觉醒来，一切都会像梦一样消散……真的很感谢您，老师，我会好好珍惜的。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_exweapon_get.ogg"
+      },
+      {
+        "description": "ch0309_formation_in_1",
+        "category": "formation",
+        "text": "好的，老师。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_formation_in_1.ogg"
+      },
+      {
+        "description": "ch0309_formation_in_2",
+        "category": "formation",
+        "text": "收到，我来准备。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_formation_in_2.ogg"
+      },
+      {
+        "description": "ch0309_formation_select",
+        "category": "formation",
+        "text": "呜啊？！才，才没被吓到呢……真的没有。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_formation_select.ogg"
+      },
+      {
+        "description": "ch0309_gachaget",
+        "category": "growup",
+        "text": "我是梯昴。如果遇到了什么麻烦，我会尽力协助您的。不过，是以阿里乌斯的方式。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_gachaget.ogg"
+      },
+      {
+        "description": "ch0309_growup_1",
+        "category": "growup",
+        "text": "好神奇的感觉啊……这就是外界所说的“成长”吗。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_growup_1.ogg"
+      },
+      {
+        "description": "ch0309_growup_2",
+        "category": "growup",
+        "text": "这算是切实体会到成长的感觉吗，原来我也可以像这样继续前进啊。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_growup_2.ogg"
+      },
+      {
+        "description": "ch0309_growup_3",
+        "category": "growup",
+        "text": "我其实，很想要做出些改变。……能替我向其他孩子保密吗？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_growup_3.ogg"
+      },
+      {
+        "description": "ch0309_growup_4",
+        "category": "growup",
+        "text": "“相信我，跟我来”……？哈啊……你这种自信到底是从哪儿来的呀？不过嘛……就这一次的话，倒也无妨。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_growup_4.ogg"
+      },
+      {
+        "description": "ch0309_lobby_1_1",
+        "category": "lobby",
+        "text": "茶点小吃我可以随便吃？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_1_1.ogg"
+      },
+      {
+        "description": "ch0309_lobby_1_2",
+        "category": "lobby",
+        "text": "那，那怎么行呢！就算我是值日员……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_1_2.ogg"
+      },
+      {
+        "description": "ch0309_lobby_1_3",
+        "category": "lobby",
+        "text": "……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_1_3.ogg"
+      },
+      {
+        "description": "ch0309_lobby_1_4",
+        "category": "lobby",
+        "text": "那，就一点点哦……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_1_4.ogg"
+      },
+      {
+        "description": "ch0309_lobby_2_1",
+        "category": "lobby",
+        "text": "这些话我只跟老师您一个人说，",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_2_1.ogg"
+      },
+      {
+        "description": "ch0309_lobby_2_2",
+        "category": "lobby",
+        "text": "其实我不太喜欢“阿里乌斯分院”这个称呼。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_2_2.ogg"
+      },
+      {
+        "description": "ch0309_lobby_2_3",
+        "category": "lobby",
+        "text": "因为一提到“分院”，总会给人一种不如本院……或者是被隔离在某个地方的印象。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_2_3.ogg"
+      },
+      {
+        "description": "ch0309_lobby_3_1",
+        "category": "lobby",
+        "text": "……抱歉，我刚才想起了阿里乌斯的孩子们。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_3_1.ogg"
+      },
+      {
+        "description": "ch0309_lobby_3_2",
+        "category": "lobby",
+        "text": "就算是为了那些孩子，我也一定要努力。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_3_2.ogg"
+      },
+      {
+        "description": "ch0309_lobby_3_3",
+        "category": "lobby",
+        "text": "……诶？“也是为了你自己”？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_3_3.ogg"
+      },
+      {
+        "description": "ch0309_lobby_3_4",
+        "category": "lobby",
+        "text": "谢，谢谢……您……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_3_4.ogg"
+      },
+      {
+        "description": "ch0309_lobby_4_1",
+        "category": "lobby",
+        "text": "诶？学习……？我，我有在好好学习啦。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_4_1.ogg"
+      },
+      {
+        "description": "ch0309_lobby_4_2",
+        "category": "lobby",
+        "text": "唉……可是，为什么要学这些看起来不实用的东西呢……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_4_2.ogg"
+      },
+      {
+        "description": "ch0309_lobby_4_3",
+        "category": "lobby",
+        "text": "“即使现在无法理解，总有一天会有用处的”……是这样吗。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_4_3.ogg"
+      },
+      {
+        "description": "ch0309_lobby_4_4",
+        "category": "lobby",
+        "text": "哈啊，真是的……好好好，我知道啦。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_4_4.ogg"
+      },
+      {
+        "description": "ch0309_lobby_5_1",
+        "category": "lobby",
+        "text": "那个……每次见到老师，总会有种奇怪的感觉。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_5_1.ogg"
+      },
+      {
+        "description": "ch0309_lobby_5_2",
+        "category": "lobby",
+        "text": "因为我还从没遇到过……对我这么好的大人呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_lobby_5_2.ogg"
+      },
+      {
+        "description": "ch0309_login_1",
+        "category": "lobby",
+        "text": "欢迎回来，老师。我是今天的值日员，梯昴。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_login_1.ogg"
+      },
+      {
+        "description": "ch0309_login_2_1",
+        "category": "lobby",
+        "text": "正在待命。有什么指示吗？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_login_2_1.ogg"
+      },
+      {
+        "description": "ch0309_login_2_2",
+        "category": "lobby",
+        "text": "诶？您说“先放松一下……？”",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_login_2_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_1_1",
+        "category": "lobby",
+        "text": "总觉得，好新鲜啊。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_1_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_1_2",
+        "category": "lobby",
+        "text": "像这样……专门为了某个人去演奏……还是第一次。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_1_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_2_1",
+        "category": "lobby",
+        "text": "您觉得……怎么样呢？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_2_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_2_2",
+        "category": "lobby",
+        "text": "会觉得，奇怪吗……？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_2_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_3_1",
+        "category": "lobby",
+        "text": "这个……我可以，当成是真心话吧？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_3_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_3_2",
+        "category": "lobby",
+        "text": "……谢谢您。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_3_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_4_1",
+        "category": "lobby",
+        "text": "其实，要是能再多吹一些别的曲子……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_4_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_4_2",
+        "category": "lobby",
+        "text": "现在的我，也就只能为您做到这些了……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_4_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_5_1",
+        "category": "lobby",
+        "text": "诶？您说“下次想听新练习的曲子”……？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_5_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_5_2",
+        "category": "lobby",
+        "text": "“反正乐谱也买了那么多”……？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_5_2.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_6_1",
+        "category": "lobby",
+        "text": "那，那……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_6_1.ogg"
+      },
+      {
+        "description": "ch0309_memoriallobby_6_2",
+        "category": "lobby",
+        "text": "等……等到那时候，再让我考虑一下吧。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_memoriallobby_6_2.ogg"
+      },
+      {
+        "description": "ch0309_relationship_up_1",
+        "category": "growup",
+        "text": "有些话要说出口还是会有些害羞的。我也总在苦恼要怎么表达才最好……但想来想去，还是简单直接一点最合适吧。能有老师在……真是太好了。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_relationship_up_1.ogg"
+      },
+      {
+        "description": "ch0309_relationship_up_2",
+        "category": "growup",
+        "text": "其实我还没有百分百信任老师哦！不过……百分之九十五左右……还是有的……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_relationship_up_2.ogg"
+      },
+      {
+        "description": "ch0309_relationship_up_3",
+        "category": "growup",
+        "text": "您曾说过，无论是什么样的学员，对老师而言都很重要。一开始我不太能理解……但现在我好像能明白了。虽然，这让我觉得有些遗憾……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_relationship_up_3.ogg"
+      },
+      {
+        "description": "ch0309_relationship_up_4",
+        "category": "growup",
+        "text": "您说，只要学员依赖老师就已经让您很高兴了……但我总觉得过意不去，或者说觉得这样还远远不够。没，没别的意思！只是，单纯觉得……滴水之恩应当涌泉相报，这才是阿里乌斯的作风。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_relationship_up_4.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_1",
+        "category": "lobby",
+        "text": "谢谢您的……生日祝福。老师。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_1.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_2",
+        "category": "lobby",
+        "text": "在阿里乌斯，我们都很重视生日。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_2.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_3",
+        "category": "lobby",
+        "text": "如果连生日都不再互相祝贺的话……总觉得生命中那些真正珍贵的东西也会随之消失不见。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_3.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_4",
+        "category": "lobby",
+        "text": "唉，但是呢……因为会挨骂，所以也不能庆祝得太张扬就是了。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_4.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_player_1",
+        "category": "lobby",
+        "text": "祝您生日快乐，老师。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_player_1.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_player_2",
+        "category": "lobby",
+        "text": "那个，我能为您做的事情很有限，好像除了说些祝福的话以外也没别的了……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_player_2.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_player_3",
+        "category": "lobby",
+        "text": "诶？您说下次想听我吹口琴？这……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_player_3.ogg"
+      },
+      {
+        "description": "ch0309_season_birthday_player_4",
+        "category": "lobby",
+        "text": "唔，知道啦。我只吹给老师听哦？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_birthday_player_4.ogg"
+      },
+      {
+        "description": "ch0309_season_chinesenewyear",
+        "category": "lobby",
+        "text": "新春的气氛啊……也许未来的某一天，阿里乌斯也能像这里一样热闹吧。真是奇怪，明明心里充满期待，却又莫名觉得有点难过……您说，这种感觉……就是“感动”？",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_chinesenewyear.ogg"
+      },
+      {
+        "description": "ch0309_season_halloween_1",
+        "category": "lobby",
+        "text": "我不太懂万圣节是什么……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_halloween_1.ogg"
+      },
+      {
+        "description": "ch0309_season_halloween_2",
+        "category": "lobby",
+        "text": "但排除掉那些……庆典、恶作剧和糖果的话……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_halloween_2.ogg"
+      },
+      {
+        "description": "ch0309_season_halloween_3",
+        "category": "lobby",
+        "text": "总觉得，跟以前的阿里乌斯挺像的。……我是指，那段被恐惧笼罩，一无所有的时光。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_halloween_3.ogg"
+      },
+      {
+        "description": "ch0309_season_midautumn",
+        "category": "lobby",
+        "text": "老师，中秋快乐。谢谢您送的月饼，大家都吃得很开心。但仔细想想，这种习俗可真“狡猾”呀……因为一旦尝过了这种温暖的滋味，以后每年的今天，就都会忍不住去惦记了呀……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_midautumn.ogg"
+      },
+      {
+        "description": "ch0309_season_newyear_1",
+        "category": "lobby",
+        "text": "一年结束了，新的一年又要开始了呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_newyear_1.ogg"
+      },
+      {
+        "description": "ch0309_season_newyear_2",
+        "category": "lobby",
+        "text": "我以前，总是希望这样的日子永远都别来。还真是奇怪……现在竟然会觉得，这样倒也不坏。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_newyear_2.ogg"
+      },
+      {
+        "description": "ch0309_season_newyear_3",
+        "category": "lobby",
+        "text": "新年快乐，老师。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_newyear_3.ogg"
+      },
+      {
+        "description": "ch0309_season_xmas_1",
+        "category": "lobby",
+        "text": "今天是圣诞节啊。这我还是知道的。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_xmas_1.ogg"
+      },
+      {
+        "description": "ch0309_season_xmas_2",
+        "category": "lobby",
+        "text": "……以前我还开过玩笑说……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_xmas_2.ogg"
+      },
+      {
+        "description": "ch0309_season_xmas_3",
+        "category": "lobby",
+        "text": "要不要变成给崔尼蒂和歌赫娜那帮家伙赠送枪林弹雨的圣诞老人呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_season_xmas_3.ogg"
+      },
+      {
+        "description": "ch0309_tactic_defeat_1",
+        "category": "battle",
+        "text": "怎么会……明明一切都很完美。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_defeat_1.ogg"
+      },
+      {
+        "description": "ch0309_tactic_defeat_2",
+        "category": "battle",
+        "text": "下次……一定要……",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_defeat_2.ogg"
+      },
+      {
+        "description": "ch0309_tactic_in_1",
+        "category": "battle",
+        "text": "接下来，要去什么样的地方呢。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_in_1.ogg"
+      },
+      {
+        "description": "ch0309_tactic_in_2",
+        "category": "battle",
+        "text": "原来如此，是这种感觉啊。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_in_2.ogg"
+      },
+      {
+        "description": "ch0309_tactic_victory_1",
+        "category": "battle",
+        "text": "这样的战斗可真过瘾。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_victory_1.ogg"
+      },
+      {
+        "description": "ch0309_tactic_victory_2",
+        "category": "battle",
+        "text": "这就是，“阿里乌斯式”的战斗。",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_tactic_victory_2.ogg"
+      },
+      {
+        "description": "ch0309_title",
+        "category": "lobby",
+        "text": "Blue Archive.",
+        "text_original": "",
+        "file": "https://static.kivo.wiki/voices/students/%E6%A2%AF%20%E6%98%B4/original/cn/ch0309_title.ogg"
+      }
+    ],
     "voice_kr": [
       {
         "description": "ch0309_battle_buffed_1",
@@ -1655,7 +2370,7 @@
             {
               "icon": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/skill_icon/TqCZ74MNPZHP4baA2y8ZJJqzZYOvKN9w.png",
               "title": "加班补贴",
-              "title_cn": "",
+              "title_cn": "加班费",
               "preview": "https://static.kivo.wiki/videos/students/%E6%A2%AF%20%E6%98%B4/original/skill_preview/w6QEB6cn9dnn1bxUa9cVJqD07oBDdrqB.mp4",
               "max_level": 5,
               "link_student_id": 0,
@@ -1689,7 +2404,7 @@
             {
               "icon": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/skill_icon/ZBTKrdhoPzb7ezhxOTSJvWAVscum88Lp.png",
               "title": "回收弹壳",
-              "title_cn": "",
+              "title_cn": "弹壳回收",
               "preview": "",
               "max_level": 10,
               "link_student_id": 0,
@@ -1741,7 +2456,7 @@
             {
               "icon": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/skill_icon/bXMN5Lmk6JtugnyZvj7ifSTrbOZsE2bW.png",
               "title": "大家的前辈",
-              "title_cn": "",
+              "title_cn": "大家的前辈",
               "preview": "",
               "max_level": 10,
               "link_student_id": 0,
@@ -1793,7 +2508,7 @@
             {
               "icon": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/skill_icon/rM3jLnAUmweL1eeazqsLGf2lGDy6b6am.png",
               "title": "口琴",
-              "title_cn": "",
+              "title_cn": "口琴",
               "preview": "",
               "max_level": 10,
               "link_student_id": 0,
@@ -1869,7 +2584,7 @@
           "name": "Anomoios",
           "name_cn": "",
           "description": "昴所使用的突击步枪。<br>从功能角度考虑，昴自己进行了客制化的枪。乍看之下与普通款式并无显著差异，但诸多细节都彰显着她的匠心。",
-          "description_cn": "",
+          "description_cn": "昴所使用的突击步枪。<br>考虑到这把武器的功能性和象征意义，昴对其进行了仔细的定制和调整。虽然看着并没有特别之处，但倾注了她迫切的心愿。",
           "info": [
             {
               "title": "",
@@ -1892,7 +2607,7 @@
             {
               "icon": "https://static.kivo.wiki/images/students/%E6%A2%AF%20%E6%98%B4/original/skill_icon/Q6UbrD3A3m5B0dPRR1sXqRCM3hDblqzN.png",
               "title": "大家的前辈＋",
-              "title_cn": "",
+              "title_cn": "大家的前辈+",
               "preview": "",
               "max_level": 10,
               "link_student_id": 0,
@@ -1966,10 +2681,10 @@
     "supplementary_uuid": "7fe79abb-414e-4a46-a673-96dc50d9179f",
     "supplementary_declare_uuid": "73c81106-d33f-4ec7-8839-a50f013b4bee",
     "created_at": 1758099125,
-    "updated_at": 1798374721
+    "updated_at": 1798709116
   },
   "message": "OK",
   "success": true,
-  "time": 1798674385,
+  "time": 1798758577,
   "version": "v1.0.0-beta.44"
 }
